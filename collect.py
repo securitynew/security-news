@@ -47,15 +47,27 @@ SOURCES = [
     {"name": "보호나라 보안공지", "region": "국내", "kind": "board", "cat": "취약점", "boost": 6,
      "url": "https://www.boho.or.kr/kr/bbs/list.do?menuNo=205020&bbsId=B0000133",
      "base": "https://www.boho.or.kr", "link_re": r'href="(/kr/bbs/view\.do\?[^"]*nttId=\d+)"'},
-    {"name": "과기정통부", "region": "국내", "kind": "board", "cat": "규제", "boost": 1,
+    {"name": "과기정통부", "region": "국내", "kind": "board", "cat": "규제", "boost": 1, "lv": "H", "why": "정부 보도자료",
      "url": "https://www.msit.go.kr/bbs/list.do?sCode=user&mPid=208&mId=307",
      "base": "https://www.msit.go.kr", "link_re": r'href="(/bbs/view\.do\?[^"]*nttSeqNo=\d+)"',
      "only_kw": True},
-    {"name": "개인정보위", "region": "국내", "kind": "board", "cat": "규제", "boost": 4,
+    {"name": "개인정보위", "region": "국내", "kind": "board", "cat": "규제", "boost": 4, "lv": "H", "why": "정부 보도자료",
      "url": "https://www.pipc.go.kr/np/cop/bbs/selectBoardList.do?bbsId=BS074&mCode=C020010000",
      "base": "https://www.pipc.go.kr", "link_re": r'href="(/np/cop/bbs/selectBoardArticle\.do\?[^"]*nttId=\d+)"'},
+    # 방송미디어통신위원회 보도자료 게시판 (2026-12-19 확인: kmcc.go.kr, RSS 없음)
+    {"name": "방미통위", "region": "국내", "kind": "board", "cat": "규제", "boost": 3, "lv": "H", "why": "정부 보도자료",
+     "url": "https://www.kmcc.go.kr/user.do?boardId=1113&page=A05030000&dc=K05030000",
+     "base": "https://www.kmcc.go.kr", "link_re": r'href="(/user\.do[^"]*?boardId=1113[^"]*?boardSeq=\d+)"',
+     "only_kw": True, "date_span": 2500},
+    # LG유플러스 뉴스룸 > 프레스센터 > 보도자료 (RSS 없음, 목록 화면에서 읽음)
+    {"name": "LG유플러스 보도자료", "region": "국내", "kind": "board", "boost": 3, "lv": "H", "why": "회사 보도자료",
+     "url": "https://news.lguplus.com/category/%ed%94%84%eb%a0%88%ec%8a%a4%ec%84%bc%ed%84%b0/%eb%b3%b4%eb%8f%84%ec%9e%90%eb%a3%8c",
+     "base": "https://news.lguplus.com", "link_re": r'href="\s*(https://news\.lguplus\.com/\d+)"\s+class="post-title"'},
+    {"name": "구글뉴스(통신)", "region": "국내", "kind": "rss",
+     "url": "https://news.google.com/rss/search?q=" + urllib.parse.quote('미디어로그 OR "U+유모바일" OR 알뜰폰 OR MVNO when:1d')
+            + "&hl=ko&gl=KR&ceid=KR:ko"},
     # 해외
-    {"name": "CISA KEV", "region": "해외", "kind": "kev", "cat": "취약점", "boost": 7,
+    {"name": "CISA KEV", "region": "해외", "kind": "kev", "cat": "취약점", "boost": 7, "lv": "H", "why": "실제 악용",
      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"},
     {"name": "NVD 치명적 CVE", "region": "해외", "kind": "nvd", "cat": "취약점", "boost": 0,
      "url": "https://services.nvd.nist.gov/rest/json/cves/2.0"},
@@ -69,16 +81,19 @@ SOURCES = [
 # 분류·중요도 낱말
 CAT_KW = {
     "취약점": ["cve-", "취약점", "패치", "업데이트 권고", "제로데이", "zero-day", "0-day", "vulnerab", "exploit",
-             "patch", "rce", "원격 코드"],
-    "사고": ["해킹", "유출", "랜섬웨어", "침해", "디도스", "ddos", "피싱", "악성코드", "breach", "ransomware",
-            "hacked", "leak", "stolen", "attack", "malware", "phishing", "compromise"],
+             "patch", "rce", "원격 코드", "flaw", "취약", "결함", "악용"],
+    "사고": ["해킹", "유출", "랜섬웨어", "침해", "공격", "뚫", "보안 사고", "디도스", "ddos", "피싱", "악성코드", "breach", "ransomware",
+            "hacked", "hacker", "해커", "leak", "stolen", "attack", "malware", "phishing", "compromise"],
     "규제": ["개인정보보호위원회", "개인정보위", "과기정통부", "과학기술정보통신부", "kisa", "과징금", "과태료", "고시",
             "개정", "법안", "시행령", "가이드라인", "안내서", "isms", "제재", "regulat", "fine", "sec ", "law"],
 }
 HOT_KW = ["긴급", "제로데이", "zero-day", "0-day", "actively exploited", "in the wild", "랜섬웨어", "ransomware",
           "유출", "과징금", "critical", "치명", "대규모", "breach"]
 KR_KW = ["국내", "한국", "korea", "삼성", "samsung", "sk", "kt", "lg", "쿠팡", "네이버", "카카오", "현대", "은행", "카드"]
-SEC_KW = sum(CAT_KW.values(), []) + ["보안", "security", "개인정보", "사이버"]
+# 위험도 H 낱말 (제목·요약에 있으면 H)
+BIZ_KW = ["미디어로그", "lg유플러스", "lgu+", "lg u+", "u+유모바일", "유플러스", "알뜰폰", "mvno"]
+LINUX_KW = ["linux", "리눅스", "커널", "kernel"]
+SEC_KW = sum(CAT_KW.values(), []) + ["보안", "security", "개인정보", "사이버", "통신", "이용자 보호", "스팸", "위치정보"] + BIZ_KW
 
 
 def log(*a):
@@ -205,12 +220,13 @@ def get_board(src):
     out = []
     for m in re.finditer(src["link_re"] + r"[^>]*>(.*?)</a>", text, re.S):
         href, inner = html.unescape(m.group(1)), m.group(2)
+        href = re.sub(r";jsessionid=[^?#]*", "", href)  # 접속마다 바뀌는 세션값은 빼야 같은 글로 알아봄
         t = re.search(r'<p class="title"[^>]*>(.*?)</p>', inner, re.S)
         inner = t.group(1) if t else re.sub(r'<span class="new">.*?</span>', "", inner, flags=re.S)
         title = clean(inner)
         if not title:
             continue
-        after = text[m.end(): m.end() + 1500]
+        after = text[m.end(): m.end() + src.get("date_span", 1500)]
         dm = re.search(r"(20\d{2}[-.]\d{2}[-.]\d{2})", after)
         out.append({"title": title, "link": urllib.parse.urljoin(src["base"], href),
                     "date": parse_date(dm.group(1)) if dm else None, "summary": ""})
@@ -235,22 +251,29 @@ def get_kev(src):
 def get_nvd(src):
     start = (NOW - dt.timedelta(hours=WINDOW_HOURS)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     end = NOW.strftime("%Y-%m-%dT%H:%M:%S.000Z")
-    url = f"{src['url']}?pubStartDate={start}&pubEndDate={end}&cvssV3Severity=CRITICAL&resultsPerPage=40"
-    data = json.loads(fetch_src(src, url))
+    # 치명적(9.0 이상) 6건 + 위험 높음(7.0~8.9) 4건. 2026-12-19 기준 36시간에 치명적 23건·높음 86건이라
+    # 다 받으면 H가 넘쳐서 점수 높은 순으로 자름 (무명 제품이 많음)
     out = []
-    for w in data.get("vulnerabilities", []):
-        c = w.get("cve", {})
-        desc = next((x["value"] for x in c.get("descriptions", []) if x.get("lang") == "en"), "")
-        score = ""
-        for m in c.get("metrics", {}).get("cvssMetricV31", []) + c.get("metrics", {}).get("cvssMetricV30", []):
-            score = m.get("cvssData", {}).get("baseScore", "")
-            break
-        out.append({"title": f"[치명적 {score}] {c.get('id')} {desc[:90]}",
-                    "link": f"https://nvd.nist.gov/vuln/detail/{c.get('id')}",
-                    "date": parse_date(c.get("published", "")[:19].replace("T", " ")) or NOW,
-                    "summary": desc[:200], "_s": float(score or 0)})
-    out.sort(key=lambda x: -x["_s"])
-    return out[:8]   # 치명적 CVE는 점수 높은 8건만 (무명 제품이 너무 많음)
+    for sev, label, keep in (("CRITICAL", "치명적", 6), ("HIGH", "위험 높음", 4)):
+        if out:
+            time.sleep(7)  # NVD는 열쇠 없이 30초에 5번까지
+        url = f"{src['url']}?pubStartDate={start}&pubEndDate={end}&cvssV3Severity={sev}&resultsPerPage=200"
+        data = json.loads(fetch_src(src, url))
+        part = []
+        for w in data.get("vulnerabilities", []):
+            c = w.get("cve", {})
+            desc = next((x["value"] for x in c.get("descriptions", []) if x.get("lang") == "en"), "")
+            score = ""
+            for m in c.get("metrics", {}).get("cvssMetricV31", []) + c.get("metrics", {}).get("cvssMetricV30", []):
+                score = m.get("cvssData", {}).get("baseScore", "")
+                break
+            part.append({"title": f"[{label} {score}] {c.get('id')} {desc[:90]}",
+                         "link": f"https://nvd.nist.gov/vuln/detail/{c.get('id')}",
+                         "date": parse_date(c.get("published", "")[:19].replace("T", " ")) or NOW,
+                         "summary": desc[:200], "_s": float(score or 0)})
+        part.sort(key=lambda x: -x["_s"])
+        out += part[:keep]
+    return out
 
 
 def parse_cisa_mail(raw):
@@ -304,19 +327,26 @@ def get_imap(src):
 KIND = {"rss": get_rss, "board": get_board, "kev": get_kev, "nvd": get_nvd, "imap": get_imap}
 
 
+def hit(w, text):
+    """낱말 찾기. 영어 낱말은 낱말 첫머리에서만 맞춤 ('flaws' 속 'law', 'define' 속 'fine' 오분류 방지)."""
+    if w.isascii() and w[:1].isalpha():
+        return re.search(r"(?<![a-z])" + re.escape(w), text) is not None
+    return w in text
+
+
 def classify(item, src):
     low = (re.sub(r"^\[[^\]]*\]\s*", "", item["title"]) + " " + item["summary"]).lower()  # [치명적 9.8] 같은 머리표는 점수에서 뺌
     cat = src.get("cat")
     if not cat:  # 제목으로 먼저 분류, 제목에 단서가 없을 때만 요약문까지 봄
         cat = "일반"
         for text in (item["title"].lower(), low):
-            best = max(CAT_KW, key=lambda k: sum(w in text for w in CAT_KW[k]))
-            if any(w in text for w in CAT_KW[best]):
+            best = max(CAT_KW, key=lambda k: sum(hit(w, text) for w in CAT_KW[k]))
+            if any(hit(w, text) for w in CAT_KW[best]):
                 cat = best
                 break
     score = src.get("boost", 0)
-    score += 2 * sum(w in low for w in HOT_KW)
-    if any(w in low for w in KR_KW):
+    score += 2 * sum(hit(w, low) for w in HOT_KW)
+    if any(hit(w, low) for w in KR_KW):
         score += 1
     if re.search(r"cve-\d{4}-\d+", low):
         score += 1
@@ -325,12 +355,72 @@ def classify(item, src):
     return cat, score
 
 
+def risk(item, src, cat):
+    """위험도 H/M/L (기준: 작업기록 2026-12-19 위험도 절). 어느 기준에도 안 걸리면 ''.
+    반환: (등급, 이유)"""
+    text = (item["title"] + " " + item.get("summary", "")).lower()
+    if src.get("lv"):
+        return src["lv"], src.get("why", "")
+    if any(hit(w, text) for w in BIZ_KW):
+        return "H", "통신 관련"
+    vuln = cat == "취약점" or re.search(r"cve-\d{4}-\d+", text)
+    # 커널은 윈도우 커널 글도 있어 윈도우가 같이 나오면 리눅스로 보지 않음
+    if vuln and (any(hit(w, text) for w in ("linux", "리눅스"))
+                 or (any(hit(w, text) for w in ("커널", "kernel")) and not re.search(r"windows|윈도우", text))):
+        return "H", "리눅스"
+    # 실제 공격에 쓰이는 취약점은 CISA KEV와 같은 급으로 H
+    if vuln and re.search(r"exploited|in the wild|under (?:active )?attack|targeted in attacks|zero-day|0-day|제로데이|공격에 악용|실제 악용|악용 중|악용되고", text):
+        return "H", "실제 악용"
+    m = re.search(r"\[(?:치명적|위험 높음) (\d+(?:\.\d+)?)\]", item["title"])
+    if m:
+        scores = [float(m.group(1))]
+    else:  # 기사 속 'CVSS 9.8', 'CVSS score: 9.8' — 'CVSS 3.1'·'CVSS v4.0' 같은 판 번호는 빼고 가장 높은 점수
+        t2 = re.sub(r"cvss\s*v?[234]\.[01](?![0-9])", "cvss ", text)
+        scores = [float(x) for x in re.findall(r"cvss[^0-9]{0,30}(\d{1,2}\.\d)", t2)]
+    scores = [x for x in scores if 0 < x <= 10]
+    if scores:
+        s = max(scores)
+        return ("H" if s >= 7 else "M" if s >= 4 else "L"), f"CVSS {s:g}"
+    if vuln:
+        return "M", "취약점"
+    if cat == "사고":
+        return "M", "해킹 사례"
+    if cat == "규제":
+        return ("M", "국내 규제") if item.get("region", src.get("region")) == "국내" else ("L", "해외 규제")
+    return "", ""
+
+
 def norm_title(t):
     t = re.sub(r"\s+-\s+[^-]{1,30}$", "", t)  # 구글뉴스 " - 매체명" 제거
     return re.sub(r"[\W_]+", "", t.lower())[:60]
 
 
+LV_ORDER = {"H": 0, "M": 1, "L": 2}
+
+
+def rebuild_page():
+    """수집·발송 없이 docs/news.json 의 글마다 위험도를 다시 매기고 docs/index.html 을 다시 만든다.
+    (밤·이른 아침에 화면만 고칠 때 사용: python collect.py --rebuild-page)"""
+    hist_file = os.path.join(DOCS, "news.json")
+    with open(hist_file, encoding="utf-8") as f:
+        data = json.load(f)
+    by_name = {s["name"]: s for s in SOURCES}
+    for r in data["runs"]:
+        for it in r["items"]:
+            src = by_name.get(it["source"])
+            if src:  # 분류 기준이 바뀌었을 수 있으니 분류·점수도 다시 매김
+                it["cat"], it["score"] = classify(it, src)
+            it["lv"], it["why"] = risk(it, src or {"region": it.get("region", "")}, it.get("cat", "일반"))
+    with open(hist_file, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+    write_page(data["runs"], data["updated"])
+    n = [it["lv"] for r in data["runs"] for it in r["items"]]
+    log(f"화면 다시 만듦: H {n.count('H')} · M {n.count('M')} · L {n.count('L')} · 없음 {n.count('')}")
+
+
 def main():
+    if "--rebuild-page" in sys.argv:
+        return rebuild_page()
     os.makedirs(os.path.dirname(STATE_FILE), exist_ok=True)
     os.makedirs(DOCS, exist_ok=True)
     first_run = not os.path.exists(STATE_FILE)
@@ -359,19 +449,20 @@ def main():
             if it["date"] and (NOW - it["date"]).total_seconds() > win * 3600:
                 continue
             low = (it["title"] + " " + it["summary"]).lower()
-            if src.get("only_kw") and not any(w in low for w in SEC_KW):
+            if src.get("only_kw") and not any(hit(w, low) for w in SEC_KW):
                 continue
             nt = norm_title(it["title"])
             if nt in seen_titles:
                 continue
             seen_titles.add(nt)
             cat, score = classify(it, src)
+            lv, why = risk(it, src, cat)
             new_items.append({"title": it["title"], "link": it["link"], "source": src["name"],
-                              "region": src["region"], "cat": cat, "score": score,
+                              "region": src["region"], "cat": cat, "score": score, "lv": lv, "why": why,
                               "date": (it["date"] or NOW).astimezone(KST).strftime("%m-%d %H:%M"),
                               "summary": it["summary"]})
 
-    new_items.sort(key=lambda x: -x["score"])
+    new_items.sort(key=lambda x: (LV_ORDER.get(x["lv"], 3), -x["score"]))
 
     # 오래된 기록 정리 (14일)
     cutoff = NOW - dt.timedelta(days=14)
@@ -442,7 +533,8 @@ def send_telegram(items, status, run_at):
     e = html.escape
     lines = [f"<b>보안 뉴스 {run_at}</b> · 새 글 {len(items)}건"]
     for it in items[:TELEGRAM_TOP]:
-        lines.append(f"{CAT_ICON.get(it['cat'], '📰')} [{it['region']}·{it['cat']}] "
+        tag = f"<b>[{it['lv']}]</b> " if it.get("lv") else ""
+        lines.append(f"{tag}{CAT_ICON.get(it['cat'], '📰')} [{it['region']}·{it['cat']}] "
                      f"<a href=\"{e(it['link'])}\">{e(it['title'][:110])}</a> <i>{e(it['source'])}</i>")
     if len(items) > TELEGRAM_TOP:
         lines.append(f"…외 {len(items) - TELEGRAM_TOP}건")
@@ -472,8 +564,15 @@ def send_mail(items, status, run_at):
         log("메일: 새 글 없음, 안 보냄")
         return
     e = html.escape
+    lv_style = {"H": "background:#FF6A1A;color:#10306F", "M": "background:#1E5BD8;color:#FFFFFF",
+                "L": "color:#1E5BD8;border:1.5px solid #1E5BD8"}
+
+    def tag(lv):
+        return (f"<span style='display:inline-block;min-width:20px;padding:1px 5px;border-radius:5px;"
+                f"font-weight:800;text-align:center;{lv_style[lv]}'>{lv}</span>" if lv in lv_style else "")
     rows = "".join(
-        f"<tr><td style='padding:6px;border:1px solid #2F5FA8'>{e(it['region'])}·{e(it['cat'])}</td>"
+        f"<tr><td style='padding:6px;border:1px solid #2F5FA8;text-align:center'>{tag(it.get('lv'))}</td>"
+        f"<td style='padding:6px;border:1px solid #2F5FA8'>{e(it['region'])}·{e(it['cat'])}</td>"
         f"<td style='padding:6px;border:1px solid #2F5FA8'><a href='{e(it['link'])}'>{e(it['title'])}</a></td>"
         f"<td style='padding:6px;border:1px solid #2F5FA8'>{e(it['source'])}</td>"
         f"<td style='padding:6px;border:1px solid #2F5FA8'>{e(it['date'])}</td></tr>" for it in items)
@@ -482,7 +581,7 @@ def send_mail(items, status, run_at):
     body = (f"<h2 style='color:#111827'>보안 뉴스 {run_at} · 새 글 {len(items)}건</h2>"
             + (f"<p><a href='{e(page)}'>웹페이지에서 보기</a></p>" if page else "")
             + "<table style='border-collapse:collapse;font-size:14px'>"
-              "<tr style='background:#111827;color:#A3E635'><th>분류</th><th>제목</th><th>출처</th><th>시각</th></tr>"
+              "<tr style='background:#111827;color:#A3E635'><th>위험도</th><th>분류</th><th>제목</th><th>출처</th><th>시각</th></tr>"
             + rows + "</table>"
             + (f"<p style='color:#E8400F'>수집 실패: {e(', '.join(fails))}</p>" if fails else ""))
     msg = MIMEText(body, "html", "utf-8")

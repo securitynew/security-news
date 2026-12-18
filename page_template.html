@@ -8,8 +8,8 @@
 <style>
   /* 생기 조합: 블루 #1E5BD8 (주색) · 크림 #F6EBD4 (받침색) · 오렌지 #FF6A1A (강조색)
      글자색 #10306F, 보조 글 #36508C 는 주색 블루를 어둡게 한 같은 계열. 회색 없음.
-     디자인 기준: impeccable(가벼운 판) — 카드 나열·큰 숫자 타일·왼쪽 굵은 띠·기호 아이콘을 빼고
-     시간 열이 있는 목록(신문 단신 모양)으로. 글꼴 Pretendard(OFL). */
+     디자인 기준: impeccable(가벼운 판) — 맨 위 '꼭 볼 것'은 H 글만 옆으로 넘기는 카드뉴스(분류 색 면 + 큰 제목),
+     나머지는 시간 열 + 위험도 태그가 있는 목록. 글꼴 Pretendard(OFL). */
   :root { --blue:#1E5BD8; --cream:#F6EBD4; --orange:#FF6A1A; --ink:#10306F; --sub:#36508C;
           --paper:#FFFBF3; --rule:rgba(30,91,216,.16); }
   * { box-sizing:border-box; }
@@ -58,23 +58,47 @@
           background:var(--paper); font-size:13px; }
   .warn b { font-weight:800; }
 
-  /* 지금 꼭 볼 것: 한 덩어리(종이 판) 안에 큰 제목 */
-  .must { margin:16px 0 4px; background:var(--paper); border-radius:16px; padding:14px 16px 6px;
-          box-shadow:0 8px 20px -12px rgba(16,48,111,.45); }
-  .must h2 { margin:0 0 2px; font-size:14px; font-weight:800; color:#C94A0A; letter-spacing:0; }
-  .must h2 { display:flex; justify-content:space-between; align-items:baseline; gap:8px; }
-  .must h2 span { font-size:12px; font-weight:600; color:var(--sub); }
-  .must .row { grid-template-columns:1fr; padding:10px 0 12px; margin:0; border-top:0; border-radius:0; }
-  .must .row + .row { border-top:1px solid var(--rule); }
-  .must .t { font-size:17px; line-height:1.38; }
-  .must .row:hover { background:transparent; }
-  .must .row:hover .t { color:var(--blue); }
+  /* 위험도 태그: H 주황 면 + 진한 글자 / M 파랑 면 + 흰 글자 / L 테두리만. 모든 글에서 제목 앞 같은 자리 */
+  .lv { display:inline-flex; align-items:center; justify-content:center; width:24px; height:22px; border-radius:6px;
+        font-size:13px; font-weight:800; line-height:1; font-variant-numeric:tabular-nums; }
+  .lv-H { background:var(--orange); color:var(--ink); }
+  .lv-M { background:var(--blue); color:#fff; }
+  .lv-L { box-shadow:inset 0 0 0 1.5px var(--blue); color:var(--blue); }
+
+  /* 지금 꼭 볼 것: 카드뉴스 (한 장에 소식 하나, 분류 색 면 + 큰 제목, 옆으로 넘김) */
+  .must { margin:18px 0 6px; }
+  .must-h { display:flex; align-items:center; gap:8px; margin-bottom:10px; }
+  .must-h h2 { margin:0; font-size:17px; font-weight:800; color:var(--ink); letter-spacing:-0.02em; }
+  .must-h .sum { font-size:12.5px; font-weight:600; color:var(--sub); font-variant-numeric:tabular-nums; }
+  .must-h .nav { margin-left:auto; display:flex; gap:6px; }
+  .nav button { width:32px; height:32px; border:0; border-radius:999px; background:var(--paper); color:var(--blue);
+                display:grid; place-items:center; cursor:pointer; box-shadow:0 2px 6px -2px rgba(16,48,111,.35); }
+  .nav button:hover { background:var(--blue); color:var(--paper); }
+  .nav button:disabled { opacity:.35; cursor:default; background:var(--paper); color:var(--blue); }
+  .track { display:flex; gap:10px; overflow-x:auto; scroll-snap-type:x mandatory; scroll-padding:0 18px;
+           margin:0 -18px; padding:2px 18px 14px; scrollbar-width:none; overscroll-behavior-x:contain; }
+  .track::-webkit-scrollbar { display:none; }
+  .card { flex:0 0 86%; scroll-snap-align:start; min-height:184px; border-radius:18px; padding:16px 18px 15px;
+          display:flex; flex-direction:column; gap:10px; box-shadow:0 10px 22px -14px rgba(16,48,111,.7);
+          transition:transform .18s cubic-bezier(.16,1,.3,1); }
+  .card:hover { transform:translateY(-2px); }
+  .card .top2 { display:flex; align-items:center; gap:8px; font-size:13px; font-weight:800; }
+  .card .lv { box-shadow:0 0 0 2px var(--paper); }
+  .card .ct { font-size:22px; font-weight:800; line-height:1.34; letter-spacing:-0.025em; word-break:keep-all;
+              overflow-wrap:anywhere; text-wrap:pretty; display:-webkit-box; -webkit-line-clamp:4;
+              -webkit-box-orient:vertical; overflow:hidden; }
+  .card .foot2 { margin-top:auto; display:flex; flex-wrap:wrap; gap:4px 10px; font-size:12.5px; font-weight:600; }
+  .f-취약점 { background:var(--blue); color:var(--paper); }
+  .f-사고 { background:var(--orange); color:var(--ink); }
+  .f-규제 { background:var(--ink); color:var(--cream); }
+  .f-일반 { background:var(--paper); color:var(--ink); box-shadow:inset 0 0 0 1.5px var(--blue), 0 10px 22px -14px rgba(16,48,111,.7); }
+  .f-취약점 .foot2, .f-규제 .foot2 { color:var(--cream); }
 
   .day { display:flex; justify-content:space-between; align-items:baseline; margin:26px 0 4px;
          font-size:14px; font-weight:800; color:var(--blue); }
   .day span { font-size:12px; font-weight:600; color:var(--sub); font-variant-numeric:tabular-nums; }
 
-  .row { display:grid; grid-template-columns:46px 1fr; gap:0 10px; padding:11px 8px 12px; margin:0 -8px;
+  .row { display:grid; grid-template-columns:42px 24px 1fr; gap:0 10px; padding:11px 8px 12px; margin:0 -8px;
          border-top:1px solid var(--rule); border-radius:10px; }
   .day + .row { border-top-color:transparent; }
   .row:hover { background:var(--paper); border-top-color:transparent; }
@@ -91,8 +115,12 @@
   .k-규제::before { background:transparent; box-shadow:inset 0 0 0 1.5px currentColor; }
   .k-일반 { color:var(--sub); font-weight:600; }
   .k-일반::before { display:none; }
-  .fresh { padding:0 7px; border-radius:999px; background:var(--orange); color:var(--ink); font-size:11.5px; font-weight:800; }
-  .urg { padding:0 7px; border-radius:999px; background:var(--blue); color:var(--paper); font-size:11.5px; font-weight:800; }
+  .row .lv { margin-top:1px; }
+  .why { font-weight:700; color:var(--ink); }
+  /* '새 글'은 H 태그(주황)와 헷갈리지 않게 파랑 글자 + 점 */
+  .fresh { display:inline-flex; align-items:center; gap:4px; color:var(--blue); font-weight:800; }
+  .fresh::before { content:""; width:6px; height:6px; border-radius:50%; background:currentColor; }
+  .card .fresh { color:inherit; }
 
   .empty { text-align:center; padding:48px 0; color:var(--sub); }
   footer { font-size:11.5px; text-align:center; padding:0 0 18px; color:var(--sub); }
@@ -113,7 +141,11 @@
 <footer id="foot"></footer>
 <script>
 const DATA = /*__DATA__*/null;
-const HOT = 5;                       // 이 점수 이상이면 '꼭 볼 것'
+// '꼭 볼 것'은 H 글 중에서: 통신·회사 → 정부 보도자료 → 실제 악용 → 리눅스 → CVSS 순, 같으면 점수·최신순
+const WHY_RANK = {"통신 관련":0, "회사 보도자료":0, "정부 보도자료":1, "실제 악용":2, "리눅스":3};
+const MUST_MAX = 8;
+const LV_NAME = {H:"위험도 1등급(높음)", M:"위험도 2등급(보통)", L:"위험도 3등급(낮음)"};
+const PLAIN_WHY = ["취약점","해킹 사례","국내 규제","해외 규제",""];   // 분류와 같은 말이라 따로 안 적음
 let cat = "전체", reg = "전체", q = "";
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
@@ -151,27 +183,49 @@ const items = [], seenLink = new Set();
 }));
 
 function pass(i, ignoreCat) {
-  if (!ignoreCat && cat === "긴급" && i.score < HOT) return false;
-  if (!ignoreCat && !["전체","긴급"].includes(cat) && i.cat !== cat) return false;
+  if (!ignoreCat && cat === "H" && i.lv !== "H") return false;
+  if (!ignoreCat && !["전체","H"].includes(cat) && i.cat !== cat) return false;
   if (reg !== "전체" && i.region !== reg) return false;
   if (q && !(i.title + " " + i.source).toLowerCase().includes(q.toLowerCase())) return false;
   return true;
 }
-function row(i, big) {
+const tag = lv => lv ? `<span class="lv lv-${lv}" title="${LV_NAME[lv]}" aria-label="${LV_NAME[lv]}">${lv}</span>` : "";
+function row(i) {
   return `<a class="row" href="${esc(i.link)}" target="_blank" rel="noopener">
-    ${big ? "" : `<div class="hm">${hm(i.d)}</div>`}
+    <div class="hm">${hm(i.d)}</div><div>${tag(i.lv)}</div>
     <div><div class="t">${esc(i.title)}</div>
       <div class="meta"><span class="cat k-${esc(i.cat)}">${esc(i.cat)}</span>
-        <span>${esc(i.region)} · ${esc(i.source)}</span>${big ? `<span>${ago(i.d)}</span>` : ""}
-        ${!big && i.score >= HOT ? '<span class="urg">긴급</span>' : ""}
+        ${PLAIN_WHY.includes(i.why || "") ? "" : `<span class="why">${esc(i.why)}</span>`}
+        <span>${esc(i.region)} · ${esc(i.source)}</span>
         ${i.latest ? '<span class="fresh">새 글</span>' : ""}</div></div></a>`;
+}
+function card(i) {
+  return `<a class="card f-${esc(i.cat)}" href="${esc(i.link)}" target="_blank" rel="noopener">
+    <div class="top2">${tag(i.lv)}<span>${esc(i.why || i.cat)}</span></div>
+    <div class="ct">${esc(i.title)}</div>
+    <div class="foot2"><span>${esc(i.cat)} · ${esc(i.region)} · ${esc(i.source)}</span><span>${ago(i.d)}</span>
+      ${i.latest ? '<span class="fresh">새 글</span>' : ""}</div></a>`;
+}
+const ARROW = d => `<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
+function wireTrack() {
+  const t = document.getElementById("track"); if (!t) return;
+  const [prev, next] = document.querySelectorAll(".nav button"), pos = document.getElementById("pos");
+  const step = () => t.firstElementChild.getBoundingClientRect().width + 10;
+  const sync = () => {
+    const n = t.children.length, k = Math.min(n, Math.round(t.scrollLeft / step()) + 1);
+    pos.textContent = `${k} / ${n}`;
+    prev.disabled = t.scrollLeft < 4; next.disabled = t.scrollLeft + t.clientWidth >= t.scrollWidth - 4;
+  };
+  prev.onclick = () => t.scrollBy({left: -step(), behavior: "smooth"});
+  next.onclick = () => t.scrollBy({left: step(), behavior: "smooth"});
+  t.onscroll = sync; sync();
 }
 function render() {
   const day = items.filter(i => Date.now() - i.d < 864e5 && pass(i, true));
-  const n = c => c === "긴급" ? day.filter(i => i.score >= HOT).length : day.filter(i => i.cat === c).length;
-  document.getElementById("tiles").innerHTML = ["긴급","취약점","사고","규제"].map(c =>
-    `<button class="tab${c === "긴급" ? " hot" : ""}${cat === c ? " on" : ""}" data-c="${c}" aria-pressed="${cat === c}">
-       ${c}<span class="n">${n(c)}</span></button>`).join("");
+  const n = c => c === "H" ? day.filter(i => i.lv === "H").length : day.filter(i => i.cat === c).length;
+  document.getElementById("tiles").innerHTML = ["H","취약점","사고","규제"].map(c =>
+    `<button class="tab${c === "H" ? " hot" : ""}${cat === c ? " on" : ""}" data-c="${c}" aria-pressed="${cat === c}">
+       ${c === "H" ? "위험 H" : c}<span class="n">${n(c)}</span></button>`).join("");
   document.getElementById("seg").innerHTML = ["전체","국내","해외"].map(r =>
     `<button class="${reg === r ? "on" : ""}" data-r="${r}" aria-pressed="${reg === r}">${r}</button>`).join("");
   document.getElementById("when").innerHTML = DATA
@@ -184,9 +238,14 @@ function render() {
   if (fails.length) h += `<div class="warn">이번 수집에서 못 가져온 곳: <b>${esc(fails.join(", "))}</b> · 다음 수집 때 다시 시도합니다</div>`;
 
   const list = items.filter(i => pass(i)).sort((a, b) => b.d - a.d);
-  const hot = cat === "전체" ? list.filter(i => i.score >= HOT && Date.now() - i.d < 2*864e5)
-                                  .sort((a, b) => b.score - a.score).slice(0, 5) : [];
-  if (hot.length) h += `<section class="must"><h2>지금 꼭 볼 것<span>최근 2일 중요도 상위 ${hot.length}건</span></h2>${hot.map(i => row(i, true)).join("")}</section>`;
+  const rank = i => WHY_RANK[i.why] ?? 4;
+  const hAll = cat === "전체" ? list.filter(i => i.lv === "H" && Date.now() - i.d < 2*864e5) : [];
+  const hot = hAll.slice().sort((a, b) => rank(a) - rank(b) || b.score - a.score || b.d - a.d).slice(0, MUST_MAX);
+  if (hot.length) h += `<section class="must" aria-label="지금 꼭 볼 것">
+    <div class="must-h"><h2>지금 꼭 볼 것</h2><span class="sum">최근 2일 H ${hAll.length}건 중 <b id="pos"></b></span>
+      <div class="nav"><button type="button" aria-label="이전 소식">${ARROW("M10 3L5 8l5 5")}</button>
+      <button type="button" aria-label="다음 소식">${ARROW("M6 3l5 5-5 5")}</button></div></div>
+    <div class="track" id="track" tabindex="0">${hot.map(card).join("")}</div></section>`;
   const hotSet = new Set(hot);
   const rest = list.filter(i => !hotSet.has(i));
   const cnt = {}; rest.forEach(i => { const l = dayLabel(i.d); cnt[l] = (cnt[l] || 0) + 1; });
@@ -194,9 +253,10 @@ function render() {
   rest.forEach(i => {
     const lab = dayLabel(i.d);
     if (lab !== last) { h += `<div class="day">${lab}<span>${cnt[lab]}건</span></div>`; last = lab; }
-    h += row(i, false);
+    h += row(i);
   });
   main.innerHTML = h || '<div class="empty">조건에 맞는 글이 없습니다.<br>분류나 검색어를 바꿔 보세요.</div>';
+  wireTrack();
   document.getElementById("foot").textContent = `최근 7일 ${items.length}건 · 국내외 보안 뉴스 자동 수집`;
 }
 document.getElementById("tiles").onclick = e => { const b = e.target.closest("[data-c]"); if (b) { cat = cat === b.dataset.c ? "전체" : b.dataset.c; render(); } };
