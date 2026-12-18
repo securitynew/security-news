@@ -1,6 +1,93 @@
 {
- "updated": "2026-12-18 20:28",
+ "updated": "2026-12-18 20:30",
  "runs": [
+  {
+   "run_at": "2026-12-18 20:30",
+   "items": [
+    {
+     "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+     "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+     "source": "BleepingComputer",
+     "region": "해외",
+     "cat": "취약점",
+     "score": 2,
+     "date": "12-18 20:24",
+     "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]"
+    }
+   ],
+   "status": [
+    {
+     "name": "보안뉴스",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "데일리시큐",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "KISA 보도자료",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "KISA 공지",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "구글뉴스",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "보호나라 보안공지",
+     "ok": true,
+     "count": 15
+    },
+    {
+     "name": "과기정통부",
+     "ok": false,
+     "error": "<urlopen error timed out>"
+    },
+    {
+     "name": "개인정보위",
+     "ok": false,
+     "error": "<urlopen error timed out>"
+    },
+    {
+     "name": "CISA KEV",
+     "ok": true,
+     "count": 3
+    },
+    {
+     "name": "NVD 치명적 CVE",
+     "ok": true,
+     "count": 8
+    },
+    {
+     "name": "CISA 권고(메일)",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "name": "BleepingComputer",
+     "ok": true,
+     "count": 15
+    },
+    {
+     "name": "The Hacker News",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "SecurityWeek",
+     "ok": true,
+     "count": 10
+    }
+   ]
+  },
   {
    "run_at": "2026-12-18 20:28",
    "items": [],
