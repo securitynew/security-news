@@ -5,7 +5,8 @@
 환경변수 (없으면 해당 기능은 건너뜀)
   TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID   텔레그램 알림
   SMTP_USER, SMTP_PASS, MAIL_TO          Gmail 메일 (SMTP_PASS = Gmail 앱 비밀번호)
-  KR_PROXY                               국내 사이트가 막힐 때 쓸 집 중계기 (예: http://주소:포트)
+  KR_RELAY_URL, KR_RELAY_KEY             국내 사이트가 막힐 때만 쓰는 집 중계기 (주소·열쇠, 깃허브 비밀값에만)
+  KR_PROXY                               (예비) 일반 프록시 방식
   PAGE_URL                               위젯 웹페이지 주소 (알림에 링크로 넣음)
 """
 import datetime as dt
@@ -18,6 +19,7 @@ import smtplib
 import ssl
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -102,6 +104,9 @@ def fetch_src(src, url=None):
     """국내 출처는 직접 접속이 실패하면 KR_PROXY(집 중계기)로 다시 시도."""
     url = url or src["url"]
     proxy = os.environ.get("KR_PROXY", "").strip()
+    if os.environ.get("RELAY_TEST") == "1" and src["name"] == "과기정통부" and relay_ready():
+        log(f"  {src['name']}: 중계기 시험 (직접 접속 건너뜀)")
+        return fetch_relay(url)
     try:
         return fetch(url)
     except Exception as e:
@@ -111,10 +116,34 @@ def fetch_src(src, url=None):
         try:
             return fetch(url, timeout=45)
         except Exception:
+            if src["region"] == "국내" and relay_ready():
+                log(f"  {src['name']}: 재시도 실패 → 집 중계기로 시도")
+                return fetch_relay(url)
             if src["region"] == "국내" and proxy:
-                log(f"  {src['name']}: 재시도 실패 → 중계기로 시도")
+                log(f"  {src['name']}: 재시도 실패 → 프록시로 시도")
                 return fetch(url, proxy=proxy, timeout=45)
             raise
+
+
+def relay_ready():
+    return bool(os.environ.get("KR_RELAY_URL", "").strip() and os.environ.get("KR_RELAY_KEY", "").strip())
+
+
+def fetch_relay(url):
+    """집 중계기(국내 인터넷)로 페이지를 대신 연다. 국내 출처가 직접 실패했을 때만, 한 번만 부른다.
+    주소·열쇠는 깃허브 비밀값에만 있고 코드·기록에는 남기지 않는다."""
+    base = os.environ["KR_RELAY_URL"].strip().rstrip("/")
+    req = urllib.request.Request(f"{base}/get?url={urllib.parse.quote(url, safe='')}",
+                                 headers={"X-Key": os.environ["KR_RELAY_KEY"].strip(), "User-Agent": UA})
+    try:
+        with urllib.request.urlopen(req, timeout=100) as r:
+            st = r.headers.get("X-Status", "")
+            raw = r.read()
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"중계기 응답 {e.code}" + (" (중계기 응답 없음)" if e.code == 504 else ""))
+    if st and not st.startswith("2"):
+        raise RuntimeError(f"중계기 경유 원래 사이트 상태 {st}")
+    return raw.decode("utf-8", errors="replace")
 
 
 def clean(s):

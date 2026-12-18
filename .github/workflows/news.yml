@@ -4,7 +4,12 @@ on:
   schedule:
     # 한국시간 08:45, 14:45, 17:45 (UTC 기준). 깃허브 예약 실행은 보통 5~20분 늦게 시작하므로 15분 앞당김.
     - cron: "45 23,5,8 * * *"
-  workflow_dispatch: {}   # 깃허브 화면에서 '지금 실행' 버튼
+  workflow_dispatch:      # 깃허브 화면에서 '지금 실행' 버튼
+    inputs:
+      relay_test:
+        description: "중계기 시험 (과기정통부를 중계기로만 열어 봄)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -30,6 +35,9 @@ jobs:
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
           KR_PROXY: ${{ secrets.KR_PROXY }}
+          KR_RELAY_URL: ${{ secrets.KR_RELAY_URL }}
+          KR_RELAY_KEY: ${{ secrets.KR_RELAY_KEY }}
+          RELAY_TEST: ${{ inputs.relay_test && '1' || '' }}
           PAGE_URL: ${{ vars.PAGE_URL }}
         run: python collect.py
       - name: 기록 저장
