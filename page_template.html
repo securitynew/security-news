@@ -62,6 +62,8 @@
   .must { margin:16px 0 4px; background:var(--paper); border-radius:16px; padding:14px 16px 6px;
           box-shadow:0 8px 20px -12px rgba(16,48,111,.45); }
   .must h2 { margin:0 0 2px; font-size:14px; font-weight:800; color:#C94A0A; letter-spacing:0; }
+  .must h2 { display:flex; justify-content:space-between; align-items:baseline; gap:8px; }
+  .must h2 span { font-size:12px; font-weight:600; color:var(--sub); }
   .must .row { grid-template-columns:1fr; padding:10px 0 12px; margin:0; border-top:0; border-radius:0; }
   .must .row + .row { border-top:1px solid var(--rule); }
   .must .t { font-size:17px; line-height:1.38; }
@@ -184,7 +186,7 @@ function render() {
   const list = items.filter(i => pass(i)).sort((a, b) => b.d - a.d);
   const hot = cat === "전체" ? list.filter(i => i.score >= HOT && Date.now() - i.d < 2*864e5)
                                   .sort((a, b) => b.score - a.score).slice(0, 5) : [];
-  if (hot.length) h += `<section class="must"><h2>지금 꼭 볼 것</h2>${hot.map(i => row(i, true)).join("")}</section>`;
+  if (hot.length) h += `<section class="must"><h2>지금 꼭 볼 것<span>최근 2일 중요도 상위 ${hot.length}건</span></h2>${hot.map(i => row(i, true)).join("")}</section>`;
   const hotSet = new Set(hot);
   const rest = list.filter(i => !hotSet.has(i));
   const cnt = {}; rest.forEach(i => { const l = dayLabel(i.d); cnt[l] = (cnt[l] || 0) + 1; });
