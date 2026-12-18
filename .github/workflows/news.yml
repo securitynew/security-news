@@ -1,0 +1,41 @@
+name: 보안뉴스 수집
+
+on:
+  schedule:
+    # 한국시간 08:45, 14:45, 17:45 (UTC 기준). 깃허브 예약 실행은 보통 5~20분 늦게 시작하므로 15분 앞당김.
+    - cron: "45 23,5,8 * * *"
+  workflow_dispatch: {}   # 깃허브 화면에서 '지금 실행' 버튼
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 수집·발송
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          KR_PROXY: ${{ secrets.KR_PROXY }}
+          PAGE_URL: ${{ vars.PAGE_URL }}
+        run: python collect.py
+      - name: 기록 저장
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add state docs
+          git diff --cached --quiet || git commit -m "수집 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
+          git push

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>보안 뉴스</title>
+<style>
+  /* 생기 조합: 블루 #1E5BD8 (주색) · 크림 #F6EBD4 (받침색) · 오렌지 #FF6A1A (강조색)
+     글자색 #10306F 는 주색 블루를 어둡게 한 같은 계열 */
+  :root { --blue:#1E5BD8; --cream:#F6EBD4; --orange:#FF6A1A; --ink:#10306F; --paper:#FFFBF3; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--cream); color:var(--ink);
+         font:15px/1.5 "Pretendard","Malgun Gothic","Apple SD Gothic Neo",sans-serif; }
+  a { color:inherit; }
+  header { background:var(--blue); color:var(--paper); padding:14px 16px 12px; position:sticky; top:0; z-index:5; }
+  .top { display:flex; align-items:baseline; justify-content:space-between; gap:10px; }
+  h1 { margin:0; font-size:20px; letter-spacing:-0.5px; }
+  .when { font-size:12px; text-align:right; line-height:1.35; }
+  .tiles { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; margin-top:12px; }
+  .tile { border:2px solid var(--paper); background:transparent; color:var(--paper); border-radius:10px;
+          padding:6px 4px; cursor:pointer; font:inherit; text-align:center; }
+  .tile b { display:block; font-size:22px; line-height:1.1; }
+  .tile span { font-size:12px; }
+  .tile.hot { border-color:var(--orange); background:var(--orange); }
+  .tile.on { background:var(--paper); color:var(--blue); }
+  .tile.hot.on { background:var(--paper); color:var(--orange); }
+  .bar { display:flex; gap:6px; margin-top:10px; }
+  .seg { display:flex; border:2px solid var(--paper); border-radius:8px; overflow:hidden; flex:none; }
+  .seg button { border:0; background:transparent; color:var(--paper); padding:4px 10px; font:inherit; font-size:13px; cursor:pointer; }
+  .seg button.on { background:var(--paper); color:var(--blue); font-weight:bold; }
+  .q { flex:1; min-width:0; border:2px solid var(--paper); border-radius:8px; background:var(--paper);
+       color:var(--ink); padding:4px 10px; font:inherit; font-size:13px; }
+  main { padding:12px 14px 30px; }
+  .warn { background:var(--paper); border:2px solid var(--orange); border-radius:10px; padding:8px 12px;
+          font-size:13px; margin-bottom:12px; }
+  h2 { font-size:14px; margin:18px 0 8px; color:var(--blue); display:flex; align-items:center; gap:6px; }
+  h2.hot { color:var(--orange); }
+  .card { display:block; text-decoration:none; background:var(--paper); border-radius:12px; padding:12px 14px;
+          margin-bottom:8px; border:2px solid var(--paper); }
+  .card:hover { border-color:var(--blue); }
+  .card.hot { border-left:6px solid var(--orange); }
+  .card.hot .t { font-size:16px; }
+  .meta { display:flex; flex-wrap:wrap; align-items:center; gap:6px; font-size:12px; margin-bottom:4px; }
+  .chip { border-radius:5px; padding:0 7px; font-weight:bold; font-size:12px; border:1.5px solid var(--blue); }
+  .c-취약점 { background:var(--blue); color:var(--paper); }
+  .c-사고 { background:var(--orange); border-color:var(--orange); color:var(--paper); }
+  .c-규제 { background:var(--paper); color:var(--blue); }
+  .c-일반 { background:var(--cream); color:var(--ink); }
+  .new { color:var(--orange); font-weight:bold; }
+  .t { font-weight:bold; font-size:15px; line-height:1.4; word-break:keep-all; overflow-wrap:anywhere; }
+  .empty { text-align:center; padding:30px 0; }
+  footer { font-size:11px; text-align:center; padding:0 0 16px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="top"><h1>보안 뉴스</h1><div class="when" id="when"></div></div>
+  <div class="tiles" id="tiles"></div>
+  <div class="bar">
+    <div class="seg" id="seg"></div>
+    <input class="q" id="q" type="search" placeholder="검색 (예: 랜섬웨어, CVE)">
+  </div>
+</header>
+<main id="main"></main>
+<footer id="foot"></footer>
+<script>
+const DATA = /*__DATA__*/null;
+const HOT = 5;                       // 이 점수 이상이면 '꼭 볼 것'
+let cat = "전체", reg = "전체", q = "";
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+// 'MM-DD HH:MM'(한국시간) → Date
+function toDate(s, runAt) {
+  const y = (runAt || "").slice(0, 4) || new Date().getFullYear();
+  const d = new Date(`${y}-${s.slice(0,5)}T${s.slice(6)}:00+09:00`);
+  return d > new Date(Date.now() + 864e5) ? new Date(d.setFullYear(y - 1)) : d;
+}
+function ago(d) {
+  const m = Math.round((Date.now() - d) / 6e4);
+  if (m < 60) return `${Math.max(m,1)}분 전`;
+  if (m < 1440) return `${Math.round(m/60)}시간 전`;
+  return `${Math.round(m/1440)}일 전`;
+}
+function dayLabel(d) {
+  const k = x => new Date(x.getTime() + 9*36e5).toISOString().slice(0,10);
+  const today = k(new Date()), yest = k(new Date(Date.now() - 864e5)), dk = k(d);
+  if (dk === today) return "오늘";
+  if (dk === yest) return "어제";
+  return `${+dk.slice(5,7)}월 ${+dk.slice(8,10)}일`;
+}
+function nextRun() {   // 예약: 한국시간 08:45, 14:45, 17:45 (실제 시작은 보통 몇 분 늦음)
+  const now = new Date(Date.now() + 9*36e5), mins = now.getUTCHours()*60 + now.getUTCMinutes();
+  const slot = [525, 885, 1065].find(s => s > mins);
+  return slot ? `${String(Math.floor(slot/60)).padStart(2,"0")}:${slot%60}` : "내일 08:45";
+}
+
+// 모든 수집분을 한 목록으로 (같은 링크는 한 번만)
+const items = [], seenLink = new Set();
+(DATA ? DATA.runs : []).forEach((r, ri) => r.items.forEach(i => {
+  if (seenLink.has(i.link)) return; seenLink.add(i.link);
+  items.push({...i, d: toDate(i.date, r.run_at), latest: ri === 0});
+}));
+
+function pass(i, ignoreCat) {
+  if (!ignoreCat && cat === "긴급" && i.score < HOT) return false;
+  if (!ignoreCat && !["전체","긴급"].includes(cat) && i.cat !== cat) return false;
+  if (reg !== "전체" && i.region !== reg) return false;
+  if (q && !(i.title + " " + i.source).toLowerCase().includes(q.toLowerCase())) return false;
+  return true;
+}
+function card(i, hot) {
+  return `<a class="card${hot ? " hot" : ""}" href="${esc(i.link)}" target="_blank" rel="noopener">
+    <div class="meta"><span class="chip c-${esc(i.cat)}">${esc(i.cat)}</span>
+      <span>${esc(i.region)} · ${esc(i.source)}</span><span>· ${ago(i.d)}</span>
+      ${i.latest ? '<span class="new">● 새 글</span>' : ""}</div>
+    <div class="t">${esc(i.title)}</div></a>`;
+}
+function render() {
+  const day = items.filter(i => Date.now() - i.d < 864e5 && pass(i, true));
+  const n = c => c === "긴급" ? day.filter(i => i.score >= HOT).length : day.filter(i => i.cat === c).length;
+  document.getElementById("tiles").innerHTML = ["긴급","취약점","사고","규제"].map(c =>
+    `<button class="tile${c === "긴급" ? " hot" : ""}${cat === c ? " on" : ""}" data-c="${c}">
+       <b>${n(c)}</b><span>${c} · 24시간</span></button>`).join("");
+  document.getElementById("seg").innerHTML = ["전체","국내","해외"].map(r =>
+    `<button class="${reg === r ? "on" : ""}" data-r="${r}">${r}</button>`).join("");
+  document.getElementById("when").innerHTML = DATA
+    ? `마지막 수집 ${esc(DATA.updated.slice(5))}<br>다음 수집 약 ${nextRun()}` : "";
+
+  const main = document.getElementById("main");
+  if (!DATA) { main.innerHTML = '<div class="empty">아직 수집된 자료가 없습니다.</div>'; return; }
+  let h = "";
+  const fails = (DATA.runs[0].status || []).filter(s => !s.ok).map(s => s.name);
+  if (fails.length) h += `<div class="warn">이번 수집에서 못 가져온 곳: <b>${esc(fails.join(", "))}</b> (다음 수집 때 다시 시도)</div>`;
+
+  const list = items.filter(i => pass(i)).sort((a, b) => b.d - a.d);
+  const hot = cat === "전체" ? list.filter(i => i.score >= HOT && Date.now() - i.d < 2*864e5)
+                                  .sort((a, b) => b.score - a.score).slice(0, 5) : [];
+  if (hot.length) h += `<h2 class="hot">▲ 지금 꼭 볼 것</h2>` + hot.map(i => card(i, true)).join("");
+  const hotSet = new Set(hot);
+  let last = "";
+  list.filter(i => !hotSet.has(i)).forEach(i => {
+    const lab = dayLabel(i.d);
+    if (lab !== last) { h += `<h2>${lab}</h2>`; last = lab; }
+    h += card(i, i.score >= HOT);
+  });
+  main.innerHTML = h || '<div class="empty">조건에 맞는 글이 없습니다.</div>';
+  document.getElementById("foot").textContent = `최근 7일 ${items.length}건 · 국내외 보안 뉴스 자동 수집`;
+}
+document.getElementById("tiles").onclick = e => { const b = e.target.closest("[data-c]"); if (b) { cat = cat === b.dataset.c ? "전체" : b.dataset.c; render(); } };
+document.getElementById("seg").onclick = e => { const b = e.target.closest("[data-r]"); if (b) { reg = b.dataset.r; render(); } };
+document.getElementById("q").oninput = e => { q = e.target.value.trim(); render(); };
+render();
+setInterval(() => location.reload(), 10 * 60 * 1000);   // 10분마다 새로 고침
+</script>
+</body>
+</html>
