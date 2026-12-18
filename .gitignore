@@ -5,3 +5,5 @@ __pycache__/
 *.zip
 .env
 *.lnk
+_widgetdata/
+widget.ps1
