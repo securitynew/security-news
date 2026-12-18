@@ -4,63 +4,107 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>보안 뉴스</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
 <style>
   /* 생기 조합: 블루 #1E5BD8 (주색) · 크림 #F6EBD4 (받침색) · 오렌지 #FF6A1A (강조색)
-     글자색 #10306F 는 주색 블루를 어둡게 한 같은 계열 */
-  :root { --blue:#1E5BD8; --cream:#F6EBD4; --orange:#FF6A1A; --ink:#10306F; --paper:#FFFBF3; }
+     글자색 #10306F, 보조 글 #36508C 는 주색 블루를 어둡게 한 같은 계열. 회색 없음.
+     디자인 기준: impeccable(가벼운 판) — 카드 나열·큰 숫자 타일·왼쪽 굵은 띠·기호 아이콘을 빼고
+     시간 열이 있는 목록(신문 단신 모양)으로. 글꼴 Pretendard(OFL). */
+  :root { --blue:#1E5BD8; --cream:#F6EBD4; --orange:#FF6A1A; --ink:#10306F; --sub:#36508C;
+          --paper:#FFFBF3; --rule:rgba(30,91,216,.16); }
   * { box-sizing:border-box; }
-  body { margin:0; background:var(--cream); color:var(--ink);
-         font:15px/1.5 "Pretendard","Malgun Gothic","Apple SD Gothic Neo",sans-serif; }
-  a { color:inherit; }
-  header { background:var(--blue); color:var(--paper); padding:14px 16px 12px; position:sticky; top:0; z-index:5; }
-  .top { display:flex; align-items:baseline; justify-content:space-between; gap:10px; }
-  h1 { margin:0; font-size:20px; letter-spacing:-0.5px; }
-  .when { font-size:12px; text-align:right; line-height:1.35; }
-  .tiles { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; margin-top:12px; }
-  .tile { border:2px solid var(--paper); background:transparent; color:var(--paper); border-radius:10px;
-          padding:6px 4px; cursor:pointer; font:inherit; text-align:center; }
-  .tile b { display:block; font-size:22px; line-height:1.1; }
-  .tile span { font-size:12px; }
-  .tile.hot { border-color:var(--orange); background:var(--orange); }
-  .tile.on { background:var(--paper); color:var(--blue); }
-  .tile.hot.on { background:var(--paper); color:var(--orange); }
-  .bar { display:flex; gap:6px; margin-top:10px; }
-  .seg { display:flex; border:2px solid var(--paper); border-radius:8px; overflow:hidden; flex:none; }
-  .seg button { border:0; background:transparent; color:var(--paper); padding:4px 10px; font:inherit; font-size:13px; cursor:pointer; }
-  .seg button.on { background:var(--paper); color:var(--blue); font-weight:bold; }
-  .q { flex:1; min-width:0; border:2px solid var(--paper); border-radius:8px; background:var(--paper);
-       color:var(--ink); padding:4px 10px; font:inherit; font-size:13px; }
-  main { padding:12px 14px 30px; }
-  .warn { background:var(--paper); border:2px solid var(--orange); border-radius:10px; padding:8px 12px;
-          font-size:13px; margin-bottom:12px; }
-  h2 { font-size:14px; margin:18px 0 8px; color:var(--blue); display:flex; align-items:center; gap:6px; }
-  h2.hot { color:var(--orange); }
-  .card { display:block; text-decoration:none; background:var(--paper); border-radius:12px; padding:12px 14px;
-          margin-bottom:8px; border:2px solid var(--paper); }
-  .card:hover { border-color:var(--blue); }
-  .card.hot { border-left:6px solid var(--orange); }
-  .card.hot .t { font-size:16px; }
-  .meta { display:flex; flex-wrap:wrap; align-items:center; gap:6px; font-size:12px; margin-bottom:4px; }
-  .chip { border-radius:5px; padding:0 7px; font-weight:bold; font-size:12px; border:1.5px solid var(--blue); }
-  .c-취약점 { background:var(--blue); color:var(--paper); }
-  .c-사고 { background:var(--orange); border-color:var(--orange); color:var(--paper); }
-  .c-규제 { background:var(--paper); color:var(--blue); }
-  .c-일반 { background:var(--cream); color:var(--ink); }
-  .new { color:var(--orange); font-weight:bold; }
-  .t { font-weight:bold; font-size:15px; line-height:1.4; word-break:keep-all; overflow-wrap:anywhere; }
-  .empty { text-align:center; padding:30px 0; }
-  footer { font-size:11px; text-align:center; padding:0 0 16px; }
-  ::-webkit-scrollbar { width:6px; } ::-webkit-scrollbar-track { background:var(--cream); }
-  ::-webkit-scrollbar-thumb { background:var(--blue); border-radius:3px; }
+  html { -webkit-text-size-adjust:100%; }
+  body { margin:0; background:var(--cream); color:var(--ink); caret-color:var(--orange);
+         font:15px/1.5 Pretendard,"Apple SD Gothic Neo",sans-serif; font-feature-settings:"tnum" 0; }
+  ::selection { background:var(--orange); color:var(--ink); }
+  a { color:inherit; text-decoration:none; }
+  button, input { font:inherit; color:inherit; }
+  :focus-visible { outline:2px solid var(--orange); outline-offset:2px; border-radius:6px; }
+
+  /* 머리 */
+  header { background:var(--blue); color:var(--paper); padding:16px 18px 14px; position:sticky; top:0; z-index:5;
+           box-shadow:0 6px 16px -10px rgba(16,48,111,.55); }
+  .top { display:flex; align-items:flex-end; justify-content:space-between; gap:12px; }
+  h1 { margin:0; font-size:23px; font-weight:800; letter-spacing:-0.03em; line-height:1.1; }
+  .when { font-size:12px; line-height:1.4; text-align:right; color:var(--cream); font-variant-numeric:tabular-nums; }
+  .when b { color:var(--paper); font-weight:700; }
+
+  /* 분류 고르기: 숫자는 글 옆에 작게 (큰 숫자 타일 대신) */
+  .tabs { display:flex; flex-wrap:wrap; gap:4px; margin-top:14px; }
+  .tab { display:inline-flex; align-items:center; gap:6px; border:0; background:transparent; color:var(--paper);
+         padding:5px 10px 5px 8px; border-radius:999px; cursor:pointer; font-size:14px; font-weight:600; }
+  .tab:hover { background:rgba(255,251,243,.14); }
+  .tab .n { min-width:22px; padding:0 6px; border-radius:999px; background:rgba(255,251,243,.2);
+            font-size:12.5px; font-weight:800; text-align:center; font-variant-numeric:tabular-nums; }
+  .tab.hot .n { background:var(--orange); color:var(--ink); }
+  .tab.on { background:var(--paper); color:var(--blue); }
+  .tab.on .n { background:var(--blue); color:var(--paper); }
+  .tab.hot.on .n { background:var(--orange); color:var(--ink); }
+
+  .bar { display:flex; gap:8px; margin-top:10px; }
+  .seg { display:flex; flex:none; background:rgba(255,251,243,.14); border-radius:10px; padding:3px; }
+  .seg button { border:0; background:transparent; color:var(--paper); padding:3px 11px; font-size:13px; font-weight:600;
+                border-radius:7px; cursor:pointer; }
+  .seg button.on { background:var(--paper); color:var(--blue); }
+  .q { flex:1; min-width:0; border:0; border-radius:10px; background:var(--paper); color:var(--ink);
+       padding:6px 12px 6px 32px; font-size:13.5px;
+       background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%231E5BD8' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='7' cy='7' r='5'/%3E%3Cpath d='M11 11l3.5 3.5'/%3E%3C/svg%3E");
+       background-repeat:no-repeat; background-position:11px 50%; }
+  .q::placeholder { color:var(--sub); }
+
+  /* 본문 */
+  main { padding:6px 18px 28px; }
+  .warn { margin:14px 0 2px; padding:9px 12px; border:1.5px solid var(--orange); border-radius:10px;
+          background:var(--paper); font-size:13px; }
+  .warn b { font-weight:800; }
+
+  /* 지금 꼭 볼 것: 한 덩어리(종이 판) 안에 큰 제목 */
+  .must { margin:16px 0 4px; background:var(--paper); border-radius:16px; padding:14px 16px 6px;
+          box-shadow:0 8px 20px -12px rgba(16,48,111,.45); }
+  .must h2 { margin:0 0 2px; font-size:14px; font-weight:800; color:#C94A0A; letter-spacing:0; }
+  .must .row { grid-template-columns:1fr; padding:10px 0 12px; margin:0; border-top:0; border-radius:0; }
+  .must .row + .row { border-top:1px solid var(--rule); }
+  .must .t { font-size:17px; line-height:1.38; }
+  .must .row:hover { background:transparent; }
+  .must .row:hover .t { color:var(--blue); }
+
+  .day { display:flex; justify-content:space-between; align-items:baseline; margin:26px 0 4px;
+         font-size:14px; font-weight:800; color:var(--blue); }
+  .day span { font-size:12px; font-weight:600; color:var(--sub); font-variant-numeric:tabular-nums; }
+
+  .row { display:grid; grid-template-columns:46px 1fr; gap:0 10px; padding:11px 8px 12px; margin:0 -8px;
+         border-top:1px solid var(--rule); border-radius:10px; }
+  .day + .row { border-top-color:transparent; }
+  .row:hover { background:var(--paper); border-top-color:transparent; }
+  .row:hover + .row { border-top-color:transparent; }
+  .hm { font-size:13px; font-weight:700; color:var(--blue); padding-top:2px; font-variant-numeric:tabular-nums; }
+  .t { font-weight:700; font-size:15px; line-height:1.42; word-break:keep-all; overflow-wrap:anywhere;
+       text-wrap:pretty; }
+  .meta { display:flex; flex-wrap:wrap; align-items:center; gap:4px 8px; margin-top:4px; font-size:12.5px; color:var(--sub); }
+  .cat { display:inline-flex; align-items:center; gap:5px; font-weight:800; }
+  .cat::before { content:""; width:8px; height:8px; border-radius:2px; background:currentColor; }
+  .k-취약점 { color:var(--blue); }
+  .k-사고 { color:#C94A0A; }            /* 오렌지를 글자 대비 4.5:1 넘게 어둡게 한 같은 계열 */
+  .k-규제 { color:var(--ink); }
+  .k-규제::before { background:transparent; box-shadow:inset 0 0 0 1.5px currentColor; }
+  .k-일반 { color:var(--sub); font-weight:600; }
+  .k-일반::before { display:none; }
+  .fresh { padding:0 7px; border-radius:999px; background:var(--orange); color:var(--ink); font-size:11.5px; font-weight:800; }
+  .urg { padding:0 7px; border-radius:999px; background:var(--blue); color:var(--paper); font-size:11.5px; font-weight:800; }
+
+  .empty { text-align:center; padding:48px 0; color:var(--sub); }
+  footer { font-size:11.5px; text-align:center; padding:0 0 18px; color:var(--sub); }
+  ::-webkit-scrollbar { width:8px; } ::-webkit-scrollbar-track { background:var(--cream); }
+  ::-webkit-scrollbar-thumb { background:var(--blue); border-radius:4px; border:2px solid var(--cream); }
 </style>
 </head>
 <body>
 <header>
   <div class="top"><h1>보안 뉴스</h1><div class="when" id="when"></div></div>
-  <div class="tiles" id="tiles"></div>
+  <div class="tabs" id="tiles"></div>
   <div class="bar">
     <div class="seg" id="seg"></div>
-    <input class="q" id="q" type="search" placeholder="검색 (예: 랜섬웨어, CVE)">
+    <input class="q" id="q" type="search" placeholder="검색 (예: 랜섬웨어, CVE)" aria-label="검색">
   </div>
 </header>
 <main id="main"></main>
@@ -83,6 +127,7 @@ function ago(d) {
   if (m < 1440) return `${Math.round(m/60)}시간 전`;
   return `${Math.round(m/1440)}일 전`;
 }
+const hm = d => new Date(d.getTime() + 9*36e5).toISOString().slice(11,16);   // 한국시간 HH:MM
 function dayLabel(d) {
   const k = x => new Date(x.getTime() + 9*36e5).toISOString().slice(0,10);
   const today = k(new Date()), yest = k(new Date(Date.now() - 864e5)), dk = k(d);
@@ -110,42 +155,46 @@ function pass(i, ignoreCat) {
   if (q && !(i.title + " " + i.source).toLowerCase().includes(q.toLowerCase())) return false;
   return true;
 }
-function card(i, hot) {
-  return `<a class="card${hot ? " hot" : ""}" href="${esc(i.link)}" target="_blank" rel="noopener">
-    <div class="meta"><span class="chip c-${esc(i.cat)}">${esc(i.cat)}</span>
-      <span>${esc(i.region)} · ${esc(i.source)}</span><span>· ${ago(i.d)}</span>
-      ${i.latest ? '<span class="new">● 새 글</span>' : ""}</div>
-    <div class="t">${esc(i.title)}</div></a>`;
+function row(i, big) {
+  return `<a class="row" href="${esc(i.link)}" target="_blank" rel="noopener">
+    ${big ? "" : `<div class="hm">${hm(i.d)}</div>`}
+    <div><div class="t">${esc(i.title)}</div>
+      <div class="meta"><span class="cat k-${esc(i.cat)}">${esc(i.cat)}</span>
+        <span>${esc(i.region)} · ${esc(i.source)}</span>${big ? `<span>${ago(i.d)}</span>` : ""}
+        ${!big && i.score >= HOT ? '<span class="urg">긴급</span>' : ""}
+        ${i.latest ? '<span class="fresh">새 글</span>' : ""}</div></div></a>`;
 }
 function render() {
   const day = items.filter(i => Date.now() - i.d < 864e5 && pass(i, true));
   const n = c => c === "긴급" ? day.filter(i => i.score >= HOT).length : day.filter(i => i.cat === c).length;
   document.getElementById("tiles").innerHTML = ["긴급","취약점","사고","규제"].map(c =>
-    `<button class="tile${c === "긴급" ? " hot" : ""}${cat === c ? " on" : ""}" data-c="${c}">
-       <b>${n(c)}</b><span>${c}</span></button>`).join("");
+    `<button class="tab${c === "긴급" ? " hot" : ""}${cat === c ? " on" : ""}" data-c="${c}" aria-pressed="${cat === c}">
+       ${c}<span class="n">${n(c)}</span></button>`).join("");
   document.getElementById("seg").innerHTML = ["전체","국내","해외"].map(r =>
-    `<button class="${reg === r ? "on" : ""}" data-r="${r}">${r}</button>`).join("");
+    `<button class="${reg === r ? "on" : ""}" data-r="${r}" aria-pressed="${reg === r}">${r}</button>`).join("");
   document.getElementById("when").innerHTML = DATA
-    ? `마지막 수집 ${esc(DATA.updated.slice(5))}<br>다음 수집 약 ${nextRun()} · 숫자는 24시간` : "";
+    ? `마지막 수집 <b>${esc(DATA.updated.slice(5))}</b><br>다음 약 ${nextRun()} · 숫자는 24시간` : "";
 
   const main = document.getElementById("main");
   if (!DATA) { main.innerHTML = '<div class="empty">아직 수집된 자료가 없습니다.</div>'; return; }
   let h = "";
   const fails = (DATA.runs[0].status || []).filter(s => !s.ok).map(s => s.name);
-  if (fails.length) h += `<div class="warn">이번 수집에서 못 가져온 곳: <b>${esc(fails.join(", "))}</b> (다음 수집 때 다시 시도)</div>`;
+  if (fails.length) h += `<div class="warn">이번 수집에서 못 가져온 곳: <b>${esc(fails.join(", "))}</b> · 다음 수집 때 다시 시도합니다</div>`;
 
   const list = items.filter(i => pass(i)).sort((a, b) => b.d - a.d);
   const hot = cat === "전체" ? list.filter(i => i.score >= HOT && Date.now() - i.d < 2*864e5)
                                   .sort((a, b) => b.score - a.score).slice(0, 5) : [];
-  if (hot.length) h += `<h2 class="hot">▲ 지금 꼭 볼 것</h2>` + hot.map(i => card(i, true)).join("");
+  if (hot.length) h += `<section class="must"><h2>지금 꼭 볼 것</h2>${hot.map(i => row(i, true)).join("")}</section>`;
   const hotSet = new Set(hot);
+  const rest = list.filter(i => !hotSet.has(i));
+  const cnt = {}; rest.forEach(i => { const l = dayLabel(i.d); cnt[l] = (cnt[l] || 0) + 1; });
   let last = "";
-  list.filter(i => !hotSet.has(i)).forEach(i => {
+  rest.forEach(i => {
     const lab = dayLabel(i.d);
-    if (lab !== last) { h += `<h2>${lab}</h2>`; last = lab; }
-    h += card(i, i.score >= HOT);
+    if (lab !== last) { h += `<div class="day">${lab}<span>${cnt[lab]}건</span></div>`; last = lab; }
+    h += row(i, false);
   });
-  main.innerHTML = h || '<div class="empty">조건에 맞는 글이 없습니다.</div>';
+  main.innerHTML = h || '<div class="empty">조건에 맞는 글이 없습니다.<br>분류나 검색어를 바꿔 보세요.</div>';
   document.getElementById("foot").textContent = `최근 7일 ${items.length}건 · 국내외 보안 뉴스 자동 수집`;
 }
 document.getElementById("tiles").onclick = e => { const b = e.target.closest("[data-c]"); if (b) { cat = cat === b.dataset.c ? "전체" : b.dataset.c; render(); } };

@@ -7,3 +7,4 @@ __pycache__/
 *.lnk
 _widgetdata/
 widget.ps1
+tray.ps1
