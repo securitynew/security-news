@@ -1,6 +1,470 @@
 {
- "updated": "2026-12-19 18:14",
+ "updated": "2026-12-20 08:59",
  "runs": [
+  {
+   "run_at": "2026-12-20 08:59",
+   "items": [
+    {
+     "title": "소닉월 원격접속 장비서 인증 우회 취약점…악용 시도 정황에 패치 권고",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210369",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "취약점",
+     "score": 3,
+     "lv": "H",
+     "why": "CVSS 9.8",
+     "date": "12-19 22:11",
+     "summary": "소닉월(SonicWall)이 기업용 원격접속 장비 ‘SMA 1000’에서 관리자 인증을 우회할 수 있는 취약점을 발견해 12월 17일 보안 업데이트를 권고했다. 취약점 번호는 CVE-2026-152654로, 국제 취약점 평가 기준(CVSS) 9.8점의 치명적 등급이다. 소닉월은 악용이 의심되는 시도를 인지했으나 고객 장비가 실제로 침해된 사례는 확인되지 않"
+    },
+    {
+     "title": "[치명적 9.8] CVE-2026-155912 LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS comman",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155912",
+     "source": "NVD 치명적 CVE",
+     "region": "해외",
+     "cat": "취약점",
+     "score": 1,
+     "lv": "H",
+     "why": "CVSS 9.8",
+     "date": "12-18 21:18",
+     "summary": "LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS command injection vulnerability in the /link/upgrade.php endpoint, which lacks the session.php login check. Attacker"
+    },
+    {
+     "title": "[치명적 9.8] CVE-2026-155920 llama.cpp b12658 through b13467 contains an out-of-bounds read and write vulnerability in ",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155920",
+     "source": "NVD 치명적 CVE",
+     "region": "해외",
+     "cat": "취약점",
+     "score": 1,
+     "lv": "H",
+     "why": "CVSS 9.8",
+     "date": "12-18 21:18",
+     "summary": "llama.cpp b12658 through b13467 contains an out-of-bounds read and write vulnerability in deserialize_tensor() that allows unauthenticated remote attackers to bypass bounds checks using zero-stride qu"
+    },
+    {
+     "title": "[위험 높음 8.5] CVE-2026-155490 A privilege escalation flaw was found in Migration Toolkit for Virtualization (MTV). Via O",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155490",
+     "source": "NVD 치명적 CVE",
+     "region": "해외",
+     "cat": "취약점",
+     "score": 1,
+     "lv": "H",
+     "why": "CVSS 8.5",
+     "date": "12-18 21:18",
+     "summary": "A privilege escalation flaw was found in Migration Toolkit for Virtualization (MTV). Via OLMv0 role aggregation, a namespace-scoped user with edit permissions can access MTV custom resources that the "
+    },
+    {
+     "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+     "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+     "source": "SecurityWeek",
+     "region": "해외",
+     "cat": "취약점",
+     "score": 0,
+     "lv": "H",
+     "why": "실제 악용",
+     "date": "12-19 21:58",
+     "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared "
+    },
+    {
+     "title": "교보문고 학술논문 서비스 해킹…한국고고학회 등 학회 회원 개인정보 유출",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210366",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-19 21:32",
+     "summary": "교보문고가 운영하는 학술논문 서비스의 학회 홈페이지 시스템이 해킹당해 한국고고학회 등 해당 서비스를 이용하는 학회 회원들의 개인정보가 유출됐다. 유출 정보에는 이름과 전화번호, 이메일 등 기본적인 개인정보뿐 아니라 일부 평문 상태의 비밀번호와 온라인논문투고서비스 아이디까지 포함됐다.교보문고 학술논문 측은 19일 오후 12시 19분 한국고고학회 등 학회 홈페"
+    },
+    {
+     "title": "[단독] 한국수자원공사 정보유출 발표 하루 뒤…다크웹에 해커 “조달·설계 파일 20만여 개 보유” 주장",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210365",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-19 19:17",
+     "summary": "한국수자원공사(K-water)가 고객과 임직원의 개인정보 유출 사실을 발표한 다음 날, 공사의 전자조달 문서와 설계도면 등 파일 20만여 개를 보유하고 있다는 글이 다크웹에 올라왔다. 게시자가 거론한 자료에는 공사가 개인정보 유출을 확인한 전자조달 업무와 관련된 서류뿐 아니라 수자원 시설의 설계·안전관리 문서도 포함됐다. 게시자가 실제 파일을 확보했는지, "
+    },
+    {
+     "title": "한국수자원공사, 1만5,602명 개인정보 유출 확인…상수도 고객 1,000명도 유출 정황",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210364",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-19 19:01",
+     "summary": "한국수자원공사(K-water)는 전자조달시스템과 인사시스템에서 기업 고객과 임직원의 개인정보가 유출됐다고 18일 밝혔다. 전자조달시스템에서는 7,173명, 인사시스템에서는 8,429명의 정보가 유출됐다. 주민등록번호가 유출된 사람은 85명이다. 지방상수도 요금 조회·납부에 쓰이는 시스템에서도 고객 1,000명의 정보가 유출된 정황이 발견됐다.전자조달 계약 "
+    },
+    {
+     "title": "한컴위드, 홈페이지·이메일 백업 서버 해킹... 개인정보 2만6000여건 유출",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148112",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-19 17:39",
+     "summary": "보안·인증 전문기업 한컴위드에서 외부 해킹으로 개인정보 유출 사고가 연이어 발생했다.한컴위드는 “외부의 불법적 접근으로 당사가 보유하고 있던 일부 개인정보가 유출된 사실을 확인했다”며 “고객의 소중한 개인정보를 안전하게 보호하지 못한 점 진심으로 사과드린다”고 밝혔다. 한컴위드는 홈페이지 공지사항에 이같은 내용의 대표이사 명의 ‘개인정보 유출 안내 및 사과"
+    },
+    {
+     "title": "MS 익스체인지 서버 노린 ‘네메시스’ 공격…패치 나흘 뒤 랜섬웨어 배포 관측",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210371",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-19 22:16",
+     "summary": "마이크로소프트 웹서버 취약점 ‘네메시스(NemesIIS)’를 악용해 기업용 메일 서버에 랜섬웨어를 배포한 사례가 확인됐다. 팔로알토네트웍스의 위협분석 조직 유닛42(Unit 42)는 12월 12일 취약한 익스체인지(Exchange) 서버에서 ‘쏘리(Sorry)’ 랜섬웨어 배포를 관측했다고 밝혔다. 마이크로소프트가 보안 업데이트를 배포한 지 나흘 만이다.공격"
+    },
+    {
+     "title": "웹젠 ‘뮤 모나크’ 운영관리 서버 해킹 의심…고객 개인정보 유출 가능성",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210367",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-19 21:55",
+     "summary": "게임업체 웹젠이 모바일 게임 ‘뮤 모나크’의 운영관리 서버에서 외부 불법 접근으로 의심되는 정황을 확인하고 고객 개인정보 유출 가능성에 대한 조사에 착수했다. 해당 서버는 외부 수탁업체가 관리하는 시스템으로, 실제 개인정보 유출 여부와 피해 규모는 아직 확인되지 않았다.웹젠은 18일 오후 8시 16분 뮤 모나크 공식 홈페이지를 통해 개인정보 유출 가능성을 "
+    },
+    {
+     "title": "개인정보 유출 작년의 3.37배…대기업부터 中企까지 전방위 확산 - 뉴스1",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0QUtpOElVeHpNQ3JBQkl3WDc1RXRkZzU5Yl9LRXhFTUFKR0ZrZVZQVElPdzk2UFBGSGtiSHN2N29OcllkZkdHSWtCZW93c3VOYlYtTGJydlVyNUlXN1FUWGFwZG9tX00?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 06:24",
+     "summary": "개인정보 유출 작년의 3.37배…대기업부터 中企까지 전방위 확산 뉴스1"
+    },
+    {
+     "title": "호반 H1 클럽 “불법 접근으로 회원 개인정보 유출” - 전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xX3AtbEN0OS1RYWRFNjZFOVg0eTkwbGVqZGtkT2NrVGNLamNOeEVYUmZCcGNRYUp3VVdFcTB1eVBPcncxdmtBd3d2WnpxQQ?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-19 20:35",
+     "summary": "호반 H1 클럽 “불법 접근으로 회원 개인정보 유출” 전자신문"
+    },
+    {
+     "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+     "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+     "source": "BleepingComputer",
+     "region": "해외",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 00:17",
+     "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]"
+    },
+    {
+     "title": "사고 부인 이틀 만에... 캐나다 앨버타주 정부, 주민 개인정보 노출 인정",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148080",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-19 16:00",
+     "summary": "캐나다 앨버타주 정부가 사이버 공격으로 일부 주민의 개인정보가 노출됐다고 인정했다. 주정부는 16일(현지시각) 저녁 주민 500만여명에게 개인정보 노출 사고를 알리는 경고를 보냈다.네이트 글러비시(Nate Glubish) 앨버타주 기술혁신부 장관은 엑스(X)에 성명을 올려 주정부 IT 시스템 보안 사고를 조사하며 대응하고 있다고 밝혔다. 그는 일부 주민의 "
+    },
+    {
+     "title": "미국·우크라이나 에너지시설 제어망 침해 지원한 러시아인에 징역 100개월",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210372",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-19 22:18",
+     "summary": "미국 연방법원이 미국과 우크라이나 등의 석유·가스 기반시설을 겨냥한 사이버 공격을 지원하고 호텔 예약 사기에 가담한 러시아인 아르툠 레벤스키에게 12월 17일 징역 100개월을 선고했다. 미 법무부에 따르면 레벤스키는 러시아 정부가 지원하는 해킹 조직 ‘섹터16(Sector16)’에 자금을 제공하고 이 조직이 확보한 산업시설 접근권한을 살 구매자를 물색했다"
+    },
+    {
+     "title": "딜로이트 미국 법인 급여자료 침해, 38만9,450명 영향…사회보장번호·계좌정보 포함 가능성",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210370",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-19 22:13",
+     "summary": "딜로이트(Deloitte) 미국 법인의 급여자료 침해로 영향을 받은 인원이 38만9,450명으로 집계됐다. 12월 18일 블리핑컴퓨터가 보도한 텍사스주 법무장관실 신고 내역에 따르면 이 가운데 텍사스 주민은 3만7,296명이다. 직원 통지 당시 공개되지 않았던 전체 규모가 주정부 신고를 통해 드러났다.딜로이트는 9월 21일 외부인이 내부 급여 기록에 무단 "
+    },
+    {
+     "title": "미국 퀘스트 다이애그노스틱스, 검사정보 침해로 환자 약 245만 명에 통지",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210368",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-19 22:09",
+     "summary": "미국 진단검사기업 퀘스트 다이애그노스틱스(Quest Diagnostics)가 검사 의뢰·결과조회 시스템 침해로 영향을 받은 약 245만 명에게 개별 우편 통지를 진행한다고 12월 18일 미국 증권거래위원회(SEC) 공시를 통해 밝혔다. 지난 10월 처음 공개한 사고의 통지 대상과 노출 정보가 이번 공시에서 구체화됐다.회사가 무단 접근을 확인한 날은 10월 "
+    },
+    {
+     "title": "대기업도 속수무책…12월 첫 보름간 해킹사고 작년의 10배 - 매일경제 마켓",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lUGNUbVIyVXpXZlotQWJxT1VDZUhvM2hGQ2xmT1NUN2xJSmpsOG56a2txbUd2cTRMVk9TVWtmdE9YRWJXbzNHTFAwNFZKODUydGc?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 06:30",
+     "summary": "대기업도 속수무책…12월 첫 보름간 해킹사고 작년의 10배 매일경제 마켓"
+    },
+    {
+     "title": "[비즈앤피플] 보안원까지 뚫렸다… 무너진 ‘금융 신뢰’ - 부산일보",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aMUVKNkROUzRnVHVuY1dlX1FXdXQyQmJ3bVhLZ1lHSUE2cWJRU2lfb1BRNVFJSVhOdzlrY09vLUF0RzFXeFhmX2NxYXZDUFBQU090VmY1Ylp6dktSSWpNdmRjSlBSUDJqRzhESzJkSTFOUk1V?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 00:08",
+     "summary": "[비즈앤피플] 보안원까지 뚫렸다… 무너진 ‘금융 신뢰’ 부산일보"
+    },
+    {
+     "title": "보안 예산 늘렸지만…계열사 서버 하나에 뚫린 기업 방어망 - 뷰어스",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JU2FUM3RoMjhxNWRQYzdCSTlhUFNtNTRkZXNZaTBTUHFQek5tcVhlXzRDbWJkWUY0X3VyVWFPWkUyaEV2MEJFb0hOb05OWXhqSVF0SGNFRnE?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 08:00",
+     "summary": "보안 예산 늘렸지만…계열사 서버 하나에 뚫린 기업 방어망 뷰어스"
+    },
+    {
+     "title": "AI 상시 감시로 해킹 막는다? \"약점 찾아도 방어 수단 제공해야\" - 머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DbjhCZGdvRFRRc1pqM05RbWExZ2txeV9OY1M2TnFwWnRNVEV4dmNtc2ZRQm9QOGJmODlsNno2WXJ4VDJpTG9yRllnT2hxYW1UMTY1SWJYMlY3TEhNX2hmb1VMQjNHd0XSAWxBVV95cUxPUzZlcnVuV0RlOTM4cGkwUnd6aDBQQlRFSlJzeXJ2VXRpZ2VreHJtQWxfYlRPMWdMNGVBblFGeHE4NFFrSUdNb21kai1RZjF2aDZnZi1IczF6QVAtMnZkWjJoM0dxTTdoUjN5OW4?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 06:00",
+     "summary": "AI 상시 감시로 해킹 막는다? \"약점 찾아도 방어 수단 제공해야\" 머니투데이"
+    },
+    {
+     "title": "AI 해킹 에이전트, 가짜 웹사이트로 유인해 무력화...실제 시스템·데이터 보호 - 지티티코리아",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kb3FUNVhwSDdIUVdyNk5DWHhHTV9fOUhTUUh6b2lydThaRmg2b3QyR0VCUWxnMWFsNEU4b0ttY1JtenRaRi1xVzMyZHhuX1g4ZFdGYmxqc0VaZEtSZzNjZ0dzOC16MlhFN3c?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 00:30",
+     "summary": "AI 해킹 에이전트, 가짜 웹사이트로 유인해 무력화...실제 시스템·데이터 보호 지티티코리아"
+    },
+    {
+     "title": "12월 첫 보름 대기업 해킹 신고 68건…작년 같은 기간의 10배 - 공감신문",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TeGZZZTR4cVItbWo5Q19RNzVrTzdnUGQzUzFsaWJtRF9nbV9iWGJxR0pIamE5cHg3RjU5VUVuWkEwSUc0TnZUY2ZOT1FXZnpJT3NOSTN5dUV1eWc4ejduU2w0WGw0Z2Qy?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 08:29",
+     "summary": "12월 첫 보름 대기업 해킹 신고 68건…작년 같은 기간의 10배 공감신문"
+    },
+    {
+     "title": "[김호림칼럼] 5000달러짜리 AI 침투 작전···사이버 공격의 산업화 - 더리포트",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VcFlMNFpGLTgzdzRkdlMyd2IxT2ZiU2xGZnhKdU5qVUtRck5iZ3EzcHVJcl9CRmI3RFBnQWFjM0ZTUW0yVjBTV1dFZmQyb0NyczM0d0NESEl2ejZrbGtNVVJRYzF6OU1ScmdTNzRR?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 08:00",
+     "summary": "[김호림칼럼] 5000달러짜리 AI 침투 작전···사이버 공격의 산업화 더리포트"
+    },
+    {
+     "title": "12월 보름간 대기업 침해사고 68건…시스템 해킹이 대부분 - 재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DZlFkNF9tNlozUVFRTktZcDczTFBTRV9DRVQ5M1NQWjk1d2MwMVk2R1Q5R01fU2o3WWU5REpxMjJqc2c2RmlLNVZOYw?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 06:52",
+     "summary": "12월 보름간 대기업 침해사고 68건…시스템 해킹이 대부분 재경일보"
+    },
+    {
+     "title": "EVAA, 121만 달러 규모 해킹 사고 발생…원인은 무엇이었나 (+EVAA, 해킹, 대출, 취약점) - 민심뉴스",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxNHQxMm9mRFhhaFgtdm5vZENCQjFudXpEaF9LLWlEdTlGam03Y0VZMkRXOERmUld0bHlEWGRfTFRJcHhKNTVzUDVWc1hta1dKMUVDeUt6b0ZVYkJhanNVUjRQbjBOam85WVRGT1pn?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "취약점",
+     "score": 0,
+     "lv": "M",
+     "why": "취약점",
+     "date": "12-19 23:15",
+     "summary": "EVAA, 121만 달러 규모 해킹 사고 발생…원인은 무엇이었나 (+EVAA, 해킹, 대출, 취약점) 민심뉴스"
+    },
+    {
+     "title": "금융보안원, AI 예산 3.5배 늘리고도 내부 해킹에 뚫렸다 - Dosya Haber",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SMDJ3SjRNalpsei1MUDJ3d2V1QUh1TFMzZ1UzVFFBQWpiUXNDZlpjQW9RNXlPWkcyTTJmUnJCN3JkUlR6RG02bF9fa0lnUGRBRW5vYTU4VWU0Rms5VUNQeGdGQnpWaUlGZ3c?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 01:38",
+     "summary": "금융보안원, AI 예산 3.5배 늘리고도 내부 해킹에 뚫렸다 Dosya Haber"
+    },
+    {
+     "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+     "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+     "source": "BleepingComputer",
+     "region": "해외",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 00:26",
+     "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Cod"
+    },
+    {
+     "title": "클라우드플레어 CEO \"AI 때문에 2년간 사이버 사고 늘 것\" - 디지털포커스",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80bjBrcEJCeXY1WkVrTXFJcWFOazlBSGlub1ZlVDJ4Yi1qSy1iS1RoOGZaWDQyWmlwOWRaWDRjME1xYUtDSi1hY3R3cUVUczdsVWN5ajZUNWJlNWF1SUZLcHRGMUJyR3RtOWpEWWg4VHg?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-20 08:15",
+     "summary": "클라우드플레어 CEO \"AI 때문에 2년간 사이버 사고 늘 것\" 디지털포커스"
+    },
+    {
+     "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+     "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+     "source": "SecurityWeek",
+     "region": "해외",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-19 21:24",
+     "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared "
+    }
+   ],
+   "status": [
+    {
+     "name": "보안뉴스",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "데일리시큐",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "KISA 보도자료",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "KISA 공지",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "구글뉴스",
+     "ok": true,
+     "count": 26
+    },
+    {
+     "name": "보호나라 보안공지",
+     "ok": true,
+     "count": 15
+    },
+    {
+     "name": "과기정통부",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "개인정보위",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "방미통위",
+     "ok": true,
+     "count": 20
+    },
+    {
+     "name": "LG유플러스 보도자료",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "구글뉴스(통신)",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "name": "CISA KEV",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "name": "NVD 치명적 CVE",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "CISA 권고(메일)",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "name": "BleepingComputer",
+     "ok": true,
+     "count": 15
+    },
+    {
+     "name": "The Hacker News",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "SecurityWeek",
+     "ok": true,
+     "count": 10
+    }
+   ]
+  },
   {
    "run_at": "2026-12-19 18:14",
    "items": [
