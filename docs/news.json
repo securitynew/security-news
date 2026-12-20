@@ -1,6 +1,398 @@
 {
- "updated": "2026-12-20 08:59",
+ "updated": "2026-12-20 15:11",
  "runs": [
+  {
+   "run_at": "2026-12-20 15:11",
+   "items": [
+    {
+     "title": "라이트LLM 프록시 취약점 5건 공개…AI 서비스 접속 키 노출 위험",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210384",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "취약점",
+     "score": 2,
+     "lv": "H",
+     "why": "CVSS 9.9",
+     "date": "12-20 14:54",
+     "summary": "기업이 여러 인공지능(AI) 서비스를 연결할 때 사용하는 라이트LLM(LiteLLM) 프록시에서 취약점 5건이 공개됐다. 이 가운데 2건은 국제 취약점 평가 기준(CVSS)에서 각각 9.9점과 9.8점을 받은 치명적 결함이다. 라이트LLM 프로젝트는 12월 18일 보안 권고를 발표했고, 보안업체 OX시큐리티는 19일 영향 범위와 대응 방법을 공개했다. 실제"
+    },
+    {
+     "title": "일본 돈키호테 그룹 전자결제 서비스 해킹…고객정보 약 75만건 유출",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210379",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 5,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 13:57",
+     "summary": "일본 대형 할인점 돈키호테(Don Quijote)를 운영하는 팬퍼시픽 인터내셔널 홀딩스(PPIH)의 전자결제 서비스가 해킹을 당해 대규모 개인정보가 유출됐다. 유출 정보에는 고객의 이름과 연락처뿐만 아니라 여권번호, 신용카드 번호, 은행 계좌번호 등도 포함됐다.PPIH와 금융서비스 계열사는 12월 18일 공식 공지를 통해 전자화폐 서비스 마지카(majica"
+    },
+    {
+     "title": "님블바이츠 ‘슈퍼비’ 게임 서버 해킹…암호화폐 지갑 주소·채팅·결제정보 유출",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210376",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 13:08",
+     "summary": "국내 게임 개발사 님블바이츠(Nimblebites)가 운영하는 게임 슈퍼비(Super-B)의 서버가 외부 공격을 받아 이용자 개인정보가 유출됐다.님블바이츠는 지난 17일 개인정보 유출 사실을 공지하고 18일 유출 안내 대상 범위를 확대했다. 현재 공지된 안내 대상은 12월 16일까지 슈퍼비 계정을 생성한 모든 이용자다.회사 측에 따르면 지난 12월 12일 "
+    },
+    {
+     "title": "한국경제신문 영문 플랫폼 ‘KED Global’ 해킹…회원·뉴스레터 구독자 개인정보 약 4만9천건 유출",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210373",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 12:51",
+     "summary": "한국경제신문의 영문 뉴스 플랫폼인 KED 글로벌(KED Global)이 외부 해킹 공격을 받아 회원과 뉴스레터 구독자의 개인정보가 유출된 것으로 확인됐다.KED 글로벌은 12월 18일 개인정보 유출 안내 및 사과문을 통해 회원 4,699명과 뉴스레터 구독자 4만4,293명의 개인정보가 유출됐다고 밝혔다. 단순 합산하면 4만8,992건으로, 중복 인원 여부는"
+    },
+    {
+     "title": "시중·지방은행 가리지 않는 해킹…금융위, 5대 금융지주 긴급 소집 - 조세일보",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4V0w5WUlLYjhKOXlyV3ZFdUl3aVBKTk1MS182NTdDSVZ3aFN2cmM1dnVWd1g4ZUprWDhCNkNSQ2pvS3ZqclJ2UFhPNzNzX01nOG1VMGJ2QmZxOVVIaHVj?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 13:58",
+     "summary": "시중·지방은행 가리지 않는 해킹…금융위, 5대 금융지주 긴급 소집 조세일보"
+    },
+    {
+     "title": "일본 온라인 서점 ‘e-hon’ 해킹…회원 300만명 개인정보 유출 가능성",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210382",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 14:22",
+     "summary": "일본 전국 서점 네트워크와 연계된 온라인 도서 판매 플랫폼 이혼(e-hon)이 외부 해킹 공격을 받아 약 300만명의 회원정보가 유출됐을 가능성이 있는 것으로 확인됐다.e-hon 운영사인 일본 대형 출판물 유통기업 도한(TOHAN)은 12월 18일 공식 공지를 통해 외부인의 무단 접근으로 회원정보가 추출된 흔적을 확인했다고 밝혔다.지난 12월 14일 발생한"
+    },
+    {
+     "title": "일본 도쿄전력 위탁 법률사무소 해킹…핵물질 방호 조사 대상자 개인정보 유출",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210381",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 14:16",
+     "summary": "일본 도쿄전력홀딩스(TEPCO)가 업무를 위탁한 법률사무소의 해킹 사고로 핵물질 방호 관련 독립검증위원회의 설문조사 대상자 개인정보가 유출됐다.도쿄전력은 12월 18일 공식 공지를 통해 업무 위탁업체인 나가시마·오노·츠네마츠 법률사무소의 일부 시스템이 외부 공격을 받아 자사 직원과 퇴직자 등의 개인정보가 유출됐다고 밝혔다.유출된 정보는 도쿄전력이 2021년"
+    },
+    {
+     "title": "일본 가전유통 대기업 노지마 해킹…고객정보 최대 1,848만건 유출",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210380",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 14:10",
+     "summary": "일본 대형 가전제품 유통기업 노지마(Nojima)가 해킹 공격을 받아 최대 1,848만건의 고객정보와 직원 398명의 개인정보가 유출됐다.노지마는 12월 18일 공식 공지를 통해 지난 16일 내부 데이터 분석 시스템에 대한 외부인의 비인가 접근을 탐지하고 즉시 접속을 차단했으며, 17일 조사 과정에서 개인정보 유출 사실을 확인했다고 밝혔다.유출된 고객정보는"
+    },
+    {
+     "title": "팬박스 해킹…기존 회원 전원 개인정보 유출 대상, 관리자 평문 비밀번호까지 노출",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210378",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 13:36",
+     "summary": "크리에이터와 팬의 소통 및 상품 거래 플랫폼인 팬박스에서 외부 해킹 공격으로 회원과 주문 수령인, 판매자 등의 개인정보가 유출됐다. 특히 관리자 계정의 암호화되지 않은 비밀번호까지 유출된 것으로 확인됐다.팬박스는 12월 17일 공식 홈페이지를 통해 개인정보 유출 사실을 공개하고 사과했다. 유출 대상은 12월 3일 오후 3시 3분 이전에 가입한 회원 전원이며"
+    },
+    {
+     "title": "NHN클라우드, 해킹 사고 공지 정정…GPU 취약점 내용 삭제·고객사 개인정보 유출 확인",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210377",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "취약점",
+     "score": 2,
+     "lv": "M",
+     "why": "취약점",
+     "date": "12-20 13:27",
+     "summary": "NHN클라우드가 지난 12월 6일 발표한 클라우드 서비스 침해사고 관련 공식 공지를 정정한 것으로 확인됐다. 당초 사고 원인으로 지목했던 엔비디아(NVIDIA) 그래픽처리장치(GPU) 드라이버 취약점 관련 설명이 삭제됐으며, 일부 고객사의 개인정보가 실제 유출된 사실도 확인됐다.데일리시큐가 NHN클라우드의 공식 홈페이지 공지 데이터와 기존 공지 내용을 비교"
+    },
+    {
+     "title": "탈잉, 외부 서비스 해킹으로 회원 101명 개인정보 유출",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210375",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 13:04",
+     "summary": "온라인 교육 플랫폼 탈잉(Taling)이 외부 데이터 분석 서비스 믹스패널(Mixpanel)의 보안 침해 사고로 회원 101명의 개인정보가 유출됐다고 밝혔다.탈잉은 지난 12월 10일 개인정보 유출 사실을 공지한 데 이어 11일 추가 확인된 피해 내용을 반영해 공지를 수정했다. 당초 85명이었던 유출 대상자는 101명으로 늘어났다.회사 측에 따르면 지난 1"
+    },
+    {
+     "title": "웅진씽크빅 해킹 피해 또 확대…암호화된 주민등록번호·계좌정보까지 유출",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210374",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 12:56",
+     "summary": "웅진씽크빅의 해킹 피해 범위가 계속 확대되고 있다. 고객과 자녀의 학습정보, 교사 및 임직원의 인사정보에 이어 암호화된 주민등록번호와 계좌정보, 연계정보(CI), 중복가입확인정보(DI) 등도 유출된 것으로 확인됐다.데일리시큐가 웅진씽크빅의 최신 개인정보 유출 공지를 확인한 결과, 회사는 12월 19일 오후 6시 9분 기존 안내문을 수정하고 10개 서비스 및"
+    },
+    {
+     "title": "호반써밋, H1 CLUB 개인정보 유출···주민등록번호 등 6종 - 내외경제TV",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IVHotYlRaaWVXa2NRcEdRemN1SHN5ZnMtR01KWjA4Yjc4Skc1bW8zRl9EOXhObGk5X1hkNXVCZHpodDkwTURnYW8tYnZDODItTFhhVnJtdmhKTENwUHZEVWxPck5sQi1nR3lZ?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 13:57",
+     "summary": "호반써밋, H1 CLUB 개인정보 유출···주민등록번호 등 6종 내외경제TV"
+    },
+    {
+     "title": "대기업도 사이버 침해 피해 폭증... 이달 신고 작년보다 9.7배 늘어",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148113",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 1,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 10:09",
+     "summary": "우리나라 대기업들이 겪는 사이버 침해 사고가 최근 폭증하고 있다. 공격 성격도 DDoS 위주에서 시스템 해킹 중심으로 변했다. 20일 국회 과학기술정보방송통신위원회 소속 황정아 더불어민주당 의원이 한국인터넷진흥원(KISA)에서 받은 자료에 따르면, 이달 1-15일 대기업 침해 사고 신고는 68건이었다.2024년과 2025년 같은 기간엔 각 2건과 7건이었다"
+    },
+    {
+     "title": "`해킹 막아라`⋯ 은행권, AI 해킹 반복에 대응 `비상` - 매일신문",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGaDc4d2plOWxZX0NaTlVyanBnZ05XekpIVko3YjU4Y0VvNktHQURvSXpBVjNWSlhZT3lOeklhUlZCVlVXbVlvR1ZVY3dSSFpGVVFtNlZrZ0tKMXNsekJUOTJ3?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 1,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 14:01",
+     "summary": "`해킹 막아라`⋯ 은행권, AI 해킹 반복에 대응 `비상` 매일신문"
+    },
+    {
+     "title": "대기업 해킹 사고 12월에만 68건… 지난해의 10배 육박 - 한국일보",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1eVZJbDNRQ1ZiODlTaFNVUmhTazI0bGNMNno5TkJxUHdfVUg5dHJCdjhHdlVTYVRhUkxxRGpoSVNLVWpFVi16bmh1Y2stekxJclRPV2FpVktQNVZOR0k1WVloZFlOZU1QaDBYU0Rn0gFzQVVfeXFMUEZia2wxQ2Z2TEh5WllSMHFua1pKWk5DR0pmbFBEVnlBSzFaSDAzVDl5SG1qa3p0eXhSRDlPcXNJTlhIN0J6T2ZOU0tiazhjRHdyS3JfdmladVpHMDZwd2hlWDZCRWdzaFdZcmVzRzc0V2xkbw?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 1,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 11:40",
+     "summary": "대기업 해킹 사고 12월에만 68건… 지난해의 10배 육박 한국일보"
+    },
+    {
+     "title": "고비 스마트홈 보안 결함…다른 이용자의 조명까지 원격제어 가능",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210383",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "취약점",
+     "score": 0,
+     "lv": "M",
+     "why": "취약점",
+     "date": "12-20 14:40",
+     "summary": "스마트홈 업체 고비(Govee)의 계정 인증 결함으로 다른 이용자의 집에 설치된 조명을 원격으로 제어할 수 있었던 사실이 확인됐다. 보안 연구자 새미 아즈두팔(Sammy Azdoufal)은 다른 계정에 연결된 조명에 원격으로 문구를 표시하는 시연을 통해 결함의 영향을 확인했다.문제는 스마트폰 앱에서 보낸 명령을 각 가정의 기기로 전달하는 클라우드 서비스에서"
+    },
+    {
+     "title": "이달 대기업 사이버 침해사고 신고 68건… 전년 比 9.7배 증가 - Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcGstYjl0bnlrdlNvQlFVdHZCeFRxSHZlOHNqeDhGSl9zVWhwcUFVa0lIVC1WMVFBSl81VkNWeGpUUDNjZG5ZbWR1U2VMYmhlbHpyd3o4RU1FYTJ2eE9MY2ZGZ0gzVGpNZmp6V2hWeUM5Nlg4REY0NXNhOTNrRzdRRld30gGWAUFVX3lxTE5wc1ZMY2ZXMHhFRmM1TXZEakd2cWdqaDQ5ZWI2QXN5MWdoeVhRYXpROWIwRjRyWlZCeXBTQnViejJlcEJIY2lrT3RvLTNqWWRIaHJVZFBRdF9nUzJnQ1lrQ1czSENmOGdfa01qR1hSQnE1MUxITEJ3VERWOEVQRDd6UGdoQ1JvOUxTNjVhMGdTcFQ1c3ZzQQ?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 10:29",
+     "summary": "이달 대기업 사이버 침해사고 신고 68건… 전년 比 9.7배 증가 Chosunbiz"
+    },
+    {
+     "title": "대기업 침해사고 신고 작년보다 9.7배 폭증…'AI 화이트해커법' 추진 - 뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBTU11Y1B2b1Eta2cyeG42LXlCc2pVb1c4bWNZN1NiWTRyODJHeTJXQzE5UWdYb2ZmZGRHWUNWUHl1TUdNMXNodlN1cnZoZEJoVDFZTzBua1ZiOWRLMVpBdkk3cUhhdjB0Y3ZtSi0yemlzVkFOZGV6S9IBeEFVX3lxTFBBTU11Y1B2b1Eta2cyeG42LXlCc2pVb1c4bWNZN1NiWTRyODJHeTJXQzE5UWdYb2ZmZGRHWUNWUHl1TUdNMXNodlN1cnZoZEJoVDFZTzBua1ZiOWRLMVpBdkk3cUhhdjB0Y3ZtSi0yemlzVkFOZGV6Sw?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 09:26",
+     "summary": "대기업 침해사고 신고 작년보다 9.7배 폭증…'AI 화이트해커법' 추진 뉴시스"
+    },
+    {
+     "title": "대기업도 속수무책…12월 첫 보름간 해킹사고 작년의 10배 - 연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85N2FqaFFOZ1BFdS11YkFSeWlpTjhWQ1RvY2UwNzd2emsxM3E1RG01QUFLdkNFS292UGQtUDVUcVVOY01XN2N1QmtMSFA3aDQwQzRNVkg2VnlxR2PSAWBBVV95cUxPeGZlTWhCaWRtXzNSdnZKZDMtRGU0Ny1hUkFiV2UyX3BpRWdBWTlxbXFkM3NVVU5mY1NQVkhRWndPNjc4TnRGOWxEYnd2TGdvMTVNeWVZdmJTbFFfRVZWSjI?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 06:30",
+     "summary": "대기업도 속수무책…12월 첫 보름간 해킹사고 작년의 10배 연합뉴스"
+    },
+    {
+     "title": "시만텍, ‘MS 보안 취약점’ 권고사항 발표 - 보안뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wOF9Da21IN3lOSU8tSTVYUUFlZEc0QlYxcERzTi1HZ0lNVFRHN1ctcHFhZ0pJbVRLcm9maldiNkJQV3NLUU8tWGJpcHJ3S2VyREtoTjhSQmVoT1YwLWNkNVI5RDFnaHRf?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "취약점",
+     "score": 0,
+     "lv": "M",
+     "why": "취약점",
+     "date": "12-19 17:40",
+     "summary": "시만텍, ‘MS 보안 취약점’ 권고사항 발표 보안뉴스"
+    },
+    {
+     "title": "황정아 의원, AI 화이트해커 제도화법 추진…기업 해킹 대응 강화 - 일간투데이",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45b3ZjTmxHY05jN01ZV3dSM3BBNU9wNHg3UFNORTNzMnRzcnd1clYwSkJVMHpFZmxqY184TzYySlJQb3RiRWRLNy1aYXpRbHJzdFY5UHdTeVJITkRTR1RhTzB1LVFNZ0JycGd3?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 13:33",
+     "summary": "황정아 의원, AI 화이트해커 제도화법 추진…기업 해킹 대응 강화 일간투데이"
+    },
+    {
+     "title": "계속되는 해킹 위협…이 대통령 \"사이버보안 차르 기구 설치 적극 검토하라\" - JTBC",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNREFjSm5ObWg0LWFjSkI4UVNDeUpDY01LdkRyOTJtQTRWUXBkejh6SEoxVTc5OWJUODdKRlJ4MTFwSmRmanhJNTMyR1dOUzFyQmkxdENyOFFJNW5QQy12ZmxpWDhpX0hEaEJ0ZXYycTN6emlPbk1lU0N6Y2pEb0dFV0JqNTVmSE0?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 12:32",
+     "summary": "계속되는 해킹 위협…이 대통령 \"사이버보안 차르 기구 설치 적극 검토하라\" JTBC"
+    },
+    {
+     "title": "보름 새 대기업 최소 31곳 뚫렸다 : 사이버 침해사고 신고 건수 지난해 10배 육박 - 허프포스트코리아",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mRmE2SzJKTXpiSnVBdnQzTG52RGZXZGJ3QXFsbjF0dTNwNktzYWpsOHdwYzBtNFd1eTc4QXotTFdpY0s2S1FmMDA3Qi1KXzIyVk1hOUlxYw?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-20 14:39",
+     "summary": "보름 새 대기업 최소 31곳 뚫렸다 : 사이버 침해사고 신고 건수 지난해 10배 육박 허프포스트코리아"
+    },
+    {
+     "title": "대한민국이 통째로 털렸다...대기업 등 12월 2주간 보안사고 10배↑ - 아주경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DYWpHYzhVR3NxeEhKYlVpa3pVUEs5UEllaW9JeVlLR052NmlLVHZrWmxvU1ROZm5rZHVIRVJSYjNJekNCaFRfOEFZZlBoMXhVcFlvQUw2azExUdIBWEFVX3lxTE81eVVkSGtBNjYyMkdwZFFaYmQ4R0dVVndacTBhZi1FNV91bWMyVFdjcnVSbWFRaXFNTzNQaERYblh6VDZMSkhsTU5qTGg3LW1PR09Oc0l5amk?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-20 10:50",
+     "summary": "대한민국이 통째로 털렸다...대기업 등 12월 2주간 보안사고 10배↑ 아주경제"
+    }
+   ],
+   "status": [
+    {
+     "name": "보안뉴스",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "데일리시큐",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "KISA 보도자료",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "KISA 공지",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "구글뉴스",
+     "ok": true,
+     "count": 27
+    },
+    {
+     "name": "보호나라 보안공지",
+     "ok": true,
+     "count": 15
+    },
+    {
+     "name": "과기정통부",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "개인정보위",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "방미통위",
+     "ok": true,
+     "count": 20
+    },
+    {
+     "name": "LG유플러스 보도자료",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "구글뉴스(통신)",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "name": "CISA KEV",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "name": "NVD 치명적 CVE",
+     "ok": true,
+     "count": 9
+    },
+    {
+     "name": "CISA 권고(메일)",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "name": "BleepingComputer",
+     "ok": true,
+     "count": 15
+    },
+    {
+     "name": "The Hacker News",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "SecurityWeek",
+     "ok": true,
+     "count": 10
+    }
+   ]
+  },
   {
    "run_at": "2026-12-20 08:59",
    "items": [
