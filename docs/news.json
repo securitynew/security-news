@@ -1,6 +1,362 @@
 {
- "updated": "2026-12-21 15:36",
+ "updated": "2026-12-21 18:36",
  "runs": [
+  {
+   "run_at": "2026-12-21 18:36",
+   "items": [
+    {
+     "title": "현대차증권, 외부 해킹 시도로 개인정보 유출... 긴급 차단·보상 추진",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148140",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 5,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-21 15:15",
+     "summary": "현대차증권 홈페이지 비로그인 조회 서비스에서 외부 해킹 시도로 고객 개인정보 일부가 유출된 정황이 확인됐다.현대차증권은 21일 배형근 대표 명의 공지를 내고, 19일 오후 3시 30분 고객 정보 유출 정황을 확인했다고 밝혔다. 홈페이지 비로그인 조회 서비스에 외부로부터 단시간 내 반복적 비정상 접속 시도가 발생한 것으로 파악됐다.현재까지 확인된 유출 정보는"
+    },
+    {
+     "title": "공공 개인정보 유출 61%가 ‘업무과실’... 개인정보위, 50개 기관에 ‘긴급체계’ 주문",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148138",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 4,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-21 15:24",
+     "summary": "올해 1월~11월 개인정보 유출 신고가 작년 전체 대비 3.4배 늘어난 가운데, 공공 부문 사고의 61%가 ‘업무과실’이 요인인 것으로 나타났다.개인정보보호위원회(위원장 송경희)는 인공지능(AI) 기반 사이버 공격 우려와 유출신고 급증에 대응해 50개 중앙행정기관에 ‘부기관장 중심 긴급체계 가동’을 주문했다.개인정보위는 21일 정부서울청사에서 이정렬 부위원"
+    },
+    {
+     "title": "공공기관 생성형 AI 입력 보안 강화... ‘AX필터 2.0’ 조달 등록",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148146",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-21 17:08",
+     "summary": "지란지교소프트의 생성형 AI 정보 유출 방지 솔루션 ‘AX필터 2.0’이 조달청 디지털서비스몰에 등록됐다.지란지교소프트는 조달청과 제3자단가계약을 맺어 공공기관이 정해진 조건으로 AX필터 2.0을 구매할 수 있게 됐다고 21일 밝혔다. 계약 기간은 12월 14일부터 2029년 12월 13일까지 3년이다.AX필터 2.0은 임직원이 챗GPT·제미나이·코파일럿 "
+    },
+    {
+     "title": "“기업 해킹 막아라” 사이버침해 기술유출 대응 정부TF 출범 - KBS 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xaFdXdTV3eVFyM1hsMlZSRU1fcmVwaGZ4RGh4cmZoVnZvNW1lSWF4TENFeUdmdlZTZzN5OGpEMHZEYWhQWHVNYWVyMUdyWHJhdVFKWTI1N2NRU1k?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-21 11:13",
+     "summary": "“기업 해킹 막아라” 사이버침해 기술유출 대응 정부TF 출범 KBS 뉴스"
+    },
+    {
+     "title": "해킹 기술유출 막는다…정부, 반도체 등 핵심기술 기업 보안점검 - 뉴스1",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UdlpYZTlDSjB0M3BqX1dLUENrZG5kVmFWVUpVeEVvcVc0b0c4V0NWallhaW5LaGtieUtXRzhaOTVJcFpWRTVUSGg2eUlaNDA2d1Blcw?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-21 11:00",
+     "summary": "해킹 기술유출 막는다…정부, 반도체 등 핵심기술 기업 보안점검 뉴스1"
+    },
+    {
+     "title": "산업인력공단 NCS 누리집 해킹, 8만여 명 개인정보 유출된 이유는? 🔐 - 뉴닉",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VczJyMmJja1Z5UmFaNmVReXd0b3ctaWcyTEl6czRhNF94Vnh4Z2ZVWXhlYVdGX0xNZWlTSURXWEFFNlBrTFpNZjNpRG5nUU44YzY4?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-21 11:00",
+     "summary": "산업인력공단 NCS 누리집 해킹, 8만여 명 개인정보 유출된 이유는? 🔐 뉴닉"
+    },
+    {
+     "title": "Konami Data Breach May Affect 2.2 Million Records",
+     "link": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+     "source": "SecurityWeek",
+     "region": "해외",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-21 17:26",
+     "summary": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2 Million Records appeared first on Se"
+    },
+    {
+     "title": "카스퍼스키 “’네메스IIS‘ 취약점 공개 후 하루 만에 1000개 기업 공격 당했다”",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148145",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "취약점",
+     "score": 1,
+     "lv": "M",
+     "why": "취약점",
+     "date": "12-21 16:45",
+     "summary": "‘네메스IIS’로 불리는 마이크로소프트 ASP.NET 환경 취약점 ‘CVE-2026-142748’에 대한 보안 패치 공개 후 불과 몇시간 만에 전 세계에 걸쳐 1000개 이상 조직에 이 취약점을 악용한 자동화 공격이 탐지된 것으로 나타났다.카스퍼스키(지사장 이효은)는 21일 자사 위협 연구팀이 마이크로스프트가 발표한 보안 업데이트를 공개한 지 몇시간 만에 "
+    },
+    {
+     "title": "포티넷, 오픈AI·아르텍스 공격 실험... 네트워크 행위 연결이 관건",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148144",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-21 16:35",
+     "summary": "AI 에이전트가 공격 도구를 직접 만들어 침투해도, 네트워크 행위를 흐름으로 연결하면 포착할 수 있다는 실험 결과가 나왔다.포티넷은 21일 기업 내부망의 사용자 계정과 권한을 관리하는 액티브 디렉터리(AD) 테스트 환경에서 수행한 AI 공격 실험 결과를 공개했다. 오픈AI의 ‘데이브레이크 레드’(Daybreak Red) 모델과 자율 침투테스트 플랫폼 ‘아르"
+    },
+    {
+     "title": "피지컬 AI 얼라이언스, 490개로 확대... 과기정통부, 성과보고회 개최",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148137",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "규제",
+     "score": 0,
+     "lv": "M",
+     "why": "국내 규제",
+     "date": "12-21 15:03",
+     "summary": "민관 협력체계인 ‘피지컬 AI 얼라이언스’가 출범 초기 120여 개에서 490개 기업·기관으로 확대되며 본격적인 산업 현장 혁신에 나선다.과학기술정보통신부는 배경훈 부총리 겸 장관이 21일 더그랜드롯데 서울에서 ‘피지컬 AI 얼라이언스 총회 및 성과보고회’를 열고 올해 주요 성과와 2027년 중점 추진방향을 공유했다. 행사에는 정동영·최형두·황정아 국회의원"
+    },
+    {
+     "title": "나루씨큐리티, ‘글로벌 팁스’ 선정... ‘에이전틱 AI 보안관제’로 글로벌 겨냥",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148135",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-21 14:54",
+     "summary": "사이버 위협 관리 전문기업 나루씨큐리티(대표 김혁준)는 중소벤처기업부 투자·융자 연계 기술개발사업인 ‘2026 글로벌 팁스’(Global TIPS) 일반형 과제에 선정됐다고 21일 밝혔다. AI 해킹에 대응하는 자율방어체계 ‘에이전틱 AI 보안관제’(Agentic-AI SOC)로 글로벌 시장 진출에 본격적으로 나선다는 방침이다.글로벌 팁스는 해외 투자 유치"
+    },
+    {
+     "title": "[전문가 칼럼-13] 모든 것을 지키려다, 정작 지켜야 할 것을 놓치고 있지는 않은가",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210407",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "취약점",
+     "score": 0,
+     "lv": "M",
+     "why": "취약점",
+     "date": "12-21 15:38",
+     "summary": "한 해를 마무리하며 보안에 대해 조금은 본질적인 질문을 던져보고 싶다.우리는 무엇을 지키기 위해 보안을 하고 있는가.새로운 취약점이 발표되면 점검하고 조치해야 하고, 새로운 기술이 등장하면 보안 기준을 만들어야 한다. 보호해야 할 데이터는 늘어나고, 보안 솔루션이 추가될 때마다 모니터링 대상도 많아진다.AI로 인해 기술의 변화와 공격의 속도는 더욱 빨라지고"
+    },
+    {
+     "title": "국정원, 보안 솔루션 취약점 AI로 검증…내년 상반기 시범사업 - 전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1N1JEcHVQWHdkOFgyZjVpcFFxRXZKdTlHUC1nV0ozbWE3SVNFbHp2dnlmVFp4THJmdXVqUUM2bEUtTk9VY29LazlYOEhEdw?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "취약점",
+     "score": 0,
+     "lv": "M",
+     "why": "취약점",
+     "date": "12-21 17:00",
+     "summary": "국정원, 보안 솔루션 취약점 AI로 검증…내년 상반기 시범사업 전자신문"
+    },
+    {
+     "title": "AI 해킹은 초고속, 보안 대응은 제자리…국가핵심기술 비상 - 포쓰저널",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wZFZRX1hra0hBYmJOYjhfTWxrcDdTSHRJRWZQc2xzX3BEZm8wM2JFU2ZOVjI3Z3V6OVhlYUNNZDlHRHpUOVljNnhncWdMYkFFcGtBX01qemhHQktaWDVfNjgzcnI?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-21 17:13",
+     "summary": "AI 해킹은 초고속, 보안 대응은 제자리…국가핵심기술 비상 포쓰저널"
+    },
+    {
+     "title": "보안 점검용 AI 도구가 해킹무기로…‘아르텍스’ 사이버 공격에 악용 - 세계일보",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43WHprXzhlN3I0dnBFeF9uX0V2aVNkaEx2ODhmNldTUG0zTW1keDJwZHZaZTViSVJtRE1vS0hSaS0wWWlmLXBja1VReDQ3cVEyM0FqZHFadEQ?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-21 17:00",
+     "summary": "보안 점검용 AI 도구가 해킹무기로…‘아르텍스’ 사이버 공격에 악용 세계일보"
+    },
+    {
+     "title": "대기업조차 침해사고 10배 가까이 폭증, 털린 곳 더 있었다...황정아, ‘AI 화이트해커 제도화법’ 추진 - 에너지타임뉴스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aUl9vbDdYaVphbUg4NzRuaEtYdmV4YUNkV252Tkl1NTNocm9TdHpEWE5tTm1TdVgwMFI1TXY2bjdTQnBfTHY1ektxb3B6Sm1CLXV5bE10N1JuV3U4OEdvbnZFcmRmemtpZGtRNUV5aHFuUdIBdkFVX3lxTE9NdWlQai1TdzF4c25jSm1aeG5JUGZpLUFRQzI1azFQTVNFNFBrOWVnZmdhNUxsbkFJbmg0UTAxNktMSldMLUFtWDROR1pFWlVwQTZWRmRsbWhHVElKUThVdGZsVnE0Wk5oZElJNEY3bm11OGdaTWc?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-21 07:31",
+     "summary": "대기업조차 침해사고 10배 가까이 폭증, 털린 곳 더 있었다...황정아, ‘AI 화이트해커 제도화법’ 추진 에너지타임뉴스"
+    },
+    {
+     "title": "서울대생 둘이서 AI로 일냈다…상금 9000만원 '잭팟' - 한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00cHF0Uk9IcHgxRFdBdkhIYTk0cFBINDkyUnFacVE3TjVYcFlOYnd4NXN5VDBLSUVldWdDVzE3S1JwQVRTbklabUt5VEZNOW5scXh0dFdPYVZwQQ?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 1,
+     "lv": "",
+     "why": "",
+     "date": "12-21 16:09",
+     "summary": "서울대생 둘이서 AI로 일냈다…상금 9000만원 '잭팟' 한국경제"
+    },
+    {
+     "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+     "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+     "source": "The Hacker News",
+     "region": "해외",
+     "cat": "일반",
+     "score": 1,
+     "lv": "",
+     "why": "",
+     "date": "12-21 16:27",
+     "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) act"
+    },
+    {
+     "title": "오마다·비지, 강릉 ‘라이브 워크숍’ 성료... 2026년 전국 순회 일정 마무리",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148141",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-21 17:06",
+     "summary": "기업용 네트워크 브랜드 오마다(Omada)와 영상보안 브랜드 비지(VIGI)가 12월 16일 강릉 컨벤션센터에서 강원 지역 업계 관계자를 대상으로 ‘라이브 워크숍’을 개최했다.올해 1분기 대전, 2분기 대구, 3분기 광주에 이어 4분기 강릉에서 열린 이번 행사는 지역 고객·파트너와의 소통을 강화하는 2026년 마지막 전국 순회 워크숍이다.행사에서는 티피링크"
+    },
+    {
+     "title": "새 조직 만들면 새 빈틈 생겨... 미국 국립과학공학의학원, 사이버군 대신 단계적 개편 제시",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=147968",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-21 14:00",
+     "summary": "미국 국립과학공학의학원(NASEM)이 미군에 별도 사이버군을 새로 만들지 말라고 권고했다. 대신 현행 조직을 몇 단계에 걸쳐 개편하라고 제시했다. 국립과학공학의학원은 보고서 ‘급변하는 환경에서 미국 사이버 부대의 조직 모델 평가’를 내고 이같이 밝혔다.보고서는 미국 의회가 맡긴 연구로, 국방부가 후원했다. 국립과학공학의학원은 미국이 빠르게 바뀌는 사이버 위"
+    },
+    {
+     "title": "VTV 온라인 신문의 디스플레이 광고 활용을 위한 협력 제안 공고입니다. - Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM1ZITDZWR3VFR3dmNUdleHN6WGwxdUFVNzdrc1hpbGxMX19lbzhfTGY5endTal9oeUgyNHpVNHphOTN4TXBLc3hzTTcxM3NRSzF6TlE1cmR1R1pXejA2MV9XWVp5R192cm5oeUx3eGVHTVctd2xZZ2phT1h6elZYYjhaSVJUcGVhVzZhUnRHWHJhM3pabnl0ZUdyZEpXdw?oc=5",
+     "source": "구글뉴스(통신)",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-21 15:46",
+     "summary": "VTV 온라인 신문의 디스플레이 광고 활용을 위한 협력 제안 공고입니다. Vietnam.vn"
+    },
+    {
+     "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+     "link": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+     "source": "SecurityWeek",
+     "region": "해외",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-21 17:37",
+     "summary": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvi"
+    }
+   ],
+   "status": [
+    {
+     "name": "보안뉴스",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "데일리시큐",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "KISA 보도자료",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "KISA 공지",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "구글뉴스",
+     "ok": true,
+     "count": 49
+    },
+    {
+     "name": "보호나라 보안공지",
+     "ok": true,
+     "count": 15
+    },
+    {
+     "name": "과기정통부",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "개인정보위",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "방미통위",
+     "ok": true,
+     "count": 20
+    },
+    {
+     "name": "LG유플러스 보도자료",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "구글뉴스(통신)",
+     "ok": true,
+     "count": 6
+    },
+    {
+     "name": "CISA KEV",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "name": "NVD 치명적 CVE",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "CISA 권고(메일)",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "name": "BleepingComputer",
+     "ok": true,
+     "count": 15
+    },
+    {
+     "name": "The Hacker News",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "SecurityWeek",
+     "ok": true,
+     "count": 10
+    }
+   ]
+  },
   {
    "run_at": "2026-12-21 15:36",
    "items": [
@@ -4910,82 +5266,6 @@
      "name": "개인정보위",
      "ok": false,
      "error": "<urlopen error timed out>"
-    },
-    {
-     "name": "CISA KEV",
-     "ok": true,
-     "count": 3
-    },
-    {
-     "name": "NVD 치명적 CVE",
-     "ok": true,
-     "count": 8
-    },
-    {
-     "name": "CISA 권고(메일)",
-     "ok": true,
-     "count": 0
-    },
-    {
-     "name": "BleepingComputer",
-     "ok": true,
-     "count": 15
-    },
-    {
-     "name": "The Hacker News",
-     "ok": true,
-     "count": 50
-    },
-    {
-     "name": "SecurityWeek",
-     "ok": true,
-     "count": 10
-    }
-   ]
-  },
-  {
-   "run_at": "2026-12-18 19:47",
-   "items": [],
-   "status": [
-    {
-     "name": "보안뉴스",
-     "ok": true,
-     "count": 50
-    },
-    {
-     "name": "데일리시큐",
-     "ok": true,
-     "count": 50
-    },
-    {
-     "name": "KISA 보도자료",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "KISA 공지",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "구글뉴스",
-     "ok": true,
-     "count": 52
-    },
-    {
-     "name": "보호나라 보안공지",
-     "ok": true,
-     "count": 15
-    },
-    {
-     "name": "과기정통부",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "개인정보위",
-     "ok": true,
-     "count": 10
     },
     {
      "name": "CISA KEV",
