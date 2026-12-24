@@ -1,6 +1,926 @@
 {
- "updated": "2026-12-24 09:11",
+ "updated": "2026-12-24 15:27",
  "runs": [
+  {
+   "run_at": "2026-12-24 15:27",
+   "items": [
+    {
+     "title": "개인정보위, 안전조치 의무 위반한 델인터내셔널에 6억 3,400만 원 과징금 부과",
+     "link": "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12759",
+     "source": "개인정보위",
+     "region": "국내",
+     "cat": "규제",
+     "score": 6,
+     "lv": "H",
+     "why": "정부 보도자료",
+     "date": "12-24 00:00",
+     "summary": ""
+    },
+    {
+     "title": "아동‧청소년의 개인정보는 더 안전하게, 개인정보 권리행사는 더 쉽게",
+     "link": "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12760",
+     "source": "개인정보위",
+     "region": "국내",
+     "cat": "규제",
+     "score": 4,
+     "lv": "H",
+     "why": "정부 보도자료",
+     "date": "12-24 00:00",
+     "summary": ""
+    },
+    {
+     "title": "[이슈&논란] 알뜰폰의 허술한 본인확인…스마텔·토스모바일 등 8곳 과징금 5억6570만원, 기부요금제 환불 명령도 - 뉴스스페이스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Fb2x6OVU3QWRLMGJVaFVUSS1jRE5KMVVYRVNWaEd6Mno4UDZBbGU4N1VYWENZUlc0WkY0bGlVM2wxaGl3QTlZS29yWm5IRDBrN2F4dkV0NEF5MHFEWEhURw?oc=5",
+     "source": "구글뉴스(통신)",
+     "region": "국내",
+     "cat": "규제",
+     "score": 2,
+     "lv": "H",
+     "why": "통신 관련",
+     "date": "12-24 11:48",
+     "summary": "[이슈&논란] 알뜰폰의 허술한 본인확인…스마텔·토스모바일 등 8곳 과징금 5억6570만원, 기부요금제 환불 명령도 뉴스스페이스"
+    },
+    {
+     "title": "알뜰폰 8개사 과징금 5억 6,570만원…외국인 선불폰 본인확인 누락 - CEO저널",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOS0E0OGRqOEl2dENCanVkdFhJU1BCVUExVjZVSVA4T2FScUxxNHNBLWljeFhiemRiT3RoajktdjIzNmlDTXhsQlAzcjhmOEFBWDluYk4yQkZMb1BGcDVtNWJxM0tGR1XSAWtBVV95cUxNbFN0WFRYZXVxbS1WSEtEbUYyUWZqVWhCeXlFNUl3SEJWVEl0QVVDdHdpWHhiQkNzTkVPeUNhaHFOOXlWX0VFSGhZOFF1UkZzbXhBVnFzeHlJdVJ0ZWVTOW1sNWRNOUtjRHlwTQ?oc=5",
+     "source": "구글뉴스(통신)",
+     "region": "국내",
+     "cat": "규제",
+     "score": 2,
+     "lv": "H",
+     "why": "통신 관련",
+     "date": "12-24 11:46",
+     "summary": "알뜰폰 8개사 과징금 5억 6,570만원…외국인 선불폰 본인확인 누락 CEO저널"
+    },
+    {
+     "title": "전광훈 측 알뜰폰, 과징금 7,920만 원 - 평화나무",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PVkxDWS1tb0J4QjY3c2hvY3poSEw5N0RFcFNEcEhGQ0RGa2ZRLUdZM3YtS3pJa0luVmNyV0ZHalRTdzI5ekkyNmZ4TWtSVjVkbmtsamRRQzhsZGQ3UGNVRk5WLXhOTGFlRFE?oc=5",
+     "source": "구글뉴스(통신)",
+     "region": "국내",
+     "cat": "규제",
+     "score": 2,
+     "lv": "H",
+     "why": "통신 관련",
+     "date": "12-24 09:33",
+     "summary": "전광훈 측 알뜰폰, 과징금 7,920만 원 평화나무"
+    },
+    {
+     "title": "부정개통하고 부가서비스 강매…알뜰폰 무더기 과징금 - SBS Biz",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rQUh5THR2cXY1MFVGT2g4Qm85dVo0YWt4QVRzMXRCT2JZcllQdDYtakE2NjU2Z2JpbVlQaW5uWHJldDl3aWpjTXBQY1NmXzdqMTlV0gFYQVVfeXFMTXN3bFo4MFR5QTdTSUxuMkF1YUl6T25sdFZHTW96eXZKMURIMGZoS0VHdWY1NXRjTHVNYTNNMlBaWFQyTkQ1RGtmNGVUcExTakpTUllvQm9CZw?oc=5",
+     "source": "구글뉴스(통신)",
+     "region": "국내",
+     "cat": "규제",
+     "score": 2,
+     "lv": "H",
+     "why": "통신 관련",
+     "date": "12-23 18:14",
+     "summary": "부정개통하고 부가서비스 강매…알뜰폰 무더기 과징금 SBS Biz"
+    },
+    {
+     "title": "알뜰폰 8개사, 본인확인·이용자 보호 위반…과징금 5억6600만원 - 데일리안",
+     "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQQzFuMXUyb1FWRF84U2FzdjlYeE1zeU50eFo1T010TTYtT243eUhaZG82M0dySHM5M1hjUFh4WURXUjFYQTZvM0tJazdHSzcwSTlRVnNfd0xvZjlmUmhUWEFRWXZHSEhDMmpTTi1uU283OVYtUUsxYzZ5aEwzbEZZYTVWZ1lzaDhHQmRVUE10RnJ1UEhiclAwZnNJRUZ5bWtWVFZWV0JTSmF2M3lfNTVURy1VYzZZLTVERDJNZmFUQjFTSVpoT196YXc4WjJUeUlSaW9fZzBGQmxYRDRqUG9rTkVRbTB2T1RFVWR0VlpNUDRrTURCV0lublhVX1gwVEFOaHV1eGR6RlVkeXpEbEdRc0d3LTBReHRv?oc=5",
+     "source": "구글뉴스(통신)",
+     "region": "국내",
+     "cat": "규제",
+     "score": 2,
+     "lv": "H",
+     "why": "통신 관련",
+     "date": "12-23 18:26",
+     "summary": "알뜰폰 8개사, 본인확인·이용자 보호 위반…과징금 5억6600만원 데일리안"
+    },
+    {
+     "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+     "source": "The Hacker News",
+     "region": "해외",
+     "cat": "취약점",
+     "score": 2,
+     "lv": "H",
+     "why": "실제 악용",
+     "date": "12-24 14:48",
+     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilitie"
+    },
+    {
+     "title": "과기정통부, 생각만으로 컴퓨터와 소통하는 뇌-컴퓨터 인터페이스(BCI) 임상진입 가속화",
+     "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188149",
+     "source": "과기정통부",
+     "region": "국내",
+     "cat": "규제",
+     "score": 1,
+     "lv": "H",
+     "why": "정부 보도자료",
+     "date": "12-24 15:27",
+     "summary": ""
+    },
+    {
+     "title": "2026년 상반기 통신이용자정보 및통신사실확인자료 제공 등 현황 발표",
+     "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188152",
+     "source": "과기정통부",
+     "region": "국내",
+     "cat": "규제",
+     "score": 1,
+     "lv": "H",
+     "why": "정부 보도자료",
+     "date": "12-24 15:27",
+     "summary": ""
+    },
+    {
+     "title": "알뜰폰 사용자도 인터넷 결합할인 받을 수 있을까… 기가요, SK·KT·LG 인터넷가입 조건과 통신비 절약 방법 분석 - 유스연합",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BakFqRWxMN3NyRVZqdGVRUzZmRmZqTHQtM0NsYUJ2SXNFbkpmY3RGaVJCVG55SnB3OElueGdmQndIVlk3M1o3aUkwUHZWNHFWQzNV?oc=5",
+     "source": "구글뉴스(통신)",
+     "region": "국내",
+     "cat": "일반",
+     "score": 1,
+     "lv": "H",
+     "why": "통신 관련",
+     "date": "12-24 13:56",
+     "summary": "알뜰폰 사용자도 인터넷 결합할인 받을 수 있을까… 기가요, SK·KT·LG 인터넷가입 조건과 통신비 절약 방법 분석 유스연합"
+    },
+    {
+     "title": "[치명적 10.0] CVE-2026-158540 A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function ",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-158540",
+     "source": "NVD 치명적 CVE",
+     "region": "해외",
+     "cat": "취약점",
+     "score": 1,
+     "lv": "H",
+     "why": "CVSS 10",
+     "date": "12-23 17:18",
+     "summary": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-bas"
+    },
+    {
+     "title": "[치명적 10.0] CVE-2026-159152 facileManager before 6.0.11 contains a missing authentication vulnerability in the client-",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159152",
+     "source": "NVD 치명적 CVE",
+     "region": "해외",
+     "cat": "취약점",
+     "score": 1,
+     "lv": "H",
+     "why": "CVSS 10",
+     "date": "12-24 00:19",
+     "summary": "facileManager before 6.0.11 contains a missing authentication vulnerability in the client-installer branch of admin-servers.php that allows unauthenticated attackers to retrieve stored ssh_* options. "
+    },
+    {
+     "title": "방미통위, 알뜰폰 8개사 제재…본인확인 소홀‧부가서비스 무단 가입 - 아이티데일리",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MaE9SNFRzamZjNXV4NUYwRllIcFllODk3OURCX1o0Mm5LZXh3QV9NaEJ6WVpCNVRvcHlEYUw2cDlUd0dDeTVMb3BXdUxtTGl4bUFDUkFfeE8xNGFLaUM1elRGYVZwdW5D?oc=5",
+     "source": "구글뉴스(통신)",
+     "region": "국내",
+     "cat": "규제",
+     "score": 0,
+     "lv": "H",
+     "why": "통신 관련",
+     "date": "12-24 11:04",
+     "summary": "방미통위, 알뜰폰 8개사 제재…본인확인 소홀‧부가서비스 무단 가입 아이티데일리"
+    },
+    {
+     "title": "[논평]'전광훈 알뜰폰' 폭리 사실로 드러나…처벌 미흡, 제도개선을 - 논객닷컴",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kZ2UwUkpFamlFaWw5NHo5S24zOFhvdU9va3I5ZnVWdE13cV93X3JGaDk3R0tqOVcyNjFuVVIwWTdBNWpMVzRXRUgxR0pub2w1SzM1VjBPQ1F1ZlZMZ1RkTUROZ1d0ellt0gFrQVVfeXFMT1VGR2VJWkRvUmJVSUt6dGdRX3pZcy1YeU4teDRIZlR0MUNBZHF2X3RmY2dsUDBkQ054TDFJUFFoMW1tTHRGSDdCY2xwa00zRzh5VWhQM2lCdGJUYkpva1RnQXoyRUJXOVZXTHc?oc=5",
+     "source": "구글뉴스(통신)",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "H",
+     "why": "통신 관련",
+     "date": "12-24 11:13",
+     "summary": "[논평]'전광훈 알뜰폰' 폭리 사실로 드러나…처벌 미흡, 제도개선을 논객닷컴"
+    },
+    {
+     "title": "ServiceNow 제품 보안 업데이트 권고",
+     "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73344",
+     "source": "보호나라 보안공지",
+     "region": "국내",
+     "cat": "취약점",
+     "score": 6,
+     "lv": "M",
+     "why": "취약점",
+     "date": "12-24 00:00",
+     "summary": ""
+    },
+    {
+     "title": "은행연합회도 뚫려... 대출모집인 5만9000명 개인정보 유출",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148227",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 5,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 11:30",
+     "summary": "금융 업계에 연쇄 해킹 비상이 걸린 가운데, 이번에는 은행연합회 내부 시스템이 뚫리며 대규모 개인정보 유출 사태가 벌어졌다.24일 은행연합회에 따르면, 최근 대출모집인 조회 시스템이 외부 공격을 받아 대출모집인 약 5만9000명의 개인정보가 빠져나간 것으로 파악됐다. 연합회는 유출 사실을 인지한 직후 관계 당국에 신고 절차를 밟았으며, 피해자들에게 개별적으"
+    },
+    {
+     "title": "API 권한 인증 미흡... 델인터내셔널 6억3400만원 과징금",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148224",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "규제",
+     "score": 4,
+     "lv": "M",
+     "why": "국내 규제",
+     "date": "12-24 10:42",
+     "summary": "1만6420명의 개인정보 유출이 발생한 델인터내셔널에 6억3400만원의 과징금이 부과됐다. 개인정보보호위원회(개인정보위)는 23일 제25회 전체회의를 거쳐 개인정보보호 법규를 위반한 델인터내셔널에 과징금 6억3400만원과 함께 공표 명령 부과를 의결했다고 밝혔다. 델인터내셔널을 공격한 해커는 2024년 2월경 제품 보증 및 고객 업무를 지원하는 포털에 최초"
+    },
+    {
+     "title": "왓챠, 694명 개인정보 유출... ‘크리덴셜 스터핑’에 회원 계정 무단 접속도",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148226",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 11:21",
+     "summary": "온라인 동영상 서비스(OTT) 플랫폼 왓챠에서 694명의 개인정보 유출 사고가 발생했다.왓챠는 23일 공지사항을 내고 “21일 외부 공격으로 회원 694명이 보낸 개별구매 선물하기 정보와 회원 1명의 계정 정보가 유출됐다”고 밝혔다. 유출된 정보는 회원 694명이 보낸 개별구매 선물하기 1289건으로, △선물 카드 메시지 △콘텐츠 코드 △결제수단 종류 △결"
+    },
+    {
+     "title": "은행연합회 해킹…대출모집인 5만9천여 명 개인정보 유출, 주민등록번호까지",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210473",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 13:18",
+     "summary": "전국은행연합회가 해킹 공격을 받아 대출모집인 약 5만9,000명의 개인정보가 유출됐다. 유출 정보에는 이름과 휴대전화번호뿐 아니라 주민등록번호와 일부 대출모집인의 등록심사 관련 증빙서류에 기재된 정보도 포함됐다.은행연합회는 대출모집인 조회 시스템에 대한 외부 침해로 개인정보가 유출된 사실을 확인하고 관계기관 신고와 피해자 개별 통지를 진행했다고 24일 밝혔"
+    },
+    {
+     "title": "은행연합회 해킹…대출모집인 5만9000명 개인정보 유출 - 서울경제TV",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TYmx6XzVxbEpvNmdrdmo1VzFkZTdBdFdpWkY0Wi1jSFJhYzlNVmhBMGc2a3I3TXAxTnhsS0RMdzh0cE94MUdBaWFhR3ZIQkZ1Y2tXVFk2MnhnNTZ5UXI5U0dQTnk?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 13:41",
+     "summary": "은행연합회 해킹…대출모집인 5만9000명 개인정보 유출 서울경제TV"
+    },
+    {
+     "title": "은행연합회, 대출모집인 5만9000여 명 개인정보 유출 확인 - 한국보험신문",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90dGJnbWRSSVFHemlVVjhKczZseDRzZFJQT2xQcUtVMmRmZndvVGZ0clZGRkxPZGp1WHZBVFpqUTVycURVVEVuak94cHkyODFVUmhiTy1Mam92aUF2MHNGcVE5SUF3cVhIOGRB0gFvQVVfeXFMTWxRNElvMTdtdDdBRVIyMjlDRk40bVExOE5OX0djeGJGamEwdmJkY2RtdkZUYVNvR3JsUWxKa040VTBfeFlBaktNMlFfWjRVZHBLcjlYN3ZkbmljQkxlZXUwUWFYdmhwcFh5VTBjaHZr?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 11:26",
+     "summary": "은행연합회, 대출모집인 5만9000여 명 개인정보 유출 확인 한국보험신문"
+    },
+    {
+     "title": "은행연합회, 대출모집인 5만9000여명 개인정보 유출…주민등록번호 포함 - 비즈니스플러스",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wckhXV2J6RmtoZGJFd3ZTWEQwT1pjemZqN1B3R1Y2bTVfalhYSHZfQ2hrTVp0akttUW94WWhOZmU2QzU1ZlFSYmdUZkRBMkRDbDRMZTRLZUlSTFBGYlE5UHpRRkhXUGgzUUxtZ0Q4SQ?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 11:35",
+     "summary": "은행연합회, 대출모집인 5만9000여명 개인정보 유출…주민등록번호 포함 비즈니스플러스"
+    },
+    {
+     "title": "대출모집인 5만9000명 개인정보 유출…주민등록번호도 털렸다 - 한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UNi1xM2NEN0ZMS1VHUm5XOVBXOUdUNlh5aEN6VXkwa1U3dGVyY3dfZWhFMEEwZExNUWZlNlpKYndmU3FYb0J6a3ZHYmtuN2JHUTBfb1NmR2lpdw?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 11:17",
+     "summary": "대출모집인 5만9000명 개인정보 유출…주민등록번호도 털렸다 한국경제"
+    },
+    {
+     "title": "은행연합회도 해킹 피해...대출모집인 5만9천여명 개인정보 유출 - M이코노미뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oc1Bsd0xSU3VXS1R1YldIVmIwQ3dVaUQzdDJqaURXV21MeGZDZHZuX2NIZW0yTzJ4b2NFT1UyeG1Nb0RQMXB0OENabFlLQVRDc2JXZk5OdFJHb09ua1pXUHE4dy1uVk0?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 11:42",
+     "summary": "은행연합회도 해킹 피해...대출모집인 5만9천여명 개인정보 유출 M이코노미뉴스"
+    },
+    {
+     "title": "은행 뚫리더니 은행연합회마저…5만9000명 개인정보 유출 - 조세일보",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yMTV4b1hidnRocHdQT2o2T1l2SzJfRUU5U1FoY2xkVGx0Nm84YktwWi1DdWtyR1NEVGFnY0lPRERUUlgta1lJMGlpUWRBRDNvcU9ZWnlqZlNKUW5oVFFGVW5KeXNfRlFZNUJ5QWZ3VQ?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 11:53",
+     "summary": "은행 뚫리더니 은행연합회마저…5만9000명 개인정보 유출 조세일보"
+    },
+    {
+     "title": "은행연합회 해킹에 대출모집인 5만9천명 정보 유출 - 파이낸셜뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42TDRUZkVNX2g2dXFWZTVVbk5INTQyS1dMWElZRVdsNUJ0S1BzUHl5UXp3dDJsOUVLVzNyZzNJOHdzdUhzaGJ4V25vNnE3ajdCaUU2NkEwbUsxZw?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 11:28",
+     "summary": "은행연합회 해킹에 대출모집인 5만9천명 정보 유출 파이낸셜뉴스"
+    },
+    {
+     "title": "은행연합회, 대출모집인 5만9000여명 개인정보 유출…주민번호도 포함 - 뉴스저널리즘",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84RzhhX0YtQ2Y1dTAyZDRUMzVCc0JVUkNnUTBLV3BSUTlsRHpuWl85TkRseXlTb05TS0lQNmVnOUZseTEzZkFROEgzeTR0RUY5Nk1pYVd6SlBQZ2d1RjU3NXpDN2I3VlBpR2Yw?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 14:44",
+     "summary": "은행연합회, 대출모집인 5만9000여명 개인정보 유출…주민번호도 포함 뉴스저널리즘"
+    },
+    {
+     "title": "은행연합회서 대출모집인 5만9000명 개인정보 유출..주민번호 유출에 2차 피해 우려 - 한국정경신문",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4TEpGTXJTUVI3cEpOZFpqODFHNHdBRFhQVHZVdDh1dTJENzdCd19BeVNJMERBZHhOMkl3Vzk0dlpqTmlEbzQ3aTRVYmVvcVBTZVE?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 11:30",
+     "summary": "은행연합회서 대출모집인 5만9000명 개인정보 유출..주민번호 유출에 2차 피해 우려 한국정경신문"
+    },
+    {
+     "title": "은행연합회, 대출모집인 개인정보 유출…피해 방지 총력 - 직썰",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92V2I0ZDg3anhGWmpOdzh3TnI5NHgyVlJmNEp5WjlXZEtHLS1xeUd4cVNyYlU3cGNxMTF1alk0Z3V6dFJYVHZZTmpWdTVmZmlHUnVIN2d4N3JSR1hzY3BTR2o5NU83U1dF0gFsQVVfeXFMT25Ddmx1Q3RmdWphTklXQ0pERjltTzNUNzU4aXZULUgwTnJmZTZBQTJuSzI3cWxYWmlGODN0Vm10V3NJYzJtbjRTVUE3S0Y0akhIMEs0MGtVSmlDMlRvWHNpSGVmZDM4eW1XdUt5?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 11:30",
+     "summary": "은행연합회, 대출모집인 개인정보 유출…피해 방지 총력 직썰"
+    },
+    {
+     "title": "은행연합회 해킹…대출모집인 5만9000여명 개인정보 유출 - 민주신문",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzR0pjNzBfSnVNNktaMG1rRUw0U29HbEZlMHBYMWdGcVN1RDQ1clBNb3RGQlNVS2ZCRXRqWmUyZXhOX3RVQUtFSTZGY0FWV3JoUE00N24tbU5jVW1GRlZsYUxjel9NajDSAWtBVV95cUxPanhQZGpCanFrbUFUYkdKaWtVNzBFOUszdVFPZnVLZnNZemxXRnREM3dLam1jWUxSSENmamFPMExMNXFhVXdRUExxeWdYa2xKUmN2X25JMHNoZDNUZGdrY250RmQ2VGtTUFNXSQ?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 12:26",
+     "summary": "은행연합회 해킹…대출모집인 5만9000여명 개인정보 유출 민주신문"
+    },
+    {
+     "title": "은행연합회 해킹에 대출모집인 5만9000명 개인정보 유출 - 아주경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaUk1iT2UzU0lGNnZTbWxFMmFVWER2ZzR5Y0djMHpnMmQzTmRJMEd1RFdRdEJrM2pFSGh2NGtMdE9RRXBPRUhRQ29vYWVMMm9scGxJQ1NsZ0lWdw?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 11:54",
+     "summary": "은행연합회 해킹에 대출모집인 5만9000명 개인정보 유출 아주경제"
+    },
+    {
+     "title": "은행연합회도 해킹 피해…대출모집인 5만9000여명 개인정보 유출 - 디지털투데이",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vZ2FZZFhCUjBQbVZmb20wQTItM2lOMjVCTGRpSkRnVlVIYWpQVjVpcDZTaVZOZWlkdWp0ZEl5MG94V0l5M1pUTF9zMEFTMFZsbHZEOW1MZllwN1pucG1KOHpnVjBESi1QRVFDeEJ6TDhmVGM?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 11:23",
+     "summary": "은행연합회도 해킹 피해…대출모집인 5만9000여명 개인정보 유출 디지털투데이"
+    },
+    {
+     "title": "AI 학습 ‘콴다’ 11만5000여명 개인정보 추가 유출",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148230",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 13:23",
+     "summary": "인공지능(AI) 학습 플랫폼 콴다(QANDA)를 운영하는 에듀테크 스타트업 메스프레소에서 12만명 이상의 개인정보 유출 사고가 발생했다. 당초 9500여명 개인정보 유출 사고로 조사를 하던 중 추가 유출이 확인된 것이다. 매스프레소는 “17일 외부 공격자가 콴다 시스템에 침입해 회원 개인정보를 조회한 사고와 관련해 조사를 이어가다가 같은 침입으로 회원 11"
+    },
+    {
+     "title": "홈플러스, 8700명 임직원 개인정보 유출",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148221",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 10:16",
+     "summary": "홈플러스에서 사내 정보시스템 해킹으로 임직원 약 8700명의 개인정보가 유출되는 사고가 발생했다.홈플러스는 23일 임직원들에게 문자 메시지를 보내 20일 외부 공격자의 불법 접근으로 개인정보가 유출된 사실을 확인했다고 안내했다. 유출 규모는 현재 재직 중인 임직원 전체에 달하는 약 8700명 수준이다. 고객 관련 정보는 유출되지 않은 것으로 알려졌다. 유출"
+    },
+    {
+     "title": "이반티 “ITSM 고객 자격증명 모두 바꿔야”... 마이크로소프트 “AI 공격 도구로 자동화”",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148187",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 09:37",
+     "summary": "이반티(Ivanti)의 클라우드 IT 서비스 관리(ITSM) 플랫폼을 노린 공격이 AI 공격 도구로 자동화됐다는 분석이 나왔다. 마이크로소프트는 21일(현지시각) 이 공격 활동에 ‘스톰-3429(Storm-3429)’라는 이름을 붙여 추적하고 있다고 밝혔다. 이반티는 22일 모든 상용 고객에게 ITSM에 맡긴 자격증명을 유출된 것으로 보고 바꾸라고 권고했다"
+    },
+    {
+     "title": "대웅제약 그룹사 아이디에스앤트러스트 ERP 시스템 침해…임직원·협력사 개인정보 유출 가능성",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210474",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 13:36",
+     "summary": "대웅제약 그룹사이자 IT 솔루션 전문기업인 아이디에스앤트러스트(IDS&TRUST)의 전사적자원관리(ERP) 시스템에서 침해사고가 발생했다. 이번 사고로 전·현직 임직원과 협력사, 거래처 관계자의 개인정보가 외부로 유출됐을 가능성이 있는 것으로 확인됐다.데일리시큐가 24일 아이디에스앤트러스트 공식 홈페이지에 게시된 침해사고 안내문을 확인한 결과, 회사는 지난"
+    },
+    {
+     "title": "왓챠, 외부 공격에 개인정보 유출…회원 695명 피해 - 서울경제TV",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PT2lEQU0tOFRDWjNHMkxVdUs2c0RhTDZMa0hNR21uNWE3OTdTLWk1aGVIY0wtZ2dlcWt0ZXo2SlVWem1CSFdDcHdVb3FPbUtQdHpvRGNmOU5nd3pXNDh1VU9NV04?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 15:24",
+     "summary": "왓챠, 외부 공격에 개인정보 유출…회원 695명 피해 서울경제TV"
+    },
+    {
+     "title": "개인정보위, 개인정보 보호 법규 위반 델인터내셔널에 과징금 6억3400만원 부과 - NK경제",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5U1J1bGVFOG5WTjg5RndYQXNvRVJtc2o0UWw0LXNJWG44b3lDeVl3Z1lhWHZwbVlZTzV5dlNUd0tHT3hDR0RCZmVBTVBNaTBpQmhpSTN6cXBxNWloa3hxb1Q5YmVTdW1FUWc?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "규제",
+     "score": 2,
+     "lv": "M",
+     "why": "국내 규제",
+     "date": "12-24 10:47",
+     "summary": "개인정보위, 개인정보 보호 법규 위반 델인터내셔널에 과징금 6억3400만원 부과 NK경제"
+    },
+    {
+     "title": "하이크비전, 데이터센터 화재 예방 위한 AI 열화상 솔루션 발표",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148220",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "규제",
+     "score": 1,
+     "lv": "M",
+     "why": "국내 규제",
+     "date": "12-24 10:17",
+     "summary": "글로벌 AIoT 제품 및 솔루션 전문기업 하이크비전(Hikvision, 한국지사장 타이)이 데이터센터 화재 예방을 위한 AI 기반 열화상 카메라 및 통합 모니터링 솔루션을 발표했다.지난해 9월 국가정보자원관리원 화재 이후 데이터센터 안전관리에 대한 관심이 높아지고 있다. 과학기술정보통신부는 ‘2027년 통신재난관리기본계획안’을 통해 주요 설비의 설치·교체·"
+    },
+    {
+     "title": "KISA에게 바란다, 국민이 함께하는 '모두의 KISA' 공모전 수상자 발표",
+     "link": "http://www.kisa.or.kr/401/form?postSeq=3821",
+     "source": "KISA 공지",
+     "region": "국내",
+     "cat": "규제",
+     "score": 1,
+     "lv": "M",
+     "why": "국내 규제",
+     "date": "12-24 00:00",
+     "summary": ""
+    },
+    {
+     "title": "KT클라우드 '비즈오피스' 해킹…이메일 7만 7,000건 조회 - CEO저널",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TamktUS1YTmliRjlPSmpYMXhreXRGNWlNM0JOZGM3M3pTY2ZQWi05RjB2TmM5dW8zU1hwVlp5bGFJR1dfTTE2aWdjYjVhRkM2ejBQbFBpWllmZzJKd2NwenoteDRSa2_SAWtBVV95cUxQUXN0YWFsWmR1SmEzaURKXzFGLVF3dFVBUXBMNWJITGF1NV9wc041ZlZyOW9LaUdaZU9BV2xnU2VmbU80VGRCejU3ZEFhd08xdWc4anZ6V2FyYW5hekxGV0xuZ0dmQzNCLXZCRQ?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 1,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 11:43",
+     "summary": "KT클라우드 '비즈오피스' 해킹…이메일 7만 7,000건 조회 CEO저널"
+    },
+    {
+     "title": "“은행도 못 믿을 판”…AI 해킹 공포에 다시 꺼내든 ‘현금’ - 조세일보",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjVnAxVlllNFFCM0NqSXkwNU5jZENtUnlxSnFBVFFWNlZsdjdwdk05YlhjVncxUmdEQTloaHdzdDZ6WGNfZW9SUHpaTUQxdU9zZWVpbnhpWHBXVkZHanBz?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 1,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 09:47",
+     "summary": "“은행도 못 믿을 판”…AI 해킹 공포에 다시 꺼내든 ‘현금’ 조세일보"
+    },
+    {
+     "title": "은행연합회도 털렸다…은행권 해킹 비상 - 포쓰저널",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTM3A1LTFKS0dSWVBfYzVmVEJUU0FOdm5aZTZHOXF4X1FwN3U1M256TVBkZndqeHVablN4Ui1MamxqNnlPYUxBTkRRV19XNktWeXBKaUcyaUFTRzJWajYyVF94TkE?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 1,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 12:14",
+     "summary": "은행연합회도 털렸다…은행권 해킹 비상 포쓰저널"
+    },
+    {
+     "title": "상반기 수사기관에 대한 통신사실확인자료 제공 27.5% 증가... 통화 상대방, 통화 시간 등 확",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148232",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "규제",
+     "score": 0,
+     "lv": "M",
+     "why": "국내 규제",
+     "date": "12-24 14:27",
+     "summary": "올해 상반기 통화 상대방 전화번호나 통화 시간 등 통신사실확인자료를 수사기관에 제공한 건수가 작년 같은 기간보다 30% 가까이 증가한 것으로 나타났다. 과학기술정보통신부는 110개 전기통신사업자가 제출한 올해 상반기 통신사용자정보와 통신사실확인자료 제공, 통신제한조치 협조 현황을 집계해 24일 발표했다. 이 기간 검찰, 경찰, 국정원 등 수사 기관에 제공된"
+    },
+    {
+     "title": "영국 집권 노동당 데이터 침해... 당원·지지자 개인정보 일부 무단 접근",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148191",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 13:30",
+     "summary": "영국 집권 노동당이 22일(현지시각) 데이터 침해 사고를 확인하고, 일부 당원에게 개인정보를 누군가 열람했을 수 있다고 알렸다.노동당은 당원들에게 보낸 이메일에서 당원과 지지자의 개인정보 일부가 침해됐다고 밝혔다. 이번 사고로 온라인 선거운동 도구와 당원 관리 도구는 가동을 멈췄다. 노동당은 핵심 당원 관리·후원 시스템과 그 안의 금융 정보엔 누구도 무단 "
+    },
+    {
+     "title": "스텔스몰, AI 기반 자동화 침투 테스트 ‘ARTEX’ 실전 교육 2027년 1월 7일 개최",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210480",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "취약점",
+     "score": 0,
+     "lv": "M",
+     "why": "취약점",
+     "date": "12-24 15:08",
+     "summary": "사이버 위협 인텔리전스 전문기업 스텔스몰(StealthMole)은 오는 2027년 1월 7일 AI 기반 자동화 침투 테스트 프레임워크 ‘아르텍스(ARTEX)’ 실전 교육을 개최한다.최근 인공지능(AI) 기술의 발전으로 사이버 공격 방식이 빠르게 진화하면서 취약점 탐지와 침투 테스트 등 공격형 보안 분야에서도 AI 기술 활용이 확대되고 있다.이번 교육은 최신"
+    },
+    {
+     "title": "하이크비전, AI 데이터센터 화재 예방·출입통제 솔루션 발표",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210477",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "규제",
+     "score": 0,
+     "lv": "M",
+     "why": "국내 규제",
+     "date": "12-24 14:56",
+     "summary": "AIoT 제품 및 솔루션 공급기업 하이크비전(Hikvision)은 AI 데이터센터의 화재 예방과 물리보안 강화를 위한 AI 기반 열화상 카메라 및 통합 모니터링, 출입통제 솔루션을 24일 발표했다.지난해 9월 국가정보자원관리원 화재 이후 데이터센터의 화재 예방과 주요 설비에 대한 안전관리 중요성이 커지고 있다.과학기술정보통신부는 올해 2027년 통신재난관리"
+    },
+    {
+     "title": "지슨, 무선백도어 해킹 탐지 시스템 나라장터 첫 등록…공공 보안시장 확대",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210475",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 14:51",
+     "summary": "AI 기반 융합보안 전문기업 지슨(대표 한동진)은 무선백도어 해킹 탐지 시스템 ‘ALPHA-H6G’에 대해 조달청과 우수조달물품 제3자단가계약을 체결했다고 23일 밝혔다.지슨에 따르면 무선백도어 해킹 탐지 제품이 나라장터 종합쇼핑몰에 등록된 것은 이번이 처음이다. 이번 계약으로 공공기관은 2028년 9월 18일까지 구매 금액에 관계없이 수의계약을 통해 해당"
+    },
+    {
+     "title": "\"취약점 찾아도 못 고친다\"…시스코, 노후 IT 인프라 경고 - 디지털투데이",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05Ml9UUjJDUHlNX0hseXRrcmxwNU1GcE5hS1hycENUS2F6WERKR0p3ZEtLUm9OLVozNnZBUTJmdW5tVmtJay1aNlJ2UF9VaW5kSVY3Q2loaElOLTRPX2FlOUhVM2lCUHlKSDA3T3hldkdtNGs?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "취약점",
+     "score": 0,
+     "lv": "M",
+     "why": "취약점",
+     "date": "12-24 10:58",
+     "summary": "\"취약점 찾아도 못 고친다\"…시스코, 노후 IT 인프라 경고 디지털투데이"
+    },
+    {
+     "title": "체코와 프랑스에서 발생한 사이버 공격 - Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE45MjhzZkFQUGxzMVlrclhPR0ZTMkFHRlViX01paElfM1g3MlRIMGRUaGZPWXd4eWxYa1VqdHpPU1BtNnJsOXhuQ1lGV0RxRGdER2huQTRidkJiaTNSSUFyb0VSYU9RUks2R0M4dU9kMU5VQQ?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 08:54",
+     "summary": "체코와 프랑스에서 발생한 사이버 공격 Vietnam.vn"
+    },
+    {
+     "title": "Meta는 아이폰 사용자들에게 취약점을 악용하는 악성코드가 발견되면 즉시 iOS를 업데이트할 것을 경고했습니다. - Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbS1yQ2M4Q25pWTBSeVRaY2t1R0U1NU56STlYNDRIRDBNVGYzZGVkdVNTbEl6TFhHVXY0a2U1TmREUi1jZXNqd3J5MEg0NkI2cEc4OVFobklKUUFGN25peWhDak4zeXo1bkl2d3FCZnZGZ2ZCZm9fbHNBWDBpOGo3WVRnVHp3R3F6YVVHSXh1cXRQeVJpTHhrVHQ5NDRidDhTS2RjeGYwVjhYbkJwWnJURGVjMjFqdnd4Ymc?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "취약점",
+     "score": 0,
+     "lv": "M",
+     "why": "취약점",
+     "date": "12-23 18:39",
+     "summary": "Meta는 아이폰 사용자들에게 취약점을 악용하는 악성코드가 발견되면 즉시 iOS를 업데이트할 것을 경고했습니다. Vietnam.vn"
+    },
+    {
+     "title": "해킹에 멍드는 日…기업 정보보안 위기 고조 - 디지털투데이",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSSjBHWGNhMEg4bG92N2IwMzNqcmVlcnRHQUcwQW8xdFhXRDlSNnN1QkRKcm9hSVhPRGp1M1Bjak8tWm82VjZxN2tpeHhaN3p1UEtGOEV0QjdyTmYtZ2FwenJtcmozRkhFdzVrV0ZTMTVlaUk?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 10:09",
+     "summary": "해킹에 멍드는 日…기업 정보보안 위기 고조 디지털투데이"
+    },
+    {
+     "title": "제조 플랫폼과 정보보호의 만남... KISIA-KAMPA, 제조보안 생태계 조성 협력",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148228",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 1,
+     "lv": "",
+     "why": "",
+     "date": "12-24 12:46",
+     "summary": "한국정보보호산업협회(KISIA, 회장 김진수)는 한국자율제조플랫폼협회(KAMPA, 회장 이상호)와 제조산업의 보안 강화 및 제조보안 솔루션 개발·보급확산을 위한 업무협약(MOU)을 체결했다고 24일 밝혔다.두 기관은 △제조산업 정보보안 및 OT 보안 강화를 위한 공동 기술개발 및 사업 발굴 △제조특화 보안솔루션 개발·실증·사업화 △회원사 간 기술교류 및 비"
+    },
+    {
+     "title": "[인터뷰] 영상보안 넘어 AIoT로 영토 넓히는 유니뷰, 3대 신사업 전략은?",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148183",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 1,
+     "lv": "",
+     "why": "",
+     "date": "12-24 09:31",
+     "summary": "글로벌 AIoT 솔루션 전문기업 유니뷰(Uniview)가 한국 시장 진출 10주년을 맞아 영상보안을 넘어 스마트홈, 스포츠, 디스플레이 등으로 사업 영역을 확대한다. 유니뷰는 지난 12월 7일 서울 여의도 페어몬트 앰배서더 서울에서 열린 ‘2026 유니뷰 코리아 서밋’에서 AIoT 기반 신사업과 한국 시장 현지화 전략을 공개했다. 현장에서 유니뷰의 주요 신"
+    },
+    {
+     "title": "완전동형암호 첫 ISO·IEC 국제표준 제정…디사일로 연구진 핵심 역할",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210478",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "일반",
+     "score": 1,
+     "lv": "",
+     "why": "",
+     "date": "12-24 14:59",
+     "summary": "데이터를 암호화한 상태에서 연산할 수 있는 완전동형암호(Fully Homomorphic Encryption, FHE) 기술의 첫 국제표준이 제정됐다. 국내 프라이빗 AI 인프라 전문기업 디사일로 소속 연구진이 표준 제정 과정에서 핵심적인 역할을 수행했다.디사일로(대표 이승명)는 국제표준화기구(ISO)와 국제전기기술위원회(IEC)가 지난 12월 14일 완전동"
+    },
+    {
+     "title": "KISIA-KAMPA, AI 자율제조 시대 보안 강화…제조보안 생태계 조성 맞손",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210476",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "일반",
+     "score": 1,
+     "lv": "",
+     "why": "",
+     "date": "12-24 14:54",
+     "summary": "한국정보보호산업협회(KISIA, 회장 김진수)는 한국자율제조플랫폼협회(KAMPA, 회장 이상호)와 제조산업의 보안 강화 및 제조보안 솔루션 개발·보급 확대를 위한 업무협약(MOU)을 체결했다고 밝혔다.이번 협약은 제조산업의 디지털 전환과 인공지능(AI) 기반 자율제조 확산에 따라 증가하는 사이버보안 위협에 공동 대응하고, 정보보호 전문기업과 제조기업 간 협"
+    },
+    {
+     "title": "AI가 스스로 업무하고 소프트웨어 역공학... 이정아 라온시큐어 대표 “2027년 보안, AI·양자·REA 3대 축”",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148208",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-24 13:38",
+     "summary": "“올해는 너무나 많은 기술의 발전이 상상하지 못한 속도로 쓰나미처럼 밀려온 한 해였다. 2027년은 보안의 설계 자체를 재편해야 할 시점이다. 사람 중심으로 설계했던 보안 체계를 인공지능(AI) 에이전트와 소프트웨어, 로봇까지 아우르는 형태로 바꿔야 한다.”24일 이정아 라온시큐어 대표는 와 인터뷰에서 이같이 강조했다. 이 대표는 내년 사이버보안 변화의 핵"
+    },
+    {
+     "title": "이름은 ‘OO페이’… 실체는 2300억원 불법 도박 자금 세탁",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148229",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-24 11:45",
+     "summary": "대포통장을 불법 도박 사이트에 공급하고 입출금 금액에서 수수료를 받아 15억원의 수익을 올린 범죄 조직이 덜미를 잡혔다. 경기남부경찰청은 2300억원대 불법 도박 자금을 세탁한 범죄 조직 ‘OO페이’ 조직원 6명을 검거했다고 24일 밝혔다. 구속된 총책 A씨(20대, 남) 등 조직원은 대포통장을 모집 및 유통하고, 이 통장을 사용하는 도박 사이트 운영 자금"
+    },
+    {
+     "title": "시큐아이, ‘노사문화 유공’ 국무총리 표창 영예",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148225",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-24 11:01",
+     "summary": "시큐아이가 노사 상생협력과 차별없는 근무 환경 구축 등 상생의 노사문화 조성 공로로 국무총리 표창을 받았다.시큐아이는 24일 ‘2026년도 노사문화 유공 정부포상 수여식’에서 국무총리 표창을 수상했다고 발표했다.고용노동부가 매년 주관하는 이 포상은 △노사 상생협력 △양질의 일자리 확대 △차별 없는 일터 조성 △일·가정 양립 지원 등 건강한 조직문화 정착에 "
+    },
+    {
+     "title": "금보원, 금융보안 수준진단 프레임워크 고도화한다... “AI 확대·보안 위협 대응”",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148219",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-24 09:57",
+     "summary": "AI 활용 확대와 보안 위협 고도화, 망분리 규제 개선 등이 맞물리면서 금융보안원이 급변하는 금융 환경에 대응해 금융보안 수준진단 프레임워크 고도화에 착수했다. 금융보안원은 24일 금융회사가 위험평가에 기반한 자율적 보안체계를 갖출 수 있도록 금융보안원이 자체 개발한 금융보안 수준진단 프레임워크를 고도화할 계획이라고 밝혔다. 금융보안 수준진단은 금융사가 자"
+    },
+    {
+     "title": "부럽다, 보안전문 VC... 이스라엘 ‘맑은 윗물’ 투자생태계 [K-시큐리티 글로벌도약-강국동향②]",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148209",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-24 09:02",
+     "summary": "이스라엘계 사이버 보안 기업 시에라(Cyera)는 2025년 한 해에만 시리즈E, F를 성공해 총 9억4000만 달러를 유치, 글로벌 사이버 보안 기업들 중 압도적 투자 유치액 1위다. 심지어 이달 초 시리즈H로 10억달러를 또 유치해 기업가치가 120억달러에서 200억달러로 뛰었다.이미 수십조원에 달하는 기업가치를 지니고도 한 해에만 조단위의 투자를, 그"
+    },
+    {
+     "title": "CMIR “2027년 공공 서버 구매수요 3배 확대…SGA솔루션즈 서버보안 사업 기회 주목”",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210479",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-24 15:03",
+     "summary": "2027년 공공부문의 서버 구매수요가 올해 예정조사 대비 약 3배로 확대될 것으로 전망되면서 서버보안 시장의 성장 가능성에도 관심이 모아지고 있다.독립리서치 CMIR은 공공부문의 서버 증설과 정부의 계정 및 접근권한 통제 강화 정책이 맞물리면서 공공 서버보안 시장에서 사업 기반을 확보한 SGA솔루션즈(184230)의 성장 기회에 주목했다고 24일 밝혔다.◆"
+    },
+    {
+     "title": "금융보안원, AI 시대 맞춰 금융보안 수준진단 고도화…자율보안 역량 강화",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210472",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-24 09:20",
+     "summary": "금융보안원(원장 박상원)이 인공지능(AI) 활용 확대와 금융권 망분리 규제 개선 등 급변하는 금융 IT 환경에 대응하기 위해 2027년 ‘금융보안 수준진단 프레임워크’를 고도화한다. 금융회사가 자체적으로 보안 위협을 식별하고 위험평가에 기반한 보안대책을 수립·이행할 수 있도록 자율보안 역량을 강화하는 것이 핵심이다.금융보안 수준진단은 금융회사가 자사의 보안"
+    },
+    {
+     "title": "아이티센피엔에스-인스피언, PQC 전환 보안 사업 '맞손'…기술 연계 시장 수요 대응 나서 - 테크월드",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5aWZrd3B1VFo3b2hCQmIwNkctbzBnQ1FOS2ZOb2JtcXNHOFk1LTh3M01yVGtINUNIWjI0OEhoU2lOUG9JMUFxRWpiX3B5SHFUVnZ0eHEzaVdPVEhiSWZHTkY0VFQ0bVdU?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-24 13:40",
+     "summary": "아이티센피엔에스-인스피언, PQC 전환 보안 사업 '맞손'…기술 연계 시장 수요 대응 나서 테크월드"
+    },
+    {
+     "title": "아이티센피엔에스·인스피언, PQC 기반 공급망 보안 사업 협력 - Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcmhtLWxVRjdYUWNRdHV4WGF4aHNyYjdYSGpVWkFwSDFjdDhEVXpQVU5xRC02WktaUU15LThFLXJHN1pNYkYzRHQtdHVhT2tCTlUtdzZkVlZ3TmIyVEdqZjllM3YzOWdWUEsxS1U1M3BPNUI4R1VETnhjNzR5WUNfU2dB?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-24 10:42",
+     "summary": "아이티센피엔에스·인스피언, PQC 기반 공급망 보안 사업 협력 Chosunbiz"
+    },
+    {
+     "title": "아이티센피엔에스·인스피언, PQC 기반 공급망 보안 사업 맞손 - 데이터넷",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XY056OU5ucFB2QzZtSVVXLUtHQml0UXVxZFhDYlZQMEd5Qm5ZUWJkWTBiTFdtdUJSZjJPZk1hY3d2Q0IyWUoxeXhIX01SS1FOUmc2cmJwTmxLLTJYakZRd1J1U2ltLXNrT3dRdA?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-24 09:24",
+     "summary": "아이티센피엔에스·인스피언, PQC 기반 공급망 보안 사업 맞손 데이터넷"
+    },
+    {
+     "title": "아이티센피엔에스·인스피언, 포스트 양자 시대 보안에 협력 나서 - IT조선",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvM0VLY050cmp2T1Y4LXRfOExXbTFNMmRCRHMtQnc0TEkzSjJhOXJFMFFzMl9JTTJTNkhDdnFpbVNuNlA3UC12aEdKMHlfZ25ySy1oM1FlcG9DWF8zLTRBcHRPeENObTdETWxDVHl6Yk3SAXRBVV95cUxPZDlLd0Y4c25CcExYdjB2d29lazZxV0FMTl85b1ZiejNDSXVKb1ViRG5BRnlwSWJ4Mm92b1JIY0N0VXN2UEl3ZEdjMkxzVktMMGxwWWVmOHY2R3RqbjZrZTV3R1FpRlR1anBBQmpPc0xUd1EzSQ?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-24 15:02",
+     "summary": "아이티센피엔에스·인스피언, 포스트 양자 시대 보안에 협력 나서 IT조선"
+    },
+    {
+     "title": "아이티센피엔에스·인스피언, PQC 기반 보안 사업 협력 - 디지털투데이",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10bHlndUo1WHlXWUFzVG9BMnJJMzNLZlhyekRHOWFSY19JdXNRd0tKTWhlcnV5ZHFaMHVtTzhqcy1TNndMOXNLZlM4bFl0Z3g5SjNVWldrbGR0ZVc0SzktR3pJZlh0Y1BEZHJxX19qUFl4SDg?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-24 10:38",
+     "summary": "아이티센피엔에스·인스피언, PQC 기반 보안 사업 협력 디지털투데이"
+    }
+   ],
+   "status": [
+    {
+     "name": "보안뉴스",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "데일리시큐",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "KISA 보도자료",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "KISA 공지",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "구글뉴스",
+     "ok": true,
+     "count": 51
+    },
+    {
+     "name": "보호나라 보안공지",
+     "ok": true,
+     "count": 15
+    },
+    {
+     "name": "과기정통부",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "개인정보위",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "방미통위",
+     "ok": true,
+     "count": 20
+    },
+    {
+     "name": "LG유플러스 보도자료",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "구글뉴스(통신)",
+     "ok": true,
+     "count": 31
+    },
+    {
+     "name": "CISA KEV",
+     "ok": true,
+     "count": 4
+    },
+    {
+     "name": "NVD 치명적 CVE",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "CISA 권고(메일)",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "name": "BleepingComputer",
+     "ok": true,
+     "count": 15
+    },
+    {
+     "name": "The Hacker News",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "SecurityWeek",
+     "ok": true,
+     "count": 10
+    }
+   ]
+  },
   {
    "run_at": "2026-12-24 09:11",
    "items": [
@@ -10382,119 +11302,6 @@
   {
    "run_at": "2026-12-18 20:28",
    "items": [],
-   "status": [
-    {
-     "name": "보안뉴스",
-     "ok": true,
-     "count": 50
-    },
-    {
-     "name": "데일리시큐",
-     "ok": true,
-     "count": 50
-    },
-    {
-     "name": "KISA 보도자료",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "KISA 공지",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "구글뉴스",
-     "ok": true,
-     "count": 51
-    },
-    {
-     "name": "보호나라 보안공지",
-     "ok": true,
-     "count": 15
-    },
-    {
-     "name": "과기정통부",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "개인정보위",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "CISA KEV",
-     "ok": true,
-     "count": 3
-    },
-    {
-     "name": "NVD 치명적 CVE",
-     "ok": true,
-     "count": 8
-    },
-    {
-     "name": "CISA 권고(메일)",
-     "ok": true,
-     "count": 0
-    },
-    {
-     "name": "BleepingComputer",
-     "ok": true,
-     "count": 15
-    },
-    {
-     "name": "The Hacker News",
-     "ok": true,
-     "count": 50
-    },
-    {
-     "name": "SecurityWeek",
-     "ok": true,
-     "count": 10
-    }
-   ]
-  },
-  {
-   "run_at": "2026-12-18 20:20",
-   "items": [
-    {
-     "title": "[치명적 10.0] CVE-2026-155294 A weakness has been identified in TOTOLINK X6000R 9.4.0cu.1640_B20260528. This issue affec",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155294",
-     "source": "NVD 치명적 CVE",
-     "region": "해외",
-     "cat": "취약점",
-     "score": 1,
-     "date": "12-18 11:17",
-     "summary": "A weakness has been identified in TOTOLINK X6000R 9.4.0cu.1640_B20260528. This issue affects some unknown processing of the file /cgi-bin/cstecgi.cgi?t=app of the component shttpd. Executing a manipul",
-     "lv": "H",
-     "why": "CVSS 10"
-    },
-    {
-     "title": "[치명적 10.0] CVE-2026-155295 A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. Impa",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155295",
-     "source": "NVD 치명적 CVE",
-     "region": "해외",
-     "cat": "취약점",
-     "score": 1,
-     "date": "12-18 11:17",
-     "summary": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. Impacted is the function getVpnAccountCfg/setVpnAccountCfg/delVpnAccountCfg of the component shttpd. The manipulat",
-     "lv": "H",
-     "why": "CVSS 10"
-    },
-    {
-     "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-     "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-     "source": "The Hacker News",
-     "region": "해외",
-     "cat": "취약점",
-     "score": 0,
-     "date": "12-18 20:13",
-     "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious ",
-     "lv": "H",
-     "why": "CVSS 10"
-    }
-   ],
    "status": [
     {
      "name": "보안뉴스",
