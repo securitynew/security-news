@@ -1,6 +1,350 @@
 {
- "updated": "2026-12-25 15:30",
+ "updated": "2026-12-25 18:25",
  "runs": [
+  {
+   "run_at": "2026-12-25 18:25",
+   "items": [
+    {
+     "title": "알뜰폰 사용자도 인터넷 결합할인 받을 수 있을까… 기가요, SK·KT·LG 인터넷가입 조건과 통신비 절약 방법 분석 - 뉴스N연합",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Vb0ZWdGhRZWs3czNTRVZPOXA1Y1N2WlE5NDBLeGtPX0pQWFRJcU5vZ0RSRFNTak5teVJSZHZGNklScEFBMlFEdXFB?oc=5",
+     "source": "구글뉴스(통신)",
+     "region": "국내",
+     "cat": "일반",
+     "score": 1,
+     "lv": "H",
+     "why": "통신 관련",
+     "date": "12-25 11:15",
+     "summary": "알뜰폰 사용자도 인터넷 결합할인 받을 수 있을까… 기가요, SK·KT·LG 인터넷가입 조건과 통신비 절약 방법 분석 뉴스N연합"
+    },
+    {
+     "title": "트럼프 가족들, ‘알뜰폰’ 판다…이동통신 사업 진출 [소셜픽] - JTBC",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CSENFX0h6TF9ycGc5bTZHLURObXVLZ1dJbFp0Zjk5a2dIckhjZ0xPZ1dGZmdlVk9SMEpUWUVlU0J6MERXcDRmVlZSTEhxSkl0bmVwQmtFV0FxS2FsRldFLWZ2VExmbFJrX2l0dVpMQThMZ3B6c0FkNmVfaw?oc=5",
+     "source": "구글뉴스(통신)",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "H",
+     "why": "통신 관련",
+     "date": "12-25 00:56",
+     "summary": "트럼프 가족들, ‘알뜰폰’ 판다…이동통신 사업 진출 [소셜픽] JTBC"
+    },
+    {
+     "title": "관세청·한전·한국은행까지…공공부문 개인정보 유출 확산 - 데이터넷",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IV29MaW10dWRqa3Y4QWhYT3pJSm9SeFNqcXpWeWpieEgzcmVCOXhRMGxvSHRYVkZyMjNTUG9IVktxX1V0dXh2V0VhaHVzX2o5N1lneloweUZ1QTlRMWR4UlcycGI1U2RaZUU1Nw?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-25 16:15",
+     "summary": "관세청·한전·한국은행까지…공공부문 개인정보 유출 확산 데이터넷"
+    },
+    {
+     "title": "연말연시 사이버위협 비상... 청와대 국가안보실, 민·관·군 대응태세 점검",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148244",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-25 15:46",
+     "summary": "최근 공공·민간·의료·교육 분야를 가리지 않고 사이버 침해사고가 잇따르는 가운데, 정부가 연말연시 연휴 기간 보안 공백을 노린 사이버공격에 대비해 비상 대응태세 점검에 나섰다.청와대 국가안보실은 25일 연말연시 사이버위협에 대비한 관계기관 합동 대응태세 강화 조치를 발표했다.이번 조치는 최근 서울대학교병원 결제 수탁사 개인정보 유출, 연세대학교 서버 해킹 "
+    },
+    {
+     "title": "관세청 여행자 휴대품 세관신고 웹, AI 해킹으로 털렸나? 약 86만명 개인정보 유출",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148243",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-25 15:27",
+     "summary": "관세청이 운영하는 여행자 휴대품 세관신고 웹 시스템이 외부 해킹 공격을 받아 약 86만명의 개인정보가 유출된 것으로 추정된다.특히 이번 사고는 인공지능(AI)을 활용한 해킹 정황이 의심되면서, 공공 대민 서비스 보안과 지능형 사이버 위협 대응 체계에 대한 경각심이 커지고 있다.관세청은 25일 보도자료를 통해 “지난 22일 여행자 휴대품 세관신고 웹에서 인공"
+    },
+    {
+     "title": "개인정보 유출 신고 1508건, 11월에만 487건 - 뉴스피릿",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4RTRlNGxBcTQ5MUhITG9YTzlZaUIwM0xJa25qLUtpRHpLVjRlUjdYcFdlRTFpZlZ3RE14VjlJWEdIbEQtTTdaM0t5ZGlqRHB4NEFOeDcyczJ0c0VfOWhkSjdNTjNvWmRYN0Zz?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-25 16:19",
+     "summary": "개인정보 유출 신고 1508건, 11월에만 487건 뉴스피릿"
+    },
+    {
+     "title": "관세청 세관신고 웹 'AI 해킹' 정황…86만명 개인정보 유출 추정 - www.hidomin.com",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBya1dfWWRSak1BV2tvM1daRnJGOVNZeGdiNnFhN2VObDlDWVpiVGtnTUliN3BvdU1sVk5OUjJ0N0VvNkxFMjJObExKM1d6N08tSk56YzBIcGVzejV4TFVFelNqcHdKb3Z4d3c?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-25 14:49",
+     "summary": "관세청 세관신고 웹 'AI 해킹' 정황…86만명 개인정보 유출 추정 www.hidomin.com"
+    },
+    {
+     "title": "싱가포르 의료 부문이 사이버 공격을 받아 110만 명의 개인 정보가 유출될 가능성이 있습니다. - Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaHh0ZkpmWVptM2dsX0FjVklycHIxalVIVTBWLS1pRHdITTNxVEFnT2Z5X3RObmhMZDNIVHZmMWFfQkNYYXJfMjgwMHBXaEVKbDdoZ3VweDM2ODlxZDJQamN6VXR5OERFcmJoYWtLZzFicFRIMkF3alZCanoySDk4MVp3SUJuUWVKZFFpMkw3ZTFUOG53NzJSajludzl5SHpBM3c?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 21:14",
+     "summary": "싱가포르 의료 부문이 사이버 공격을 받아 110만 명의 개인 정보가 유출될 가능성이 있습니다. Vietnam.vn"
+    },
+    {
+     "title": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210496",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 1,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-25 17:26",
+     "summary": "국내 주요 클라우드 서비스 사업자인 네이버클라우드(NAVER Cloud)에서 사이버 침해사고가 발생한 사실이 데일리시큐 취재 결과 확인됐다. 네이버클라우드 측은 24일 개인정보보호위원회에 침해사고 사실을 신고했다. 25일 데일리시큐가 네이버클라우드의 해킹 관련 정보를 입수하고 한국인터넷진흥원(KISA)에 사실관계를 확인한 결과, KISA 관계자는 지난 12"
+    },
+    {
+     "title": "호주, 'AI 해킹 대란'에 연휴 기간 정부 온라인 서비스 전격 중단 - 아주경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnWWdFOWRNdHdUMXBzXzRjMVFNUlBrUG13a25lY2tHOWNPaDM4dTBnXzhlbG94WXRhUFdlQ01TZkw0RTM5MG00V1BPSmtLQ2EwNHpqNHRyS1ZxQQ?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-25 17:01",
+     "summary": "호주, 'AI 해킹 대란'에 연휴 기간 정부 온라인 서비스 전격 중단 아주경제"
+    },
+    {
+     "title": "'AI해킹 대란' 호주, 연휴기간 정부 온라인서비스 중단 - 연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtRGVjWXQxak9qQkdleTlobnRIdVk3TjdXR0M5Y0VOQUhURlozRDlNREliZTZuRzd0ZGpoZFpkUkc4aTBSVi13WE5oVURLNVFnUlRDZXVNcXlZMjTSAWBBVV95cUxQNDBwd19XeVNpekZSQTZWVEs1S0FNcGxOZlNwdWdCbkxKeXluUFB3cUU5R252c0tqcURhUlJwbm1KWEYxSkZwT2pXelJLX003cGV1ZDRHR3RKM2tkejRYWlc?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-25 16:44",
+     "summary": "'AI해킹 대란' 호주, 연휴기간 정부 온라인서비스 중단 연합뉴스"
+    },
+    {
+     "title": "싱가포르 공공의료기관 해킹…110만명 개인정보 무단 접근 - 메디컬투데이",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ySjVVR1dGNkU1cnlnd3NlSWRYVVdORVQ0ZTZQRVo2XzBfNWdUVFNGRS05eDRqWTdUbEUtUUd2RFhkRERrWUlSTDNwTHA5ekpwTXpzUzFQYW4tR0hpOW00Mjh2ODcwMzVrbVVTdg?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-25 15:01",
+     "summary": "싱가포르 공공의료기관 해킹…110만명 개인정보 무단 접근 메디컬투데이"
+    },
+    {
+     "title": "AI 공격·양자컴퓨팅 위협 동시 대응...취약점·암호화 위험 상시 관리 - 지티티코리아",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiT1Q4MC1IRXN6b3dxNFJncUk5MVIxcDZVamc2VGFmSVY1U1VfeUFvVVM4cy1vLV93Nlh0NkRnMEJEMExCOUpZTFJYQmdjMkdJWVN6WUpqVVZXbHhRVGFfa3BQNjc5X0FuRGc?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "취약점",
+     "score": 0,
+     "lv": "M",
+     "why": "취약점",
+     "date": "12-25 07:00",
+     "summary": "AI 공격·양자컴퓨팅 위협 동시 대응...취약점·암호화 위험 상시 관리 지티티코리아"
+    },
+    {
+     "title": "[단독] 4300만건 공격 쏟아지는데…금융사 보안책임자는 '1인 3역' - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwQXk4eFhBdjZLMExBVnBrOV85WDZ2bWh0Z0cwUmkzeWpvaUs1M08yQUlsRTRsdElMTUtVcnJ3VWU3TG40dzhoWmc2WERBZllTMl9iTTVBOUxXV0lsRUtHS1V0VkZmSHdo?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-25 10:30",
+     "summary": "[단독] 4300만건 공격 쏟아지는데…금융사 보안책임자는 '1인 3역' TradingView"
+    },
+    {
+     "title": "일회성 점검 한계…팔로알토, AI 모의해킹 ‘테라’ 인수 - 코인리더스",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBDSG41V0EyVFEyMzI2bk5GWUhyWUw5MS1tVjZtVWpCTmsyZHdLUFBNOEhMMDJ5cjVLZkFFSkRFN0hhWENGMlhhM0ZB?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-25 11:31",
+     "summary": "일회성 점검 한계…팔로알토, AI 모의해킹 ‘테라’ 인수 코인리더스"
+    },
+    {
+     "title": "애플 iOS 27.3.1, 표적 공격 정황 백업 취약점 수정 - 디지털포커스",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VNUEzRE5xYmYzTkFwUl9FM3Y1RkRzTVZVS0d1ZGw4YnVPUFVHSnFJVjl2eW1FOGpNcEZjVkMzdDRXb0JFdDQ0bjNkTmU5MkRNa3N2cFU3RktkTW1CUzR1NnhPcDNkNXk4bmFTRjBTUmo?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "취약점",
+     "score": 0,
+     "lv": "M",
+     "why": "취약점",
+     "date": "12-25 07:24",
+     "summary": "애플 iOS 27.3.1, 표적 공격 정황 백업 취약점 수정 디지털포커스"
+    },
+    {
+     "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+     "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+     "source": "The Hacker News",
+     "region": "해외",
+     "cat": "취약점",
+     "score": 0,
+     "lv": "M",
+     "why": "취약점",
+     "date": "12-25 15:53",
+     "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif r"
+    },
+    {
+     "title": "단돈 9만원으로 쑥대밭 만든다…'1호' 먹잇감 된 한국 초비상 - 한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BRUlUR0I4MF9lYXZUcUN0X2xNNzJ0cmd5alhuYm1wWFJOdnVwcElYazhfaEU0SUJrMFc3cUpxOGhrWUhzbjg2bmN1YVo0MUFtcTdoU0d2VHRLZw?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 1,
+     "lv": "",
+     "why": "",
+     "date": "12-25 17:36",
+     "summary": "단돈 9만원으로 쑥대밭 만든다…'1호' 먹잇감 된 한국 초비상 한국경제"
+    },
+    {
+     "title": "[시큐리티핫이슈] 빅테크·K보안까지...양자내성암호 전환 탄력 - 디지털투데이",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5EZllUTHBCdlA3bG5IOW9nNWJCODJsT1FzNjVteUJRRWpwWkswejVPTHplblBhUlZlTlU1SzBydURkajh1LWV4UkdjakNQZE5TV3FuaTExT1NHWFZja0oxdTVoSE1KdjlPQXVuZ040OWptbUE?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-25 09:33",
+     "summary": "[시큐리티핫이슈] 빅테크·K보안까지...양자내성암호 전환 탄력 디지털투데이"
+    },
+    {
+     "title": "팔로알토, 테라 인수…\"시점 점검형 테스트로는 기업 못 지킨다\" - 하이테크정보",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54emh3Z090THBpSXFHbGpxT2VHRW96d2NKMC1NY1NKcElIWmgyT2FMLXQ0am5RSXg5OHA5RkFRdGoxWnQ0Wl9UNkN1Y0JJdTA3ZlpLM0t1eUxRUEpXNjkxUTJoNjBGbXJDenc?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-25 04:15",
+     "summary": "팔로알토, 테라 인수…\"시점 점검형 테스트로는 기업 못 지킨다\" 하이테크정보"
+    },
+    {
+     "title": "보안 '비상' 걸린 유통업계, 정보보호 체계 '재정비' - 노컷뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wZnl3VUlRNzRjYnc2VmpiNm01RFZoZEV1R0ZlblExdU0zZXkxV29aaXp1QmJKR2VRU2ZXeHdPQ3dyRWZjSERfbTR1R3owWUlZemc?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-25 07:00",
+     "summary": "보안 '비상' 걸린 유통업계, 정보보호 체계 '재정비' 노컷뉴스"
+    }
+   ],
+   "status": [
+    {
+     "name": "보안뉴스",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "데일리시큐",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "KISA 보도자료",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "KISA 공지",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "구글뉴스",
+     "ok": true,
+     "count": 33
+    },
+    {
+     "name": "보호나라 보안공지",
+     "ok": true,
+     "count": 15
+    },
+    {
+     "name": "과기정통부",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "개인정보위",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "방미통위",
+     "ok": true,
+     "count": 20
+    },
+    {
+     "name": "LG유플러스 보도자료",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "구글뉴스(통신)",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "name": "CISA KEV",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "name": "NVD 치명적 CVE",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "CISA 권고(메일)",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "name": "BleepingComputer",
+     "ok": true,
+     "count": 15
+    },
+    {
+     "name": "The Hacker News",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "SecurityWeek",
+     "ok": true,
+     "count": 10
+    }
+   ]
+  },
   {
    "run_at": "2026-12-25 15:30",
    "items": [
@@ -12642,95 +12986,6 @@
      "name": "NVD 치명적 CVE",
      "ok": true,
      "count": 10
-    },
-    {
-     "name": "CISA 권고(메일)",
-     "ok": true,
-     "count": 0
-    },
-    {
-     "name": "BleepingComputer",
-     "ok": true,
-     "count": 15
-    },
-    {
-     "name": "The Hacker News",
-     "ok": true,
-     "count": 50
-    },
-    {
-     "name": "SecurityWeek",
-     "ok": true,
-     "count": 10
-    }
-   ]
-  },
-  {
-   "run_at": "2026-12-18 20:50",
-   "items": [
-    {
-     "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-     "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-     "source": "SecurityWeek",
-     "region": "해외",
-     "cat": "취약점",
-     "score": 2,
-     "date": "12-18 20:41",
-     "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in A",
-     "lv": "H",
-     "why": "실제 악용"
-    }
-   ],
-   "status": [
-    {
-     "name": "보안뉴스",
-     "ok": true,
-     "count": 50
-    },
-    {
-     "name": "데일리시큐",
-     "ok": true,
-     "count": 50
-    },
-    {
-     "name": "KISA 보도자료",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "KISA 공지",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "구글뉴스",
-     "ok": true,
-     "count": 51
-    },
-    {
-     "name": "보호나라 보안공지",
-     "ok": true,
-     "count": 15
-    },
-    {
-     "name": "과기정통부",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "개인정보위",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "CISA KEV",
-     "ok": true,
-     "count": 3
-    },
-    {
-     "name": "NVD 치명적 CVE",
-     "ok": true,
-     "count": 8
     },
     {
      "name": "CISA 권고(메일)",
