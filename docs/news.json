@@ -1,6 +1,518 @@
 {
- "updated": "2026-12-24 18:28",
+ "updated": "2026-12-25 09:12",
  "runs": [
+  {
+   "run_at": "2026-12-25 09:12",
+   "items": [
+    {
+     "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+     "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+     "source": "BleepingComputer",
+     "region": "해외",
+     "cat": "취약점",
+     "score": 2,
+     "lv": "H",
+     "why": "실제 악용",
+     "date": "12-24 22:02",
+     "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]"
+    },
+    {
+     "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+     "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+     "source": "The Hacker News",
+     "region": "해외",
+     "cat": "취약점",
+     "score": 2,
+     "lv": "H",
+     "why": "실제 악용",
+     "date": "12-25 01:02",
+     "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artifi"
+    },
+    {
+     "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+     "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+     "source": "The Hacker News",
+     "region": "해외",
+     "cat": "취약점",
+     "score": 2,
+     "lv": "H",
+     "why": "CVSS 10",
+     "date": "12-24 18:24",
+     "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are liste"
+    },
+    {
+     "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+     "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+     "source": "SecurityWeek",
+     "region": "해외",
+     "cat": "취약점",
+     "score": 2,
+     "lv": "H",
+     "why": "실제 악용",
+     "date": "12-24 21:34",
+     "summary": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on S"
+    },
+    {
+     "title": "[치명적 10.0] CVE-2026-159443 facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenti",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159443",
+     "source": "NVD 치명적 CVE",
+     "region": "해외",
+     "cat": "취약점",
+     "score": 1,
+     "lv": "H",
+     "why": "CVSS 10",
+     "date": "12-24 14:19",
+     "summary": "facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through POST parameter names in admin-servers.php client registration. Attackers"
+    },
+    {
+     "title": "[논평]'전광훈 알뜰폰' 폭리 사실로 드러나…처벌 미흡, 제도개선을 - 논객닷컴",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44V2lSTFU2S185QlVrWUxlUWFBaXkzOEtRWXk1ZGdZUnVMM3NwX0JCeFpHalRlUkJUVWtzYmMwWnhwcm1vUDdyZXdyZTJFODlmZUtiLTNyb3hyQUJjdTZVS2F1WTBLRkXSAWtBVV95cUxPVUZHZUlaRG9SYlVJS3p0Z1FfellzLVh5Ti14NEhmVHQxQ0FkcXZfdGZjZ2xQMGRDTnhMMUlQUWgxbW1MdEZIN0JjbHBrTTNHOHlVaFAzaUJ0YlRiSm9rVGdBejJFQlc5VldMdw?oc=5",
+     "source": "구글뉴스(통신)",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "H",
+     "why": "통신 관련",
+     "date": "12-24 11:13",
+     "summary": "[논평]'전광훈 알뜰폰' 폭리 사실로 드러나…처벌 미흡, 제도개선을 논객닷컴"
+    },
+    {
+     "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+     "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+     "source": "SecurityWeek",
+     "region": "해외",
+     "cat": "취약점",
+     "score": 0,
+     "lv": "H",
+     "why": "실제 악용",
+     "date": "12-24 21:25",
+     "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek ."
+    },
+    {
+     "title": "[단독 후속] 랜섬웨어 조직 건라 해킹 주장 커리어넷, 개인정보 유출 공식 확인…이력서·AI 직무역량검사 결과까지",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210494",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 5,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-25 03:05",
+     "summary": "데일리시큐가 앞서 랜섬웨어 조직의 해킹 주장을 단독 보도한 국내 채용 전문기업 커리어넷에서 실제 개인정보 유출 사고가 발생한 것으로 확인됐다.특히 취업포털 ‘커리어’뿐 아니라 인공지능 기반 직무역량검사 서비스인 ‘C16’에서도 개인정보가 유출된 것으로 파악됐다.커리어넷은 24일 오후 공식 홈페이지를 통해 이날 오전 6시 50분경 개인정보 유출 사실을 인지했"
+    },
+    {
+     "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+     "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+     "source": "SecurityWeek",
+     "region": "해외",
+     "cat": "사고",
+     "score": 4,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 21:19",
+     "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code "
+    },
+    {
+     "title": "서울대병원, 결제 위탁업체 해킹으로 환자정보 유출…부산교통공사도 모바일앱 뚫려",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210490",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-25 00:13",
+     "summary": "서울대학교병원과 부산교통공사가 24일 잇따라 개인정보 유출 및 침해사고 관련 사실을 공개했다. 서울대병원은 외부 카드결제 위탁업체의 해킹으로 일부 환자의 개인정보가 유출됐으며, 부산교통공사는 부산도시철도 모바일 애플리케이션에서 외부의 불법 접근에 따른 개인정보 유출 의심 정황을 확인했다.◇ 서울대병원, 카드결제 위탁업체 해킹…2014년 카드정보도 유출서울대"
+    },
+    {
+     "title": "일본 호텔 체인 토요코인, 호텔 위탁 시스템 해킹…629개 시설 영향, 한국 여행객도 피해 우려",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210489",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 23:26",
+     "summary": "국내에서도 다수의 호텔을 운영하는 일본 호텔 체인 토요코인(Toyoko Inn)이 외부 위탁업체의 시스템 침해사고로 고객 개인정보가 유출됐을 가능성이 있다고 밝혔다. 일본을 방문한 한국인 여행객도 피해 대상에 포함됐을 가능성이 있어 주의가 요구된다.토요코인은 지난 17일 한국어 공식 홈페이지를 통해 위탁업체인 액티밸류즈(ActiValues)가 운영하는 시스"
+    },
+    {
+     "title": "은행연합회 해킹으로 대출모집인 5만9000명 개인정보 유출, 주민번호까지 털렸다고? - 뉴닉",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3ZE44Z25rZm1jUzVJM1dXWGkxSVR2RjB5REJya014X1IxSXNGVVByRjlBaFlPVXZwSmtXckpVZDUxUlZVQ2c3MTlHejBmOEh0OWdr?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 18:15",
+     "summary": "은행연합회 해킹으로 대출모집인 5만9000명 개인정보 유출, 주민번호까지 털렸다고? 뉴닉"
+    },
+    {
+     "title": "은행연합회 해킹에 대출모집인 5만9000여명 정보 유출…당국 신고·개별 통지 - 더트래커",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05VFB0bDJ3V3J1bldQUjRmVU1HVUVjNS1KWHE1eXBsVTRzTm1QY042UHNmN0xpS3VwTmVJS1VvZXI5aFpUZjYycDhrT1BMR3dqeml2UTZXZTE?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 12:12",
+     "summary": "은행연합회 해킹에 대출모집인 5만9000여명 정보 유출…당국 신고·개별 통지 더트래커"
+    },
+    {
+     "title": "은행연합회, 대출모집인 5만9000여명 개인정보 유출 - 비즈월드",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yMmVya2dqNXpaVldsRi1MdElCNUdjTnFsMkFBY05DSDVYekF3RFh1WUxnZ1MzWlBKV1NBQUV5bXM3OVZiXzktMU91cm5QRnlOVkZTS1pCaV9LM2dXT0R1d0dxNWdzakZFSTdZ?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 18:21",
+     "summary": "은행연합회, 대출모집인 5만9000여명 개인정보 유출 비즈월드"
+    },
+    {
+     "title": "은행연합회도 뚫렸다···대출모집인 5만9000명 정보 유출 - 현대경제신문",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZTHdZcUF6VkhHd1I3X1dqS0dIM0FLWHpvMmZYaEw1N25NVHpyMFVDUmpGMmQtbE5WVTRkNGEtTHVGYjNZMkJXc0p6OWpULVoweFlvU0RiNjJJMEFvTEZuUThab2pnM3Jy0gFrQVVfeXFMTVltN19oWGVuRndlbGZkNFYxT3lqLUdFeHhFRHQybDVDVFliM2lNUWNFd0EyTE5NYVdLdXV3WkMzLWs4Z2VYNFlxV0htNWhwd2FQTVVneDY1RG1YUGptV3EwMzhpck0tSTFTZ00?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 13:46",
+     "summary": "은행연합회도 뚫렸다···대출모집인 5만9000명 정보 유출 현대경제신문"
+    },
+    {
+     "title": "대원엔터테인먼트 채널J, 관리자 페이지 45시간 노출…회원 개인정보 유출 우려",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210493",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-25 02:53",
+     "summary": "대원엔터테인먼트가 운영하는 일본 콘텐츠 전문 방송 채널J의 홈페이지 관리자 페이지가 약 45시간 동안 외부에서 접근 가능한 상태로 노출됐던 사실이 확인됐다.채널J는 24일 오후 6시 24분 공식 홈페이지에 사과문을 게시하고 회원 개인정보 유출 가능성을 공개했다.사고는 지난 21일 오후 1시경부터 23일 오전 10시까지 발생했다. 홈페이지 로그인 방식을 변경"
+    },
+    {
+     "title": "극동대, 개인정보 추가 유출 정황…주민등록번호 포함 입시·생활관 자료 11만여 건",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210491",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-25 02:44",
+     "summary": "극동대학교에서 개인정보 유출 의심 정황이 추가로 확인됐다. 입시 지원자의 주민등록번호와 보호자 정보는 물론 생활관 이용 학생들의 개인정보까지 유출됐을 가능성이 제기됐다.극동대학교는 24일 오후 7시 7분 공식 홈페이지를 통해 입시시스템과 생활관 홈페이지에서 추가적인 개인정보 유출 정황을 확인했다고 밝혔다.지난 9일 학생역량강화시스템의 개인정보 유출 정황을 "
+    },
+    {
+     "title": "해킹 코드 6천원에 13분이면 됐다…AI가 연 치명적 ‘보안 악몽’ - 한겨레",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hOGYzcTlSTTVPaXJxQ0stV2hlOG4zUklOQk90c3d5SUZVSnJTU0NOajJuREZ1UlExWWlISHd3c0N2bTVBQ2RITGFhem5HR1RMTnhPbFIxd0ZVQ0trb05oeA?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-25 07:55",
+     "summary": "해킹 코드 6천원에 13분이면 됐다…AI가 연 치명적 ‘보안 악몽’ 한겨레"
+    },
+    {
+     "title": "Singapore healthcare data breach impacts 1.1 million people",
+     "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+     "source": "BleepingComputer",
+     "region": "해외",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-25 05:35",
+     "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [."
+    },
+    {
+     "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+     "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+     "source": "BleepingComputer",
+     "region": "해외",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 23:00",
+     "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]"
+    },
+    {
+     "title": "MongoDB warns of critical flaw enabling admin password resets",
+     "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+     "source": "BleepingComputer",
+     "region": "해외",
+     "cat": "취약점",
+     "score": 2,
+     "lv": "M",
+     "why": "취약점",
+     "date": "12-24 18:49",
+     "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]"
+    },
+    {
+     "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+     "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+     "source": "The Hacker News",
+     "region": "해외",
+     "cat": "사고",
+     "score": 1,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 23:09",
+     "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 p"
+    },
+    {
+     "title": "[단독] 국민체육진흥공단 사이버 침해 정황…외부 인력 모집 공고에 서버 65대 보안 위협 명시",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210488",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 23:20",
+     "summary": "국민체육진흥공단(KSPO)에서 사이버 침해사고가 발생한 것으로 의심되는 정황이 포착됐다. 외부 IT 전문인력 모집 공고에 국민체육진흥공단의 침해사고 후속 조치 업무와 구체적인 서버 위협 발견 규모가 명시된 사실이 확인됐다.24일 데일리시큐가 공개된 IT 인력 모집 자료를 확인한 결과, 인력 매칭 플랫폼 링크어스에 국민체육진흥공단의 침해사고 후속 조치를 담당"
+    },
+    {
+     "title": "구글, 제미나이 헬륨 보안용 출시…절반 비용으로 취약점 수정 - AI 매터스",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84R2JjYWJxQTdtVnBieVV5ODlhYU9pblREZ1JodnRRTkNuMXZIY01JNFFBSi1PTWo0ZEhrR3BsRllVcnY4SFNZa2QwVTRyQU1GWDZmag?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "취약점",
+     "score": 0,
+     "lv": "M",
+     "why": "취약점",
+     "date": "12-25 08:19",
+     "summary": "구글, 제미나이 헬륨 보안용 출시…절반 비용으로 취약점 수정 AI 매터스"
+    },
+    {
+     "title": "AI 모의해킹 도구 확산…거세지는 사이버 공격 - IT조선",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tYkV0T2ZNeC15bGJsMThKd1ZMOWhQdXp2dTRfTHhBNlhHR2lqRE9tVVdMc0xRSVA1RXN4Zkt3RGpaNE9ZcjFBWElRSWROYkE3VEZXdzFTWFBsa25ZdEJScG5iWHhFWXVHNFZTeDV3dVrSAXRBVV95cUxOdWItc1E5QkZocVkyUUpaek9iM21KN2VPRmdwdGotcVoyYWNuSk9JWExKcGV1VTVPN0FnTHN6ZWpodVY0VWRPd3RlXzkxOUd1TlNNczh0dVNjY3VNMW8zSHNWX2dPdUZQX0ZZelZnSDQwaWViSg?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-25 06:00",
+     "summary": "AI 모의해킹 도구 확산…거세지는 사이버 공격 IT조선"
+    },
+    {
+     "title": "\"AI 해킹 막아라\"··· 금융권 ‘보안 조직’ 대수술 - 그린포스트코리아",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vQXJqN1lhd05GTi1LSUlFa1k0cWhPT0ZhZ1B1SzlCdHJLa0J6MVlDaXhqbVluQ3lGUVZCU094YldKRTE5bXE3Y0dJX2p4NG44WW90NjRSVjRxd3NndG9FeVpNN0I1MFNEaDFSNE9lX3VKeFBybnfSAXpBVV95cUxNclRFN0xyc1lfc1VqelI5TnJ1dmhIT2ZKbjFBS0tEWTVIZ21WRS02d1ROTUxldWJuQ1AzX1pPc0M4bloweXM2dlU5QUJaMWNDQzBYM0NDeUowTzJzMDlEX2FEcUhHaDU2RVFraW52Njc4b2VzUFRvOVM2dw?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 15:32",
+     "summary": "\"AI 해킹 막아라\"··· 금융권 ‘보안 조직’ 대수술 그린포스트코리아"
+    },
+    {
+     "title": "아이폰 iOS 27.3.1 배포…보안 취약점 3건 수정 - 재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40OUNUZFBWWllSWnJwUjRWYmdWdFlWS1MzZjVraXpGY0Y2MGRsc2JvSUVyLUJDWnFYOWhubWY4MmduaWN6ZGMwX3dMWQ?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "취약점",
+     "score": 0,
+     "lv": "M",
+     "why": "취약점",
+     "date": "12-24 13:03",
+     "summary": "아이폰 iOS 27.3.1 배포…보안 취약점 3건 수정 재경일보"
+    },
+    {
+     "title": "덴마크 대형 유통업체에 대한 사이버 공격으로 17만 5천 명의 직원이 피해를 입었습니다. - Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVWxJV0w5YkRXUTQybGRCeV9XMGlJSE5aNUtCOWU0cUF5MV9aRjlMWUp0dmZDSHJvYlhmcENTckNWa2N3NGkzX1ZlWE93ZFd1bDE1UlF5aVNUZTVmR21vOGZHVVJGWk9MeVlSQUs0RHBTSWdLQm9OMEotVHkwLUpWNU1rcGZQWnFLUl9hbEc1Z2x4OXpPZ253UFYtQXY2WkpH?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 15:37",
+     "summary": "덴마크 대형 유통업체에 대한 사이버 공격으로 17만 5천 명의 직원이 피해를 입었습니다. Vietnam.vn"
+    },
+    {
+     "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+     "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+     "source": "BleepingComputer",
+     "region": "해외",
+     "cat": "취약점",
+     "score": 0,
+     "lv": "M",
+     "why": "취약점",
+     "date": "12-24 19:50",
+     "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. ["
+    },
+    {
+     "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+     "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+     "source": "The Hacker News",
+     "region": "해외",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-24 18:24",
+     "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. "
+    },
+    {
+     "title": "예탁원 KSD나눔재단, 특성화고에 2억8천만원 지원 - SBS Biz",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kR05idHd2cl9kblBxbWdBZXFZMzNyaldjM08tQWcxN2RtV3lUUFJSdnQ1UnI4MHIzLVJ3V3MzUmxnVlRNeDB2Vk1WYWhtNXpPaEl30gFYQVVfeXFMT3lwVTcxZEZ4VkxiVWhtYzBLc2k4MDhsbXJUMFdYMWh4cTFhbTlnbzVxWU5laDd3ZEtfUlFpOFd5a1ZpYTRtNm9NRjdjTzFaNUZHbDFmV2hvTQ?oc=5",
+     "source": "구글뉴스(통신)",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-24 17:59",
+     "summary": "예탁원 KSD나눔재단, 특성화고에 2억8천만원 지원 SBS Biz"
+    },
+    {
+     "title": "[인사] KB증권 - SBS Biz",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZRVd4aENfaUU5OFZIbEJ2SExCYWliQi1Zdm41S1FfOWRuNEZYajlCLVFtZ0huZGJOOXVRdFIwWFNaaWFkTWhyUFMzbDV3aFBNR3Fz?oc=5",
+     "source": "구글뉴스(통신)",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-24 17:26",
+     "summary": "[인사] KB증권 SBS Biz"
+    },
+    {
+     "title": "[계층] 요즘 눈사람 근황 - 인벤",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlUlB4UW1RZkV1NHV2VjRJRF83WVV0ZzMzajdzX0NldFNLbzRCbGJRQndQeVduNWU3dnJkSm11dkVIZ2I4MmRjRDBMRVNXbk1uV2EzZHhwTDJPS3FmQlVj?oc=5",
+     "source": "구글뉴스(통신)",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-24 16:09",
+     "summary": "[계층] 요즘 눈사람 근황 인벤"
+    },
+    {
+     "title": "[이슈] 이번 학생 총회들은 당과는 상관 없다 - 인벤",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtOUZlVlNoek5ObTBXLXlFb1AyNWo0YXdGSzNiX19IQVJKV0oyaTM5a1U0amNOM21CbVc0QVRhV0FnZzBtcFRrN0hDRnBGc1lrTGV3VWs2c0p1NTJzREFz?oc=5",
+     "source": "구글뉴스(통신)",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-24 14:56",
+     "summary": "[이슈] 이번 학생 총회들은 당과는 상관 없다 인벤"
+    },
+    {
+     "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+     "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+     "source": "The Hacker News",
+     "region": "해외",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-24 23:06",
+     "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have k"
+    }
+   ],
+   "status": [
+    {
+     "name": "보안뉴스",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "데일리시큐",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "KISA 보도자료",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "KISA 공지",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "구글뉴스",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "보호나라 보안공지",
+     "ok": true,
+     "count": 15
+    },
+    {
+     "name": "과기정통부",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "개인정보위",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "방미통위",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "name": "LG유플러스 보도자료",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "구글뉴스(통신)",
+     "ok": true,
+     "count": 18
+    },
+    {
+     "name": "CISA KEV",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "name": "NVD 치명적 CVE",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "CISA 권고(메일)",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "name": "BleepingComputer",
+     "ok": true,
+     "count": 15
+    },
+    {
+     "name": "The Hacker News",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "SecurityWeek",
+     "ok": true,
+     "count": 10
+    }
+   ]
+  },
   {
    "run_at": "2026-12-24 18:28",
    "items": [
@@ -11773,95 +12285,6 @@
      "name": "개인정보위",
      "ok": true,
      "count": 10
-    },
-    {
-     "name": "CISA KEV",
-     "ok": true,
-     "count": 3
-    },
-    {
-     "name": "NVD 치명적 CVE",
-     "ok": true,
-     "count": 8
-    },
-    {
-     "name": "CISA 권고(메일)",
-     "ok": true,
-     "count": 0
-    },
-    {
-     "name": "BleepingComputer",
-     "ok": true,
-     "count": 15
-    },
-    {
-     "name": "The Hacker News",
-     "ok": true,
-     "count": 50
-    },
-    {
-     "name": "SecurityWeek",
-     "ok": true,
-     "count": 10
-    }
-   ]
-  },
-  {
-   "run_at": "2026-12-18 20:30",
-   "items": [
-    {
-     "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-     "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-     "source": "BleepingComputer",
-     "region": "해외",
-     "cat": "취약점",
-     "score": 2,
-     "date": "12-18 20:24",
-     "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
-     "lv": "H",
-     "why": "실제 악용"
-    }
-   ],
-   "status": [
-    {
-     "name": "보안뉴스",
-     "ok": true,
-     "count": 50
-    },
-    {
-     "name": "데일리시큐",
-     "ok": true,
-     "count": 50
-    },
-    {
-     "name": "KISA 보도자료",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "KISA 공지",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "구글뉴스",
-     "ok": true,
-     "count": 50
-    },
-    {
-     "name": "보호나라 보안공지",
-     "ok": true,
-     "count": 15
-    },
-    {
-     "name": "과기정통부",
-     "ok": false,
-     "error": "<urlopen error timed out>"
-    },
-    {
-     "name": "개인정보위",
-     "ok": false,
-     "error": "<urlopen error timed out>"
     },
     {
      "name": "CISA KEV",
