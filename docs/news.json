@@ -1,6 +1,254 @@
 {
- "updated": "2026-12-27 15:18",
+ "updated": "2026-12-27 18:16",
  "runs": [
+  {
+   "run_at": "2026-12-27 18:16",
+   "items": [
+    {
+     "title": "오리온 상생협력포털 해킹…주민등록번호·여권번호·계좌번호 등 개인정보 유출",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210522",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-27 16:55",
+     "summary": "국내 식품기업 오리온이 운영하는 상생협력포털이 외부 해킹 공격을 받아 협력사 관계자와 신규 거래 및 대리점 모집 신청자 등의 개인정보가 유출됐다. 유출 항목에는 주민등록번호와 운전면허번호, 여권번호, 계좌번호 등 민감한 개인 식별정보와 금융정보가 포함됐다.오리온이 상생협력포털을 통해 공개한 개인정보 유출 안내문에 따르면 지난 12월 23일부터 24일까지 외"
+    },
+    {
+     "title": "삼성전자 협력사 해킹에 개인정보 1625건 유출 - 파이낸셜뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lQ0F2Q0E2NlFLNlZzMW43MGZmXzhXbGNtTWVLbmhrTjFMZnAwd2ppb0pTUkFtbkV0cmdvMkF2dmNHVTIwMWhGd0Nmd25wSDhOdjBTU25zS1MxQQ?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-27 17:24",
+     "summary": "삼성전자 협력사 해킹에 개인정보 1625건 유출 파이낸셜뉴스"
+    },
+    {
+     "title": "연세대, 해킹 정황 있더니 결국 개인정보 유출... 2달 새 또 유출사고",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148254",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-27 16:01",
+     "summary": "연세대에서 홈페이지 접속 장애 등 외부 사이버 공격 정황이 포착된 이후 개인정보가 유출된 것으로 확인됐다.연세대 정보통신처는 27일 교내 구성원들에게 문자메시지를 통해 “외부 비인가자가 본교 대표홈페이지, 연세포털 사이트에 불법적으로 접근해 일부 구성원 개인정보가 유출된 사실을 확인했다”고 밝혔다.현재까지 확인된 유출 항목은 △주민등록번호 △아이디(ID·학"
+    },
+    {
+     "title": "美 보안업체 해킹에 토스 불똥... 임직원·제휴사 직원 개인정보 유출",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148253",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-27 15:04",
+     "summary": "토스가 이용하는 미국 보안 솔루션 업체 나이트폴이 해킹 공격을 당하면서 토스와 제휴사 임직원 4507명의 개인정보가 유출됐다. 토스의 내부 시스템이 침해된 정황이 확인되지는 않았다. 27일 토스는 공식 홈페이지를 통해 자사 계열사 및 제휴사 임직원들의 개인정보가 유출됐다고 밝혔다. 유출 항목은 토스 계열사 임직원의 이름, 성별, 회사명, 회사 및 개인 이메"
+    },
+    {
+     "title": "이메일 발송 창구가 뚫렸다... 피델리티인터내셔널 고객 정보 유출",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148218",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-27 13:35",
+     "summary": "자산운용사 피델리티인터내셔널(Fidelity International)이 고객에게 이메일을 보낼 때 쓰는 플랫폼을 통해 일부 개인투자(Personal Investing) 고객의 개인정보가 새어 나갔다고 밝혔다. 피델리티는 영국 홈페이지에 고객 안내문을 올리고 권한 없는 제3자가 이 플랫폼을 거쳐 고객 정보를 손에 넣었다고 알렸다.유출된 정보는 이름과 이메일"
+    },
+    {
+     "title": "일본 취리히생명, 고객·대리점 포털 침해…개인정보 최대 150만 건 유출 가능성",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210524",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-27 17:37",
+     "summary": "일본 취리히생명보험은 계약자용 포털 ‘마이페이지/Z-Life’와 보험대리점용 포털 ‘Z-Navi’에서 무단 접근이 발생해 개인정보 일부가 유출됐다고 12월 25일 밝혔다. 회사가 24일 오후 8시 기준으로 집계한 유출 가능 규모는 최대 150만 건이다. 한 사람의 정보가 여러 기록에 포함될 수 있어 실제 피해 인원은 확정되지 않았다.취리히생명은 22일 무단"
+    },
+    {
+     "title": "웅진, 임직원 개인정보 유출 이어 ERP 고객지원 서버도 악성코드 감염",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210521",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-27 16:09",
+     "summary": "웅진그룹 계열사들의 잇따른 개인정보 유출 사고에 이어 지주사인 ㈜웅진에서도 전·현직 임직원의 개인정보가 유출된 사실이 확인됐다. 기업용 전사적자원관리(ERP) 솔루션 고객지원 서비스 서버에서도 악성코드 감염이 발견돼 이용자 개인정보 유출 가능성에 대한 조사가 진행되고 있다.27일 현재 공개된 사고 안내 자료를 종합하면 웅진은 지난 12월 10일경 외부의 불"
+    },
+    {
+     "title": "코인베이스, 성탄절 해킹 피해…외신 “1100억원대 가상자산 유출 추정” - 브릿지경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZeWd6QmR0S3hkRE5EdWFybFRjeXl3V244QktCSEV3M0thTkhYOElTMlNrdXFWMW41UHFMclRUMFU3bmE0clRfNWlMUDJadHBvQkpnZDA5anlYZw?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-27 13:20",
+     "summary": "코인베이스, 성탄절 해킹 피해…외신 “1100억원대 가상자산 유출 추정” 브릿지경제"
+    },
+    {
+     "title": "레디스, 개발 시스템에서 노출된 인증정보로 무단 접속 확인",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210520",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 1,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-27 15:59",
+     "summary": "레디스(Redis)는 개발 시스템 침해 당시 노출된 인증정보 가운데 일부가 실제 무단 접속에 사용됐다고 밝혔다. 회사는 노출된 인증정보의 사용 시도를 추적하던 중 접속에 성공한 사례를 확인해 접근을 차단했다. 이 사실을 공개한 시각은 12월 22일 오후 8시 33분(UTC·한국시간 23일 오전 5시 33분)이다. 개별 접속 시점과 대상 시스템은 공개하지 않"
+    },
+    {
+     "title": "공격자, 탈취 의심 계정으로 AI 로그인 시도…메일 도메인 344곳 ‘인증 성공’ 기록",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210523",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-27 17:31",
+     "summary": "공격자가 AI를 이용해 훔친 것으로 추정되는 아이디와 비밀번호로 메일 로그인을 시도한 정황이 드러났다. 보안기업 허드슨록(Hudson Rock)은 12월 25일, 외부에 노출된 아르텍스(ARTEX) 운영 서버 두 곳을 조사해 한 곳에서 이런 작업 기록을 발견했다고 밝혔다.12월 7일자 기록에는 아이디와 비밀번호 18만1,899쌍이 담긴 목록이 등장한다. 연"
+    },
+    {
+     "title": "연세대 두 달 만에 또 해킹…대학 정보관리 비상 - 법치뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51dGxRMExhbU5xNW90Vi1ZeU9PYmZ1d29JVWNaenV5a0VjNWdYU0M5aENONHVkVGJmMFFVQXM5VWx6aVowaVFZMVFGcFVYZDFSVEFpTk03dE03QXA4NXU3bl9XbG_SAWhBVV95cUxPcnFUeWIxRFgzeGZFdmZqZ0YwRFBTcFVPZFlnT3FiX1MyVWZSZk5uV0RBS1ZVWDNMaHlmZV9WSW0zYjN0aHhXQkR2UmVkZ0FYUXpVeHlSeWVCWGNsSVY0X2FUZWZuelFEeg?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-27 14:21",
+     "summary": "연세대 두 달 만에 또 해킹…대학 정보관리 비상 법치뉴스"
+    },
+    {
+     "title": "플라톤, 해킹으로 토큰 90억개 무단 발행…27.5억개 소각 완료 - 블루밍비트",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vUURYZG4yN09rTGZqS3VNNGIxMDhEMUxYM3VFVm12R3ppazBUYWE1QkZMamdybV9wM29TQ05oWVpXRzdfZUpiZlpEUHBBNHFH?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-27 15:31",
+     "summary": "플라톤, 해킹으로 토큰 90억개 무단 발행…27.5억개 소각 완료 블루밍비트"
+    },
+    {
+     "title": "코인베이스 해킹이 던진 경고…드림시큐리티·라온시큐어 주목을 - 핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtTlMtbFg5ekRUUnNlbG5NR0dRU3JmS2p3TVhfbmxpb0pkTUpwNDVZNE5Ga3lPOGMyUG5rZnFSN0paZ21MSWV0RDgtbmZ4WnBnUWJOWEJsY2x2UHQyeHJ3M2FiRWJxNEM5VW9HX2JmZzRwUnPSAXdBVV95cUxPZ3B5ZmM1U0RlUl8zNUxLV3NTQ2x5UkgxNk1oTHFKR2dqeUYzUjJrd2EtaW9mTzlsaV9VYmNBTmdsbC1KUlNUNml1cWFSUEpmdk5JMGUySlNvbWdsa1ZaaFQ4ekhjbk1wU29YX2RfNjlIWDR1MmpfOA?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-27 17:35",
+     "summary": "코인베이스 해킹이 던진 경고…드림시큐리티·라온시큐어 주목을 핀포인트뉴스"
+    }
+   ],
+   "status": [
+    {
+     "name": "보안뉴스",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "데일리시큐",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "KISA 보도자료",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "KISA 공지",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "구글뉴스",
+     "ok": true,
+     "count": 20
+    },
+    {
+     "name": "보호나라 보안공지",
+     "ok": true,
+     "count": 15
+    },
+    {
+     "name": "과기정통부",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "개인정보위",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "방미통위",
+     "ok": true,
+     "count": 20
+    },
+    {
+     "name": "LG유플러스 보도자료",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "구글뉴스(통신)",
+     "ok": true,
+     "count": 3
+    },
+    {
+     "name": "CISA KEV",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "name": "NVD 치명적 CVE",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "CISA 권고(메일)",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "name": "BleepingComputer",
+     "ok": true,
+     "count": 15
+    },
+    {
+     "name": "The Hacker News",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "SecurityWeek",
+     "ok": true,
+     "count": 10
+    }
+   ]
+  },
   {
    "run_at": "2026-12-27 15:18",
    "items": [
@@ -12270,206 +12518,6 @@
      "name": "NVD 치명적 CVE",
      "ok": true,
      "count": 10
-    },
-    {
-     "name": "CISA 권고(메일)",
-     "ok": true,
-     "count": 0
-    },
-    {
-     "name": "BleepingComputer",
-     "ok": true,
-     "count": 15
-    },
-    {
-     "name": "The Hacker News",
-     "ok": true,
-     "count": 50
-    },
-    {
-     "name": "SecurityWeek",
-     "ok": true,
-     "count": 10
-    }
-   ]
-  },
-  {
-   "run_at": "2026-12-20 18:14",
-   "items": [
-    {
-     "title": "보름 사이에 수정 공지 6번... 웅진씽크빅 개인정보 유출 어디까지?",
-     "link": "https://www.boannews.com/news/articleView.html?idxno=148115",
-     "source": "보안뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 2,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-20 16:28",
-     "summary": "웅진씽크빅 일부 서비스에 대한 침해와 개인정보 유출이 일어난 가운데,추가적으로 10개 시스템과 서비스에서도 침해 사실이 확인됐다. 웅진씽크빅은 19일 저녁 △웅진주니어 사이트 △브랜드 사이트 내 자료 다운로드·교사 모집 △기업 사이트 내 증명서 다운로드 △단행본 저자거리·창작자 정산 △AS 관련 웹사이트 △웅진씽크빅 인사정보(추가) △내부 관리자 사이트 △"
-    },
-    {
-     "title": "웅진씽크빅 개인정보 유출 보름째 확대 … 피해 규모 '깜깜이' - 세이프타임즈",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MZmpoc0Npc01iWjVzYWRLcU13QVpHN0h6S1lIRlBWckpId1NtSlMzbEpaM0lseHdEa0YxSkJZR0NycURlV2FNM0trTEN1Y01jNVp4QTdmT3I2cWRJUEI3OXBrcmRuT2p1TXV0b3B5b9IBc0FVX3lxTFBFMGJQYTFIaHJBYXVwbnV5cUJGeE01VklHeHQ5Y2N1dFJjc3FYb1Nma09hQk1vQUlUaV80V1lBOHloUUVnc1A1amdINmVac0Jkd1dGZFJJbjNxT1pzNndINmtUWWJmZWp6UE1PTENfdk1OaXc?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 2,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-20 12:07",
-     "summary": "웅진씽크빅 개인정보 유출 보름째 확대 … 피해 규모 '깜깜이' 세이프타임즈"
-    },
-    {
-     "title": "인스웨이브, 기술지원 사이트 해킹으로 개인정보 유출 - 글로벌E",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41T1luZmh0MXp6SC1QaVQ0WUtTdUFPYUJsdXFTNkhBb1VONlVUa0F4WXVCMlE5ZVEzOTBEV25KWEh2V1NvVi1YMzNYSHJ5S1doS2lhU3hkTHNxeTJXUE4tTHlWTElZQmZlejNJ0gFvQVVfeXFMUHpNNFpxd19vY3hJRFczNmN2ckgwZ20ydmxnU2lwNzROQklBMXVRd3Myb1RMU2dnX0xCVVdMS25jVzk1Ry1oYldtc2NkeE9ZckZONEZyc093QTlaMFRhMDliLU02UGgxRUp1RkUtZEtj?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 2,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-20 15:19",
-     "summary": "인스웨이브, 기술지원 사이트 해킹으로 개인정보 유출 글로벌E"
-    },
-    {
-     "title": "한수원도 뚫렸다…임직원 1만 7000명 개인정보 유출 - 서울경제",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tUmdRSUxWcHZYeVZhMzY0LW1wS3pXNVlURlVTWU1pQ05KYWt2YURMbFgycG0zS1FnY3ZBTUU4OFlHcGl1Y3VDaVk2QUIzaklSWXfSAVNBVV95cUxQVmRpbG1OM25GYXg1M3ZTN2Zoc25yOUFDRGtKTG1wOW9YM1VzRGFyam03Rk12c21ZbnZteGdRMzZidTNWVEpsTGxKMFZST0d5NzhEMA?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 2,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-20 18:07",
-     "summary": "한수원도 뚫렸다…임직원 1만 7000명 개인정보 유출 서울경제"
-    },
-    {
-     "title": "보름 만에 ‘대기업 31곳’ 뚫렸다…해킹 신고 1년 새 10배 - 에너지경제신문",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwQTcwNVhBU0R2bUFlYVBHaVhMaF9mNDNQNDl2YW5HUTJPNXA2WFhuQUVzWDB2Y0EzRlJPeC01Vk13cGpmVjdIMUVneFpMejdGZjhuVWJrVndGbEE?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 0,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-20 16:12",
-     "summary": "보름 만에 ‘대기업 31곳’ 뚫렸다…해킹 신고 1년 새 10배 에너지경제신문"
-    },
-    {
-     "title": "대기업도 해킹 안전지대 아니었다…보름간 침해사고 신고 68건, 전년의 9.7배 - 뉴스홈(newshome)",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85cWRka3YwSHlBWjh3TzBSbkRDbE9uLVJCMHpBNjZpbXVPQWdsOWJPQ1VubG9icTdjZllCMVV2WmE3emxYM092aVlPQlp1SGlpY0o2a0RiS3ZyR3FKQUkya1VxRkVHajhtZXc3RUNR?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 0,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-20 15:20",
-     "summary": "대기업도 해킹 안전지대 아니었다…보름간 침해사고 신고 68건, 전년의 9.7배 뉴스홈(newshome)"
-    },
-    {
-     "title": "대기업조차 침해사고 10 배 가까이 폭증 , 털린 곳 더 있었다 황정아 , ‘AI 화이트해커 제도화법 ’ 추진 - 경기매일",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYaHpjOURicWNXbFZNbXBLR0tLX3JvbkF5WURiNHBJeWVodl84RG9tbVJsdDQ3aEp1Vm5jRmZZX3ZYNlU2Z2hrdVVMbXp1eDFuX2pSZXRxU2JOZV9ZVC1FRUJnRndub2s?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 0,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-20 15:14",
-     "summary": "대기업조차 침해사고 10 배 가까이 폭증 , 털린 곳 더 있었다 황정아 , ‘AI 화이트해커 제도화법 ’ 추진 경기매일"
-    },
-    {
-     "title": "6개월 시간 벌었다... 미국 하원, 해외정보감시법 702조 단기 연장안 가결",
-     "link": "https://www.boannews.com/news/articleView.html?idxno=148085",
-     "source": "보안뉴스",
-     "region": "국내",
-     "cat": "일반",
-     "score": 0,
-     "lv": "",
-     "why": "",
-     "date": "12-20 15:25",
-     "summary": "미국 하원이 16일(현지시각) 해외정보감시법(FISA) 702조를 6개월 연장하는 안을 찬성 333표, 반대 88표로 통과시켰다. 상원 문턱을 넘을지는 불투명하다. 존 튠(John Thune) 상원 다수당 원내대표는 702조 연장을 우선 과제로 꼽아 왔고, 이번 합의안도 처리하려 하고 있다.702조는 미국 정부가 해외에 있는 외국인을 정보 수집 대상으로 정"
-    },
-    {
-     "title": "금융권, 양자 위협에 공동 대응 나선다... PQC 전환 등 논의",
-     "link": "https://www.boannews.com/news/articleView.html?idxno=148114",
-     "source": "보안뉴스",
-     "region": "국내",
-     "cat": "일반",
-     "score": 0,
-     "lv": "",
-     "why": "",
-     "date": "12-20 15:19",
-     "summary": "금융 당국과 금융 업계가 양자 컴퓨팅 위협에 대응한 보안 강화를 위해 공동으로 나선다. 20일 금융권에 따르면, 금융위원회는 23일 이억원 금융위원장 주재로 금융권과 함께 양자보안 간담회를 개최한다. 유관 기관과 금유 업권별 협회 등이 참석해 양자내성암호(PQC) 전환과 금융 보안 강화 방안을 논의할 계획이다. 전체 금융권이 양자 보안 대응책을 공동 논의하"
-    }
-   ],
-   "status": [
-    {
-     "name": "보안뉴스",
-     "ok": true,
-     "count": 50
-    },
-    {
-     "name": "데일리시큐",
-     "ok": true,
-     "count": 50
-    },
-    {
-     "name": "KISA 보도자료",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "KISA 공지",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "구글뉴스",
-     "ok": true,
-     "count": 29
-    },
-    {
-     "name": "보호나라 보안공지",
-     "ok": true,
-     "count": 15
-    },
-    {
-     "name": "과기정통부",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "개인정보위",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "방미통위",
-     "ok": true,
-     "count": 20
-    },
-    {
-     "name": "LG유플러스 보도자료",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "구글뉴스(통신)",
-     "ok": true,
-     "count": 0
-    },
-    {
-     "name": "CISA KEV",
-     "ok": true,
-     "count": 0
-    },
-    {
-     "name": "NVD 치명적 CVE",
-     "ok": true,
-     "count": 9
     },
     {
      "name": "CISA 권고(메일)",
