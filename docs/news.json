@@ -1,6 +1,614 @@
 {
- "updated": "2026-12-28 15:33",
+ "updated": "2026-12-28 18:39",
  "runs": [
+  {
+   "run_at": "2026-12-28 18:39",
+   "items": [
+    {
+     "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+     "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+     "source": "SecurityWeek",
+     "region": "해외",
+     "cat": "취약점",
+     "score": 2,
+     "lv": "H",
+     "why": "실제 악용",
+     "date": "12-28 16:27",
+     "summary": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek"
+    },
+    {
+     "title": "알뜰폰 IoT 회선, 휴대폰 첫 추월…\"車 통신이 성장 견인\" - 디지털데일리",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HM0tra2hjcC11SFpvTC1LV0hibDh1dUI1ajE3TDdJUVBJODlNWHUzVV9uaEd3aTZLS09KRkN1d2RiT28xMmp4VnhrRmFIVUx6X3ZOY1lCNkJvaEdJVDVzLUZld2M?oc=5",
+     "source": "구글뉴스(통신)",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "H",
+     "why": "통신 관련",
+     "date": "12-28 16:39",
+     "summary": "알뜰폰 IoT 회선, 휴대폰 첫 추월…\"車 통신이 성장 견인\" 디지털데일리"
+    },
+    {
+     "title": "알뜰폰에 블록체인 결합한 통신 요금제 나온다 - 매일경제",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBadF9LQnMzLXdQdGpkZ3Z0NF9IR2NXZHpjMHhBeWtvRE9fRGthNXBDVENsNzJ0MlhOZEdNb2J3UWQ3NDZBeHlJbkc2QnR0UQ?oc=5",
+     "source": "구글뉴스(통신)",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "H",
+     "why": "통신 관련",
+     "date": "12-28 16:47",
+     "summary": "알뜰폰에 블록체인 결합한 통신 요금제 나온다 매일경제"
+    },
+    {
+     "title": "[단독] 네이버클라우드 해킹에 대학 AI 플랫폼 공급사 마인드로직도 피해…전국 100여 개 대학 공급망 보안 비상",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210558",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 5,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-28 17:33",
+     "summary": "네이버클라우드의 공공기관용 클라우드 서비스에서 발생한 해킹 사고로 국내 대학에 생성형 인공지능 플랫폼을 공급하는 마인드로직(Mindlogic)도 정보유출 피해를 입은 것으로 확인됐다. 마인드로직은 전국 100여 개 대학에 멀티 대규모 언어모델(Multi-LLM) 기반 AI 서비스를 공급하고 있는 기업으로, 이번 사고가 대학 정보시스템의 공급망 보안 문제로 "
+    },
+    {
+     "title": "GC녹십자 해킹으로 내부 문서 유출…인크랜섬 “신약 개발·제조 관련 자료 1.72TB 탈취” 주장",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210552",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 5,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-28 16:13",
+     "summary": "국내 주요 제약·바이오 기업인 GC녹십자가 외부 해킹 공격으로 내부 업무 문서가 유출되는 피해를 입었다. 랜섬웨어 조직 '인크랜섬(INC Ransom)'은 GC녹십자의 신약 개발과 의약품 제조·품질관리 관련 자료를 포함해 1.72TB 규모의 데이터를 탈취했다고 주장했다.28일 데일리시큐가 해외 사이버 위협 인텔리전스 플랫폼 브랜디펜스 ATLAS 등을 조사한"
+    },
+    {
+     "title": "LG CNS 해킹, 고객사로 번졌다... 투썸플레이스 임직원 개인정보 유출",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148284",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-28 15:52",
+     "summary": "LG CNS를 통해 인사시스템을 위탁해 운영하던 투썸플레이스에서 LG CNS의 침해사고로 개인정보가 유출되는 사고가 발생했다. 투썸플레이스는 27일 공지사항을 통해 “당사 인사시스템 위탁 운영사 LG CNS의 지원 서비스(G-CSS)가 외부 불법 접근으로 인해 당사를 포함한 복수 고객사 임직원 개인정보가 유출됐다”며 “당사는 LG CNS로부터 해당 사실을 "
+    },
+    {
+     "title": "교보증권도 해킹…비로그인 조회 서비스 통해 고객·임직원 992명 개인정보 유출",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210565",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-28 18:23",
+     "summary": "국내 증권사를 대상으로 한 해킹 사고가 잇따르는 가운데 교보증권에서도 고객과 임직원 992명의 개인정보가 유출됐다. 홈페이지에서 로그인 없이 이용할 수 있는 조회 서비스를 통해 개인정보가 유출된 것으로 확인됐다.28일 교보증권에 따르면 지난 25일 오전 1시 54분경 외부 인터넷주소(IP)를 통한 반복적인 접속이 발생하면서 홈페이지 비로그인 조회 서비스를 "
+    },
+    {
+     "title": "일본 카드사 크레디세존, 내부 시스템 로그 탈취…인증 토큰 등 5,919건 노출 우려",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210563",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-28 18:09",
+     "summary": "일본 카드사 크레디세존은 시스템 가동 상태를 감시하는 내부 모니터링 시스템에 외부인이 침입해 로그 등 운영 기록을 가져갔다고 12월 27일 밝혔다. 회사가 무단 접근을 확인한 날은 24일이다.회사 조사에 따르면 유출 가능성이 있는 정보에는 서비스·시스템 인증에 쓰이는 토큰 등 5,919건과 세존카드·UC카드 고객 1,562명의 식별번호가 포함됐다. 5,91"
+    },
+    {
+     "title": "일본무역진흥기구 해킹, 6,358개 기업 경영정보 유출…한국 진출 기업 87곳도 조사 참여",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210560",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 3,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-28 17:59",
+     "summary": "일본 정부 산하 무역투자 지원기관인 일본무역진흥기구(JETRO·제트로)가 해외 진출 일본 기업 실태조사를 맡긴 외부 위탁업체의 서버가 해킹당해 2만9,122명의 개인정보와 6,358개 기업의 설문 응답자료가 유출됐다.이번 사고로 기업 담당자의 개인정보를 비롯해 기업별 매출 규모와 공장 주소, 제품명, 경영 현황 등이 담긴 조사자료까지 외부로 유출된 것으로 "
+    },
+    {
+     "title": "CU 점주·근무자 4만8000명 개인정보 유출",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148285",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-28 17:03",
+     "summary": "BGF리테일이 운영하는 편의점 CU의 점주 및 근무자 4만8000여명의 개인정보가 유출됐다. 28일 BGF리테일에 따르면, CU 점포 관리 앱 ‘CU스쿨’ 서버에 외부 침입이 발생, 점주 3만3122명과 점포 근무자 1만5317명, 교육 관리자 30명 등 4만8469명의 개인정보가 유출된 것으로 나타났다. 유출된 정보는 이름과 휴대전화번호, 회원번호, 점포"
+    },
+    {
+     "title": "[2027 AI-DLP 솔루션 리포트] 생성형 AI 확산에 맞서는 새로운 방패 ‘AI-DLP’",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148256",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-28 15:00",
+     "summary": "AI를 사용하는 사람들이 늘면서 AI로 인한 개인정보 침해를 우려하는 사람들도 늘고 있다. 미국 성인의 절반이 AI 챗봇을 사용하고 있으며, 직장인의 53%가 업무에 AI를 사용한다는 설문조사가 있을 만큼 AI 활용도가 늘고 있다. 하지만 그만큼 AI로 인한 개인정보 침해와 기업 기밀유출에 대한 고민도 커지고 있다. 실제로 임직원의 비인가 AI 사용으로 인"
+    },
+    {
+     "title": "동원F&B, 고객센터 위탁업체 해킹으로 고객 전화번호 5,168개 유출",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210564",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-28 18:13",
+     "summary": "동원F&B의 고객센터 상담 시스템을 운영하는 외부 위탁업체가 해킹당해 고객 전화번호 5,168개와 통화 관련 정보가 유출됐다.동원F&B는 28일 공식 홈페이지에 ‘개인정보 유출 사실 안내 및 사과문’을 게시하고 고객센터 상담 시스템 운영업체의 서버 해킹으로 일부 고객의 개인정보가 유출된 사실을 확인했다고 밝혔다. 이번 침해사고가 발생한 업체는 동원F&B의 "
+    },
+    {
+     "title": "교보증권, 고객·임직원 992명 개인정보 유출 - PRESS9",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DbzA1UjIxWXN0RThwYkloTlBlWmFwdEJwZ0I3cEoyM3oyZmFQbG1hWEZNMkNyVTY5bjg3TU13UmU3dTlOTmJhVGNBaE5Oa2RaamRNY3djOFR5MGRDMkxQZ09DTzRldw?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-28 16:44",
+     "summary": "교보증권, 고객·임직원 992명 개인정보 유출 PRESS9"
+    },
+    {
+     "title": "GS25 이용 교육 플랫폼 '겟스마트' 해킹…사번·연락처·시험 점수까지 유출 - 뉴스1",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pcjM4dGJQZ2RJbk90ZUNIWDRRTnNuS1FQRnR2aVBlMmpHb0d6RTJVeTFTU29VVjU0M0dhOWxCdnhQdWhNdk1kZUhuaHcxTmxyNzJmR0FOTk5WWHpOV1Zr?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-28 17:05",
+     "summary": "GS25 이용 교육 플랫폼 '겟스마트' 해킹…사번·연락처·시험 점수까지 유출 뉴스1"
+    },
+    {
+     "title": "웹젠 ‘뮤’ 글로벌 서비스서 개인정보 유출…아이디·이메일 노출 - 재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE82UmJiN0dPT0xrOHdOSVNmV0ZMWXhzaVR3Z2lFZUNlUlhDM3NXSWVFdU9WS3ZIeUZKZG1taTJGdUFQOVl1US1FRmNUYw?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-28 10:16",
+     "summary": "웹젠 ‘뮤’ 글로벌 서비스서 개인정보 유출…아이디·이메일 노출 재경일보"
+    },
+    {
+     "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+     "link": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+     "source": "SecurityWeek",
+     "region": "해외",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-28 18:04",
+     "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Pl"
+    },
+    {
+     "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+     "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+     "source": "SecurityWeek",
+     "region": "해외",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-28 16:50",
+     "summary": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Pri"
+    },
+    {
+     "title": "트루엔, 지자체 CCTV 원본 영상 활용해 엣지 AI 기술 고도화",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148287",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "규제",
+     "score": 1,
+     "lv": "M",
+     "why": "국내 규제",
+     "date": "12-28 17:33",
+     "summary": "AI 영상보안 전문기업 트루엔(대표 안재천)이 지방자치단체 CCTV 원본 영상을 활용해 AI 영상분석 기술 고도화에 나선다.트루엔은 과학기술정보통신부의 ICT 규제샌드박스 실증특례에 따라 추진되는 ‘데이터안심구역을 활용한 지자체 CCTV 원본 데이터 분석·활용’ 사업에 참여한다고 28일 밝혔다. 이번 사업에는 트루엔과 한국지능정보사회진흥원(NIA), 부산진"
+    },
+    {
+     "title": "[특별기고] AI 해킹 시대, 시스템이 멈춰도 국민의 일상은 지켜야 한다",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148289",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 1,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-28 17:02",
+     "summary": "어느 날 아침, 은행 앱이 먹통이고 편의점에서는 카드 결제가 되지 않는다고 상상해 보자. 가족에게 연락하려 해도 통신망이 불안정하고, 병원에서는 전산 장애로 진료와 처방이 지연된다. 모바일 신분증과 간편인증마저 멈춰 행정서비스도 이용할 수 없다. AI 해킹 시대에 우리가 대비해야 할 것은 전산시스템의 장애 그 자체만이 아니다. 그 시스템에 의존하는 국민의 "
+    },
+    {
+     "title": "플레인비트·성균관대, 디지털 증거인멸 대응 연구 성과…국내외 논문 5편 발표",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210559",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 1,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-28 17:44",
+     "summary": "디지털 포렌식 및 침해사고 대응 전문기업 플레인비트(Plainbit. 대표 김진국)는 자사 위협연구팀과 성균관대학교 연구진이 공동으로 참여하고 있는 ‘디지털 환경에서의 증거인멸행위 증명 및 대응 기술 개발’ 연구사업에서 성균관대 연구진이 2026년 국내외 논문 5편을 발표했다고 밝혔다.이번 연구사업은 과학기술정보통신부 재원으로 정보통신기획평가원(IITP)이"
+    },
+    {
+     "title": "강의 자료·과제 창구 멈췄다... 블랙보드, 보안 사고에 학습관리시스템 운영 중단",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148263",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-28 17:00",
+     "summary": "교육기술 기업 블랙보드(Blackboard)가 보안 사고를 조사하느라 학습관리시스템(LMS) ‘블랙보드 LMS’ 운영을 26일(현지시각) 중단했다. LMS는 학교가 강의 자료와 과제, 성적을 관리하는 플랫폼이다. 블랙보드는 이번 장애를 ‘글로벌’ 서비스 중단으로 분류했다.블랙보드는 이날 오전 4시47분(미국 동부시각) 서비스 상태 페이지에 블랙보드 LMS "
+    },
+    {
+     "title": "성탄절 전날 터진 사이버 사고... 미국 애리조나대, 이메일·교내 와이파이까지 막았다",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148260",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-28 16:30",
+     "summary": "미국 애리조나대(University of Arizona)가 성탄절 전날인 24일(현지시각) 일어난 사이버 보안 사고에 대응하느라 학내 주요 시스템 접속을 막았다. 구성원들은 이메일과 교내 와이파이, 화상회의 서비스 줌까지 쓸 수 없는 상태다.대학은 26일 낮 12시 정보기술(IT) 부서 공지에서 24일 일어난 사이버 보안 사고를 처리하고 있다고 밝혔다. 대"
+    },
+    {
+     "title": "성탄절 아침 악용된 입금 처리 버그... 코인베이스, 회사 보유 현금 일부 탈취당해",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148258",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "취약점",
+     "score": 0,
+     "lv": "M",
+     "why": "취약점",
+     "date": "12-28 16:00",
+     "summary": "미국 가상자산 거래소 코인베이스가 성탄절인 25일(현지시각) 플랫폼 버그를 노린 공격에 회사 자금 일부를 탈취당했다. 다만 코인베이스는 버그를 이미 고쳤으며 고객 자금과 회사 운영엔 영향이 없다고 강조했다.코인베이스 고객지원 계정은 엑스(X)에 플랫폼 버그로 회사 현금 소액이 빠져나갔다며 코인베이스 시스템이나 계정 침입은 없었다고 밝혔다. 제프 렁글호퍼(J"
+    },
+    {
+     "title": "미 올랜도헬스, AI 해킹 도구 ‘아르텍스’ 공격 통제 판단…전자의무기록 복구 계획 공개",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210561",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-28 18:02",
+     "summary": "미국 플로리다주 의료기관 올랜도헬스(Orlando Health)가 사이버 공격으로 중단한 전자의무기록 시스템 ‘에픽(Epic)’의 복구 계획을 12월 27일(현지시간) 공개했다. 병원은 에픽 기술진과 함께 입원 환자 현황을 시스템에 다시 반영한 뒤 산하 의료시설 한 곳에서 기능과 안정성을 점검하기로 했다.올랜도헬스는 20일 저녁 환자와 직원을 보호하고 공격"
+    },
+    {
+     "title": "[전문가 칼럼] AI는 공격을 싸게 만들었다...안전한 소프트웨어는 공격을 다시 비싸게 만들 수 있다",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210554",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-28 16:53",
+     "summary": "공격자는 대부분 사업을 합니다. 비용이 있고, 이윤이 있고, 마감이 있습니다. 통하는 방법은 재사용하고, 돈이 안 되는 표적은 미련 없이 버립니다.그런데 우리는 좀처럼 그 점을 염두에 두고 방어하지 않습니다. 게다가 이제 AI가 공격자의 비용을 크게 낮춰 버렸습니다.그래서 저는 이렇게 주장하고 싶습니다. 공격을 불가능하게 만들지는 못해도, 수지가 안 맞게 "
+    },
+    {
+     "title": "마이크로소프트 \"공격자, AI 추론 비용 30달러로 금융기관 25곳 표적 삼았다\"",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210555",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-28 16:50",
+     "summary": "마이크로소프트가 사이버 공격자와 인공지능(AI) 에이전트 간의 대화 기록을 분석한 결과를 28일 공개했다. 분석에 따르면 공격자들은 AI 에이전트에 공격 작업과 의사결정을 맡기며 적은 비용으로 빠르게 공격을 수행하고 있다.마이크로소프트 보안 리서치와 위협 인텔리전스 팀은 에이전틱 공격 프레임워크(AOF)를 구동하면서 외부에 노출된 공격자 통제 서버 수백 대"
+    },
+    {
+     "title": "금보원, 조직 개편...모의해킹·취약점 분석 평가 본부 신설 - 지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52a29lWldKaUdwbF9iT3RIUng2bE81anJXMVphLW5aWF9sTEpZZ3g4SmJzM3lWQlFwa01na2NLWVV6REhPNW84NmVaOUdTamIxTTdkTmtn?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "취약점",
+     "score": 0,
+     "lv": "M",
+     "why": "취약점",
+     "date": "12-28 16:59",
+     "summary": "금보원, 조직 개편...모의해킹·취약점 분석 평가 본부 신설 지디넷코리아"
+    },
+    {
+     "title": "[보안의 재설계] 보안 투자 2.4조원 쏟고도 해킹 20% 급증…왜? - 블로터",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6blhyZHBRME9XSEFtNW1IcGlMZG16YUp3THV1Qk83ZUlibmNsdmVuTTZNS0hrdm50YmVBa0d0U0h4NklGV1hNWkJTRHpOYm5MMlVaLXN0V2FrLUNSXzVJNkZVakV3NHlQ0gFsQVVfeXFMUDZ6dF9SbTNqdlJWZDNVaWk1Q09GM041Mm1xdGhjMjlBaHdtZDA2aHhVWDJTcnVpdWtRQWpfNjRnd041S25uTmxCSWFzaXg0WjlnempMSlYxM252cGNlNE54Z05teWtsTTVNeUhS?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-28 15:52",
+     "summary": "[보안의 재설계] 보안 투자 2.4조원 쏟고도 해킹 20% 급증…왜? 블로터"
+    },
+    {
+     "title": "보안회사가 해킹당하면 누가 우리를 지킬까? - 브런치",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBiM0dLd0VlNFlvUVFVV0U2d1E3XzhLNzB3Q0Y4TVlIdkhHNkloaFdNY0daSHpuR3l0a0t4SmFhQ2ZjY05tcWRob25R?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-28 13:34",
+     "summary": "보안회사가 해킹당하면 누가 우리를 지킬까? 브런치"
+    },
+    {
+     "title": "금융보안원, AI 해킹 대응 강화…침해사고 조사팀 1개→2개 - 아시아경제",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaXhZRGpZeEItMmI3QUxyUEJVY243enh6YWdTekZOYy1xaFpmQ1dGTXdlWnYwOXdiMzRyallEVWxGaUhJdDlJUTVjanJTTXRMdzNtMzFuOVVFVU9PWjhxVkt0bTYzWkJkV21lcENOTEVXSlh6TTBVcXlHbHY1MV9kUTVB?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-28 13:32",
+     "summary": "금융보안원, AI 해킹 대응 강화…침해사고 조사팀 1개→2개 아시아경제"
+    },
+    {
+     "title": "[서해안] 해킹에 무뎌지는 경각심 - 기호일보",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFamlZbTBmSkRUeTRBMWRwYnlxZlg2cEdBVnlNYmxURks5NjZHbmJnYnZYbEhHTmhRdEV0ZEczenhRREllN204RzJTcHJfMFh3YlpOY3F2RnQ4eG5hQ3NmYmU1WEo5SldUZDBPMHJrSQ?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-28 16:03",
+     "summary": "[서해안] 해킹에 무뎌지는 경각심 기호일보"
+    },
+    {
+     "title": "[중국 특징주] AI 해킹에 中 금융망 뚫렸다, 일부 수억원 피해…사이버보안株 '들썩' - 뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IVE5nR0VLcE5WQ1FBSS1TZml2V0s5aHB2LUdXUFkwMWZnYzN6QWpqS3pyS2NuQng0ZllnSEFWRDVya0kxVThKSUE5QzVpUjJlUDRWcE9TQUxDMV9q?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "12-28 11:24",
+     "summary": "[중국 특징주] AI 해킹에 中 금융망 뚫렸다, 일부 수억원 피해…사이버보안株 '들썩' 뉴스핌"
+    },
+    {
+     "title": "[단독] 월 2만원 쓰던 구글 클라우드 이용자에 하루 2천만원 이상 청구…구글 “API 키 관리 책임은 고객에게”, 이상 사용 차단·피해 구제 체계 개선 시급",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210553",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "일반",
+     "score": 1,
+     "lv": "",
+     "why": "",
+     "date": "12-28 16:31",
+     "summary": "구글 클라우드(Google Cloud)를 이용하던 국내 개인 사용자가 외부에 노출된 제미나이(Gemini) API 키의 제3자 무단 사용으로 약 2,970만원을 청구받고 4개월 넘게 환불 분쟁을 겪고 있는 것으로 파악됐다.특히 구글이 수금 중지를 요청하고 있다고 안내한 지 이틀 만에 1,000만원이 자동결제됐으며, 무단 사용을 검증하기 위한 접속 IP와 A"
+    },
+    {
+     "title": "금융보안원, 2027년 조직개편 및 정기 인사 실시 - BI KOREA",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vcjB1OUk3WXhwdWlUTWgyaHZDbFNsY2hvTTlyUk9vaG9oVGJ3YUhjQ2ZSR2NNRk1VUVpwQnpjT3dUNVVlVzdGTHZpdnYyUUZNc0NsS2VpY0NGQm01TVE0YlFNajhpQQ?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 1,
+     "lv": "",
+     "why": "",
+     "date": "12-28 14:59",
+     "summary": "금융보안원, 2027년 조직개편 및 정기 인사 실시 BI KOREA"
+    },
+    {
+     "title": "스카이라이프 가입 추천, KT·SK·LG IPTV와 36개월 통신비를 비교하면 얼마나 차이 날까? - 유스연합",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wMmtGcWxHX2xrQy1vYjJxOFJ3YjVodDBSVFgtaEdsVFBUblQzQVlSLW5idWlqUUNZNTlGTkU0Y3hrTXBtb0g1MVhzaUxVVndFY0Z3?oc=5",
+     "source": "구글뉴스(통신)",
+     "region": "국내",
+     "cat": "일반",
+     "score": 1,
+     "lv": "",
+     "why": "",
+     "date": "12-28 18:04",
+     "summary": "스카이라이프 가입 추천, KT·SK·LG IPTV와 36개월 통신비를 비교하면 얼마나 차이 날까? 유스연합"
+    },
+    {
+     "title": "[부고] 장정훈 인텔리빅스 대표이사 모친상",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148291",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-28 17:04",
+     "summary": "△내용: 장정훈 인텔리빅스 대표이사 모친상△고인: 故 이동순 님△빈소: 안양장례식장 특1호실(지하 1층)△발인: 12월 30일(수) 오전 9시△장지: 수원연화장·자하연 분당"
+    },
+    {
+     "title": "AI로 암호 깨는 시대 대비... 구글, 제미나이 ‘암호 해독’ 요청 걸러낸다",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148257",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-28 16:00",
+     "summary": "구글 딥마인드가 인공지능(AI) 모델 제미나이로 현행 암호 체계를 깨려는 요청을 걸러내는 안전장치를 최신 모델에 적용하기 시작했다고 27일(현지시각) 밝혔다. 대상은 현재 ‘카본(Carbon)’과 ‘네온(Neon)’으로 불리는 최신 제미나이 모델이다. 구글은 생성형 AI 사용 금지 정책도 고쳐 자사 모델로 현행 암호의 보안을 약화하는 행위를 금지한다고 명시"
+    },
+    {
+     "title": "이노티움, 데이터 가치 기반 AI DLP ‘지키온’ 1월 출시",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148283",
+     "source": "보안뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-28 15:49",
+     "summary": "이노티움이 데이터 가치 기반 AI DLP 솔루션을 2027년 1월 1일 정식 출시한다.이노티움은 28일 ‘innoAI ZIKION’(지키온)의 초기 상용화 핵심 기능 개발을 완료했다고 밝혔다. 지키온은 4단계 데이터 자동 등급분류와 자동 태깅, 프롬프트 실시간 검사·민감정보 마스킹, AI 감사 항목을 탑재했다. 생성형 AI 확산으로 파일 업로드 외에 프롬프"
+    },
+    {
+     "title": "우분투 26.10에 포함된 예약 작업 도구 ‘아나크론’서 백도어 발견",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210562",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-28 18:04",
+     "summary": "리눅스에서 정기 작업을 실행하는 도구인 아나크론(Anacron)의 일부 배포 패키지에서 관리자 권한으로 코드를 실행할 수 있는 백도어가 발견됐다. 해당 패키지는 데비안(Debian)의 개발·시험용 배포판뿐 아니라 우분투(Ubuntu) 26.10 정식판에도 포함됐다.구글 보안 연구진은 12월 24일 조사 결과를 공개했다. 문제가 된 코드는 2025년 12월 "
+    },
+    {
+     "title": "에쓰핀테크놀로지, 마이크로소프트 고객 기술지원 인증 획득",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210557",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-28 17:10",
+     "summary": "에쓰핀테크놀로지(대표 이승근)가 지난 11월 마이크로소프트의 고객 기술지원 인증을 획득했다고 28일 밝혔다.이번 인증은 마이크로소프트 AI 클라우드 파트너 프로그램에서 고객 기술지원 기준을 충족한 파트너에게 주어진다. 외부 독립 평가기관이 성과 지표와 고객 만족도, 기술·운영 역량을 단계별로 심사해 결정한다.에쓰핀테크놀로지는 전담 조직을 두고 애저(Azur"
+    },
+    {
+     "title": "윈스테크넷, 제조·유통 기업 대상 'AI 시대 보안' 세미나 마쳐",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210556",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-28 17:05",
+     "summary": "윈스테크넷(대표 김보연)이 지난 11일 서울 강남구 조선 팰리스 서울 강남에서 제조·유통 기업 정보기술(IT)·보안·인공지능 전환(AX) 담당자를 대상으로 개최한 ‘AI 시대의 보안, AWS로 완성하다’ 세미나를 마쳤다고 28일 밝혔다.에티버스가 후원하고 윈스테크넷이 주관한 이번 행사에는 48개 기업, 56명의 실무자와 리더가 참석해 목표 대비 112%의 "
+    },
+    {
+     "title": "지슨, 코세스코리아와 업무협약 맺고 시험 출제 보안 시장 진출",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210551",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-28 16:01",
+     "summary": "무선보안 전문기업 지슨(대표 한동진)이 출제 보안 전문기업 코세스코리아(대표 백철운)와 업무협약(MOU)을 체결하고 출제 보안 시장에 진출한다고 28일 밝혔다.코세스코리아는 2027년부터 출제 현장의 통신 보안에 지슨의 시험 보안 서비스인 ‘지슨 이그잼케어’를 전면 도입한다.대학수학능력시험이나 공무원 시험은 출제위원이 외부와 격리된 합숙소에서 문제를 만든다"
+    },
+    {
+     "title": "2027년 인터넷가입 시장 전망… 기가요, 통신비·현금 사은품·소비자 상품 선택 기준 분석 - 유스연합",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rZHFWX0NKTlNpWDNBREtzQUE4VGVKMno3TjVnM21vUFlPeHBjakd3cG5Ta25HZnYzZEFSMUw0TzlneFk3NWo2UEdOc01EYlhJYWk4?oc=5",
+     "source": "구글뉴스(통신)",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "12-28 17:13",
+     "summary": "2027년 인터넷가입 시장 전망… 기가요, 통신비·현금 사은품·소비자 상품 선택 기준 분석 유스연합"
+    }
+   ],
+   "status": [
+    {
+     "name": "보안뉴스",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "데일리시큐",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "KISA 보도자료",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "KISA 공지",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "구글뉴스",
+     "ok": true,
+     "count": 49
+    },
+    {
+     "name": "보호나라 보안공지",
+     "ok": true,
+     "count": 15
+    },
+    {
+     "name": "과기정통부",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "개인정보위",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "방미통위",
+     "ok": true,
+     "count": 20
+    },
+    {
+     "name": "LG유플러스 보도자료",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "구글뉴스(통신)",
+     "ok": true,
+     "count": 7
+    },
+    {
+     "name": "CISA KEV",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "name": "NVD 치명적 CVE",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "CISA 권고(메일)",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "name": "BleepingComputer",
+     "ok": true,
+     "count": 15
+    },
+    {
+     "name": "The Hacker News",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "SecurityWeek",
+     "ok": true,
+     "count": 10
+    }
+   ]
+  },
   {
    "run_at": "2026-12-28 15:33",
    "items": [
@@ -12188,362 +12796,6 @@
      "name": "구글뉴스(통신)",
      "ok": true,
      "count": 5
-    },
-    {
-     "name": "CISA KEV",
-     "ok": true,
-     "count": 0
-    },
-    {
-     "name": "NVD 치명적 CVE",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "CISA 권고(메일)",
-     "ok": true,
-     "count": 0
-    },
-    {
-     "name": "BleepingComputer",
-     "ok": true,
-     "count": 15
-    },
-    {
-     "name": "The Hacker News",
-     "ok": true,
-     "count": 50
-    },
-    {
-     "name": "SecurityWeek",
-     "ok": true,
-     "count": 10
-    }
-   ]
-  },
-  {
-   "run_at": "2026-12-21 18:36",
-   "items": [
-    {
-     "title": "현대차증권, 외부 해킹 시도로 개인정보 유출... 긴급 차단·보상 추진",
-     "link": "https://www.boannews.com/news/articleView.html?idxno=148140",
-     "source": "보안뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 5,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-21 15:15",
-     "summary": "현대차증권 홈페이지 비로그인 조회 서비스에서 외부 해킹 시도로 고객 개인정보 일부가 유출된 정황이 확인됐다.현대차증권은 21일 배형근 대표 명의 공지를 내고, 19일 오후 3시 30분 고객 정보 유출 정황을 확인했다고 밝혔다. 홈페이지 비로그인 조회 서비스에 외부로부터 단시간 내 반복적 비정상 접속 시도가 발생한 것으로 파악됐다.현재까지 확인된 유출 정보는"
-    },
-    {
-     "title": "공공 개인정보 유출 61%가 ‘업무과실’... 개인정보위, 50개 기관에 ‘긴급체계’ 주문",
-     "link": "https://www.boannews.com/news/articleView.html?idxno=148138",
-     "source": "보안뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 4,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-21 15:24",
-     "summary": "올해 1월~11월 개인정보 유출 신고가 작년 전체 대비 3.4배 늘어난 가운데, 공공 부문 사고의 61%가 ‘업무과실’이 요인인 것으로 나타났다.개인정보보호위원회(위원장 송경희)는 인공지능(AI) 기반 사이버 공격 우려와 유출신고 급증에 대응해 50개 중앙행정기관에 ‘부기관장 중심 긴급체계 가동’을 주문했다.개인정보위는 21일 정부서울청사에서 이정렬 부위원"
-    },
-    {
-     "title": "공공기관 생성형 AI 입력 보안 강화... ‘AX필터 2.0’ 조달 등록",
-     "link": "https://www.boannews.com/news/articleView.html?idxno=148146",
-     "source": "보안뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 2,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-21 17:08",
-     "summary": "지란지교소프트의 생성형 AI 정보 유출 방지 솔루션 ‘AX필터 2.0’이 조달청 디지털서비스몰에 등록됐다.지란지교소프트는 조달청과 제3자단가계약을 맺어 공공기관이 정해진 조건으로 AX필터 2.0을 구매할 수 있게 됐다고 21일 밝혔다. 계약 기간은 12월 14일부터 2029년 12월 13일까지 3년이다.AX필터 2.0은 임직원이 챗GPT·제미나이·코파일럿 "
-    },
-    {
-     "title": "“기업 해킹 막아라” 사이버침해 기술유출 대응 정부TF 출범 - KBS 뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xaFdXdTV3eVFyM1hsMlZSRU1fcmVwaGZ4RGh4cmZoVnZvNW1lSWF4TENFeUdmdlZTZzN5OGpEMHZEYWhQWHVNYWVyMUdyWHJhdVFKWTI1N2NRU1k?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 2,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-21 11:13",
-     "summary": "“기업 해킹 막아라” 사이버침해 기술유출 대응 정부TF 출범 KBS 뉴스"
-    },
-    {
-     "title": "해킹 기술유출 막는다…정부, 반도체 등 핵심기술 기업 보안점검 - 뉴스1",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UdlpYZTlDSjB0M3BqX1dLUENrZG5kVmFWVUpVeEVvcVc0b0c4V0NWallhaW5LaGtieUtXRzhaOTVJcFpWRTVUSGg2eUlaNDA2d1Blcw?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 2,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-21 11:00",
-     "summary": "해킹 기술유출 막는다…정부, 반도체 등 핵심기술 기업 보안점검 뉴스1"
-    },
-    {
-     "title": "산업인력공단 NCS 누리집 해킹, 8만여 명 개인정보 유출된 이유는? 🔐 - 뉴닉",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VczJyMmJja1Z5UmFaNmVReXd0b3ctaWcyTEl6czRhNF94Vnh4Z2ZVWXhlYVdGX0xNZWlTSURXWEFFNlBrTFpNZjNpRG5nUU44YzY4?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 2,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-21 11:00",
-     "summary": "산업인력공단 NCS 누리집 해킹, 8만여 명 개인정보 유출된 이유는? 🔐 뉴닉"
-    },
-    {
-     "title": "Konami Data Breach May Affect 2.2 Million Records",
-     "link": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
-     "source": "SecurityWeek",
-     "region": "해외",
-     "cat": "사고",
-     "score": 2,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-21 17:26",
-     "summary": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2 Million Records appeared first on Se"
-    },
-    {
-     "title": "카스퍼스키 “’네메스IIS‘ 취약점 공개 후 하루 만에 1000개 기업 공격 당했다”",
-     "link": "https://www.boannews.com/news/articleView.html?idxno=148145",
-     "source": "보안뉴스",
-     "region": "국내",
-     "cat": "취약점",
-     "score": 1,
-     "lv": "M",
-     "why": "취약점",
-     "date": "12-21 16:45",
-     "summary": "‘네메스IIS’로 불리는 마이크로소프트 ASP.NET 환경 취약점 ‘CVE-2026-142748’에 대한 보안 패치 공개 후 불과 몇시간 만에 전 세계에 걸쳐 1000개 이상 조직에 이 취약점을 악용한 자동화 공격이 탐지된 것으로 나타났다.카스퍼스키(지사장 이효은)는 21일 자사 위협 연구팀이 마이크로스프트가 발표한 보안 업데이트를 공개한 지 몇시간 만에 "
-    },
-    {
-     "title": "포티넷, 오픈AI·아르텍스 공격 실험... 네트워크 행위 연결이 관건",
-     "link": "https://www.boannews.com/news/articleView.html?idxno=148144",
-     "source": "보안뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 0,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-21 16:35",
-     "summary": "AI 에이전트가 공격 도구를 직접 만들어 침투해도, 네트워크 행위를 흐름으로 연결하면 포착할 수 있다는 실험 결과가 나왔다.포티넷은 21일 기업 내부망의 사용자 계정과 권한을 관리하는 액티브 디렉터리(AD) 테스트 환경에서 수행한 AI 공격 실험 결과를 공개했다. 오픈AI의 ‘데이브레이크 레드’(Daybreak Red) 모델과 자율 침투테스트 플랫폼 ‘아르"
-    },
-    {
-     "title": "피지컬 AI 얼라이언스, 490개로 확대... 과기정통부, 성과보고회 개최",
-     "link": "https://www.boannews.com/news/articleView.html?idxno=148137",
-     "source": "보안뉴스",
-     "region": "국내",
-     "cat": "규제",
-     "score": 0,
-     "lv": "M",
-     "why": "국내 규제",
-     "date": "12-21 15:03",
-     "summary": "민관 협력체계인 ‘피지컬 AI 얼라이언스’가 출범 초기 120여 개에서 490개 기업·기관으로 확대되며 본격적인 산업 현장 혁신에 나선다.과학기술정보통신부는 배경훈 부총리 겸 장관이 21일 더그랜드롯데 서울에서 ‘피지컬 AI 얼라이언스 총회 및 성과보고회’를 열고 올해 주요 성과와 2027년 중점 추진방향을 공유했다. 행사에는 정동영·최형두·황정아 국회의원"
-    },
-    {
-     "title": "나루씨큐리티, ‘글로벌 팁스’ 선정... ‘에이전틱 AI 보안관제’로 글로벌 겨냥",
-     "link": "https://www.boannews.com/news/articleView.html?idxno=148135",
-     "source": "보안뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 0,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-21 14:54",
-     "summary": "사이버 위협 관리 전문기업 나루씨큐리티(대표 김혁준)는 중소벤처기업부 투자·융자 연계 기술개발사업인 ‘2026 글로벌 팁스’(Global TIPS) 일반형 과제에 선정됐다고 21일 밝혔다. AI 해킹에 대응하는 자율방어체계 ‘에이전틱 AI 보안관제’(Agentic-AI SOC)로 글로벌 시장 진출에 본격적으로 나선다는 방침이다.글로벌 팁스는 해외 투자 유치"
-    },
-    {
-     "title": "[전문가 칼럼-13] 모든 것을 지키려다, 정작 지켜야 할 것을 놓치고 있지는 않은가",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210407",
-     "source": "데일리시큐",
-     "region": "국내",
-     "cat": "취약점",
-     "score": 0,
-     "lv": "M",
-     "why": "취약점",
-     "date": "12-21 15:38",
-     "summary": "한 해를 마무리하며 보안에 대해 조금은 본질적인 질문을 던져보고 싶다.우리는 무엇을 지키기 위해 보안을 하고 있는가.새로운 취약점이 발표되면 점검하고 조치해야 하고, 새로운 기술이 등장하면 보안 기준을 만들어야 한다. 보호해야 할 데이터는 늘어나고, 보안 솔루션이 추가될 때마다 모니터링 대상도 많아진다.AI로 인해 기술의 변화와 공격의 속도는 더욱 빨라지고"
-    },
-    {
-     "title": "국정원, 보안 솔루션 취약점 AI로 검증…내년 상반기 시범사업 - 전자신문",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1N1JEcHVQWHdkOFgyZjVpcFFxRXZKdTlHUC1nV0ozbWE3SVNFbHp2dnlmVFp4THJmdXVqUUM2bEUtTk9VY29LazlYOEhEdw?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "취약점",
-     "score": 0,
-     "lv": "M",
-     "why": "취약점",
-     "date": "12-21 17:00",
-     "summary": "국정원, 보안 솔루션 취약점 AI로 검증…내년 상반기 시범사업 전자신문"
-    },
-    {
-     "title": "AI 해킹은 초고속, 보안 대응은 제자리…국가핵심기술 비상 - 포쓰저널",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wZFZRX1hra0hBYmJOYjhfTWxrcDdTSHRJRWZQc2xzX3BEZm8wM2JFU2ZOVjI3Z3V6OVhlYUNNZDlHRHpUOVljNnhncWdMYkFFcGtBX01qemhHQktaWDVfNjgzcnI?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 0,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-21 17:13",
-     "summary": "AI 해킹은 초고속, 보안 대응은 제자리…국가핵심기술 비상 포쓰저널"
-    },
-    {
-     "title": "보안 점검용 AI 도구가 해킹무기로…‘아르텍스’ 사이버 공격에 악용 - 세계일보",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43WHprXzhlN3I0dnBFeF9uX0V2aVNkaEx2ODhmNldTUG0zTW1keDJwZHZaZTViSVJtRE1vS0hSaS0wWWlmLXBja1VReDQ3cVEyM0FqZHFadEQ?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 0,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-21 17:00",
-     "summary": "보안 점검용 AI 도구가 해킹무기로…‘아르텍스’ 사이버 공격에 악용 세계일보"
-    },
-    {
-     "title": "대기업조차 침해사고 10배 가까이 폭증, 털린 곳 더 있었다...황정아, ‘AI 화이트해커 제도화법’ 추진 - 에너지타임뉴스",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aUl9vbDdYaVphbUg4NzRuaEtYdmV4YUNkV252Tkl1NTNocm9TdHpEWE5tTm1TdVgwMFI1TXY2bjdTQnBfTHY1ektxb3B6Sm1CLXV5bE10N1JuV3U4OEdvbnZFcmRmemtpZGtRNUV5aHFuUdIBdkFVX3lxTE9NdWlQai1TdzF4c25jSm1aeG5JUGZpLUFRQzI1azFQTVNFNFBrOWVnZmdhNUxsbkFJbmg0UTAxNktMSldMLUFtWDROR1pFWlVwQTZWRmRsbWhHVElKUThVdGZsVnE0Wk5oZElJNEY3bm11OGdaTWc?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 0,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-21 07:31",
-     "summary": "대기업조차 침해사고 10배 가까이 폭증, 털린 곳 더 있었다...황정아, ‘AI 화이트해커 제도화법’ 추진 에너지타임뉴스"
-    },
-    {
-     "title": "서울대생 둘이서 AI로 일냈다…상금 9000만원 '잭팟' - 한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00cHF0Uk9IcHgxRFdBdkhIYTk0cFBINDkyUnFacVE3TjVYcFlOYnd4NXN5VDBLSUVldWdDVzE3S1JwQVRTbklabUt5VEZNOW5scXh0dFdPYVZwQQ?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "일반",
-     "score": 1,
-     "lv": "",
-     "why": "",
-     "date": "12-21 16:09",
-     "summary": "서울대생 둘이서 AI로 일냈다…상금 9000만원 '잭팟' 한국경제"
-    },
-    {
-     "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-     "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-     "source": "The Hacker News",
-     "region": "해외",
-     "cat": "일반",
-     "score": 1,
-     "lv": "",
-     "why": "",
-     "date": "12-21 16:27",
-     "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) act"
-    },
-    {
-     "title": "오마다·비지, 강릉 ‘라이브 워크숍’ 성료... 2026년 전국 순회 일정 마무리",
-     "link": "https://www.boannews.com/news/articleView.html?idxno=148141",
-     "source": "보안뉴스",
-     "region": "국내",
-     "cat": "일반",
-     "score": 0,
-     "lv": "",
-     "why": "",
-     "date": "12-21 17:06",
-     "summary": "기업용 네트워크 브랜드 오마다(Omada)와 영상보안 브랜드 비지(VIGI)가 12월 16일 강릉 컨벤션센터에서 강원 지역 업계 관계자를 대상으로 ‘라이브 워크숍’을 개최했다.올해 1분기 대전, 2분기 대구, 3분기 광주에 이어 4분기 강릉에서 열린 이번 행사는 지역 고객·파트너와의 소통을 강화하는 2026년 마지막 전국 순회 워크숍이다.행사에서는 티피링크"
-    },
-    {
-     "title": "새 조직 만들면 새 빈틈 생겨... 미국 국립과학공학의학원, 사이버군 대신 단계적 개편 제시",
-     "link": "https://www.boannews.com/news/articleView.html?idxno=147968",
-     "source": "보안뉴스",
-     "region": "국내",
-     "cat": "일반",
-     "score": 0,
-     "lv": "",
-     "why": "",
-     "date": "12-21 14:00",
-     "summary": "미국 국립과학공학의학원(NASEM)이 미군에 별도 사이버군을 새로 만들지 말라고 권고했다. 대신 현행 조직을 몇 단계에 걸쳐 개편하라고 제시했다. 국립과학공학의학원은 보고서 ‘급변하는 환경에서 미국 사이버 부대의 조직 모델 평가’를 내고 이같이 밝혔다.보고서는 미국 의회가 맡긴 연구로, 국방부가 후원했다. 국립과학공학의학원은 미국이 빠르게 바뀌는 사이버 위"
-    },
-    {
-     "title": "VTV 온라인 신문의 디스플레이 광고 활용을 위한 협력 제안 공고입니다. - Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM1ZITDZWR3VFR3dmNUdleHN6WGwxdUFVNzdrc1hpbGxMX19lbzhfTGY5endTal9oeUgyNHpVNHphOTN4TXBLc3hzTTcxM3NRSzF6TlE1cmR1R1pXejA2MV9XWVp5R192cm5oeUx3eGVHTVctd2xZZ2phT1h6elZYYjhaSVJUcGVhVzZhUnRHWHJhM3pabnl0ZUdyZEpXdw?oc=5",
-     "source": "구글뉴스(통신)",
-     "region": "국내",
-     "cat": "일반",
-     "score": 0,
-     "lv": "",
-     "why": "",
-     "date": "12-21 15:46",
-     "summary": "VTV 온라인 신문의 디스플레이 광고 활용을 위한 협력 제안 공고입니다. Vietnam.vn"
-    },
-    {
-     "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
-     "link": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
-     "source": "SecurityWeek",
-     "region": "해외",
-     "cat": "일반",
-     "score": 0,
-     "lv": "",
-     "why": "",
-     "date": "12-21 17:37",
-     "summary": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvi"
-    }
-   ],
-   "status": [
-    {
-     "name": "보안뉴스",
-     "ok": true,
-     "count": 50
-    },
-    {
-     "name": "데일리시큐",
-     "ok": true,
-     "count": 50
-    },
-    {
-     "name": "KISA 보도자료",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "KISA 공지",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "구글뉴스",
-     "ok": true,
-     "count": 49
-    },
-    {
-     "name": "보호나라 보안공지",
-     "ok": true,
-     "count": 15
-    },
-    {
-     "name": "과기정통부",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "개인정보위",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "방미통위",
-     "ok": true,
-     "count": 20
-    },
-    {
-     "name": "LG유플러스 보도자료",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "구글뉴스(통신)",
-     "ok": true,
-     "count": 6
     },
     {
      "name": "CISA KEV",
