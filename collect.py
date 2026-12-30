@@ -25,6 +25,9 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from email.mime.text import MIMEText
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # 휴대용 파이썬은 옆 파일을 못 찾아서
+import summarize
+
 BASE = os.path.dirname(os.path.abspath(__file__))
 STATE_FILE = os.path.join(BASE, "state", "seen.json")
 DOCS = os.path.join(BASE, "docs")
@@ -263,14 +266,15 @@ def get_nvd(src):
         for w in data.get("vulnerabilities", []):
             c = w.get("cve", {})
             desc = next((x["value"] for x in c.get("descriptions", []) if x.get("lang") == "en"), "")
-            score = ""
+            score, vec = "", ""
             for m in c.get("metrics", {}).get("cvssMetricV31", []) + c.get("metrics", {}).get("cvssMetricV30", []):
-                score = m.get("cvssData", {}).get("baseScore", "")
+                score, vec = m.get("cvssData", {}).get("baseScore", ""), m.get("cvssData", {}).get("vectorString", "")
                 break
             part.append({"title": f"[{label} {score}] {c.get('id')} {desc[:90]}",
                          "link": f"https://nvd.nist.gov/vuln/detail/{c.get('id')}",
                          "date": parse_date(c.get("published", "")[:19].replace("T", " ")) or NOW,
-                         "summary": desc[:200], "_s": float(score or 0)})
+                         "summary": desc[:200], "_s": float(score or 0),
+                         "_vec": [vec, float(score)] if vec else None})
         part.sort(key=lambda x: -x["_s"])
         out += part[:keep]
     return out
@@ -418,9 +422,33 @@ def rebuild_page():
     log(f"화면 다시 만듦: H {n.count('H')} · M {n.count('M')} · L {n.count('L')} · 없음 {n.count('')}")
 
 
+def add_summaries(runs, **kw):
+    """규제·H 글 요약 채우기. 요약이 잘못돼도 수집·알림은 멈추지 않는다."""
+    try:
+        summarize.fill(runs, UA, log, relay=fetch_relay if relay_ready() else None, **kw)
+    except Exception as e:
+        log(f"요약: 건너뜀 - {type(e).__name__}: {e}")
+    for r in runs:
+        for it in r["items"]:
+            it.pop("_vec", None)
+
+
+def fill_summaries():
+    """수집·발송 없이 이미 모은 글의 요약만 채우고 화면을 다시 만든다: python collect.py --fill-summaries"""
+    hist_file = os.path.join(DOCS, "news.json")
+    with open(hist_file, encoding="utf-8") as f:
+        data = json.load(f)
+    add_summaries(data["runs"], budget=3000, nvd_max=200)
+    with open(hist_file, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+    write_page(data["runs"], data["updated"])
+
+
 def main():
     if "--rebuild-page" in sys.argv:
         return rebuild_page()
+    if "--fill-summaries" in sys.argv:
+        return fill_summaries()
     os.makedirs(os.path.dirname(STATE_FILE), exist_ok=True)
     os.makedirs(DOCS, exist_ok=True)
     first_run = not os.path.exists(STATE_FILE)
@@ -437,11 +465,13 @@ def main():
             status.append({"name": src["name"], "ok": True, "count": len(items)})
             log(f"{src['name']}: {len(items)}건")
         except Exception as e:
-            status.append({"name": src["name"], "ok": False, "error": str(e)[:120]})
+            status.append({"name": src["name"], "ok": False, "error": type(e).__name__})
             log(f"{src['name']}: 실패 - {e}")
             continue
         for it in items:
-            key = it["link"] or it["title"]
+            if not re.match(r"https?://", it["link"] or "", re.I):
+                continue  # javascript:·file: 같은 주소가 든 글은 받지 않음
+            key = it["link"]
             if key in seen:
                 continue
             seen[key] = NOW.isoformat()
@@ -460,7 +490,7 @@ def main():
             new_items.append({"title": it["title"], "link": it["link"], "source": src["name"],
                               "region": src["region"], "cat": cat, "score": score, "lv": lv, "why": why,
                               "date": (it["date"] or NOW).astimezone(KST).strftime("%m-%d %H:%M"),
-                              "summary": it["summary"]})
+                              "summary": it["summary"], "_vec": it.get("_vec")})
 
     new_items.sort(key=lambda x: (LV_ORDER.get(x["lv"], 3), -x["score"]))
 
@@ -479,6 +509,7 @@ def main():
             hist = json.load(f).get("runs", [])
     hist.insert(0, {"run_at": run_at, "items": new_items, "status": status})
     hist = hist[:21]
+    add_summaries(hist)
     with open(hist_file, "w", encoding="utf-8") as f:
         json.dump({"updated": run_at, "runs": hist}, f, ensure_ascii=False, indent=1)
     write_page(hist, run_at)
@@ -495,7 +526,7 @@ def write_page(hist, run_at):
     tpl_path = os.path.join(BASE, "page_template.html")
     with open(tpl_path, encoding="utf-8") as f:
         tpl = f.read()
-    data = json.dumps({"updated": run_at, "runs": hist}, ensure_ascii=False).replace("</", "<\\/")
+    data = json.dumps({"updated": run_at, "runs": hist}, ensure_ascii=False).replace("<", "\\u003c")  # 글 속 태그가 화면 코드로 읽히지 않게
     with open(os.path.join(DOCS, "index.html"), "w", encoding="utf-8") as f:
         f.write(tpl.replace("/*__DATA__*/null", data))
 

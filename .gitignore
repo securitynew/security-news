@@ -8,3 +8,5 @@ __pycache__/
 _widgetdata/
 widget.ps1
 tray.ps1
+summary_popup.cs
+*.ico

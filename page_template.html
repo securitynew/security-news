@@ -2,9 +2,11 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>보안 뉴스</title>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" integrity="sha384-SN6A48CJQjx946+DRb8wsoifC4a8ur9ZS6R+HCTgnBHOKCa6GLXAR3Qn8d1jztxg" crossorigin="anonymous">
 <style>
   /* 생기 조합: 블루 #1E5BD8 (주색) · 크림 #F6EBD4 (받침색) · 오렌지 #FF6A1A (강조색)
      글자색 #10306F, 보조 글 #36508C 는 주색 블루를 어둡게 한 같은 계열. 회색 없음.
@@ -122,6 +124,44 @@
   .fresh::before { content:""; width:6px; height:6px; border-radius:50%; background:currentColor; }
   .card .fresh { color:inherit; }
 
+  /* 요약 버튼: 규제 글과 H 글에만. 글 제목 링크 위에 따로 눌림 */
+  .row, .card { position:relative; }
+  .go::after { content:""; position:absolute; inset:0; border-radius:inherit; }
+  .sumb { position:relative; z-index:1; display:inline-flex; align-items:center; gap:5px; margin-left:auto; min-height:28px;
+          padding:3px 12px 3px 9px; border:0; border-radius:999px; background:var(--blue); color:#fff; font-size:12.5px;
+          font-weight:700; line-height:1; cursor:pointer; transition:transform .16s cubic-bezier(.16,1,.3,1); }
+  .sumb:hover, .sumb[aria-expanded="true"] { background:var(--orange); color:var(--ink); }
+  .row > .sumb { grid-column:1 / 3; grid-row:2; align-self:start; justify-self:start; margin:6px 0 0; }   /* 시각·태그 바로 아래, 늘 같은 자리 */
+  .row > div:nth-child(3) { grid-row:1 / 3; grid-column:3; }
+  .row { grid-template-rows:auto 1fr; }
+  .sumb:active { transform:scale(.95); }
+  .card .sumb { background:var(--paper); color:var(--blue); min-height:32px; font-size:13px; }
+  .card .sumb:hover, .card .sumb[aria-expanded="true"] { background:var(--ink); color:var(--paper); }
+  .f-규제 .sumb:hover, .f-규제 .sumb[aria-expanded="true"] { background:var(--orange); color:var(--ink); }
+
+  /* 요약 팝업: 왼쪽 벽에서 물방울이 볼록 솟아 → 끊기고 → 부풀어 출렁이며 멈춤 (12-1장 물방울 움직임) */
+  #pop { position:fixed; inset:0; z-index:20; pointer-events:none; }
+  #pop[hidden] { display:none; }
+  #pop > svg { position:absolute; inset:0; width:100%; height:100%; overflow:visible; filter:drop-shadow(0 14px 20px rgba(16,48,111,.38)); }
+  #pop .body { position:absolute; pointer-events:auto; color:#fff; padding:22px 24px 20px; overflow:auto; opacity:0;
+               scrollbar-width:thin; scrollbar-color:var(--cream) transparent; overscroll-behavior:contain; }
+  #pop .body:focus { outline:none; }
+  #pop .ph { display:flex; align-items:center; gap:8px; font-size:13px; font-weight:700; color:var(--cream); }
+  #pop .x { margin-left:auto; width:32px; height:32px; border:0; border-radius:999px; background:rgba(255,251,243,.16); color:#fff;
+            display:grid; place-items:center; cursor:pointer; flex:none; }
+  #pop .x:hover { background:var(--orange); color:var(--ink); }
+  #pop h3 { margin:12px 0 14px; font-size:20px; font-weight:800; line-height:1.36; letter-spacing:-.025em; word-break:keep-all;
+            overflow-wrap:anywhere; text-wrap:pretty; }
+  #pop ul { margin:0; padding:0; list-style:none; display:grid; gap:10px; }
+  #pop li { position:relative; padding-left:16px; font-size:15px; line-height:1.6; word-break:keep-all; overflow-wrap:anywhere; }
+  #pop li::before { content:""; position:absolute; left:0; top:.6em; width:7px; height:7px; border-radius:50%; background:var(--cream); }
+  #pop dl { margin:0 0 16px; display:grid; grid-template-columns:auto 1fr; gap:5px 14px; font-size:14px; line-height:1.5; }
+  #pop dt { color:var(--cream); font-weight:600; } #pop dd { margin:0; font-weight:800; overflow-wrap:anywhere; }
+  #pop .end { display:flex; align-items:center; gap:12px; margin-top:18px; font-size:12.5px; color:var(--cream); }
+  #pop .end a { flex:none; margin-left:auto; padding:9px 16px; border-radius:999px; background:var(--paper); color:var(--blue);
+                font-size:14px; font-weight:800; }
+  #pop .end a:hover { background:var(--orange); color:var(--ink); }
+
   .empty { text-align:center; padding:48px 0; color:var(--sub); }
   footer { font-size:11.5px; text-align:center; padding:0 0 18px; color:var(--sub); }
   ::-webkit-scrollbar { width:8px; } ::-webkit-scrollbar-track { background:var(--cream); }
@@ -139,6 +179,7 @@
 </header>
 <main id="main"></main>
 <footer id="foot"></footer>
+<div id="pop" role="dialog" aria-label="요약" hidden><svg aria-hidden="true"><path fill="#1E5BD8"/></svg><div class="body" tabindex="-1"></div></div>
 <script>
 const DATA = /*__DATA__*/null;
 // '꼭 볼 것'은 H 글 중에서: 통신·회사 → 정부 보도자료 → 실제 악용 → 리눅스 → CVSS 순, 같으면 점수·최신순
@@ -146,7 +187,7 @@ const WHY_RANK = {"통신 관련":0, "회사 보도자료":0, "정부 보도자�
 const MUST_MAX = 8;
 const LV_NAME = {H:"위험도 1등급(높음)", M:"위험도 2등급(보통)", L:"위험도 3등급(낮음)"};
 const PLAIN_WHY = ["취약점","해킹 사례","국내 규제","해외 규제",""];   // 분류와 같은 말이라 따로 안 적음
-let cat = "전체", reg = "전체", q = "";
+let cat = "전체", reg = "전체", q = "", open = null;
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
 // 'MM-DD HH:MM'(한국시간) → Date
@@ -178,7 +219,7 @@ function nextRun() {   // 예약: 한국시간 08:45, 14:45, 17:45 (실제 시�
 // 모든 수집분을 한 목록으로 (같은 링크는 한 번만)
 const items = [], seenLink = new Set();
 (DATA ? DATA.runs : []).forEach((r, ri) => r.items.forEach(i => {
-  if (seenLink.has(i.link)) return; seenLink.add(i.link);
+  if (!/^https?:\/\//i.test(i.link) || seenLink.has(i.link)) return; seenLink.add(i.link);
   items.push({...i, d: toDate(i.date, r.run_at), latest: ri === 0});
 }));
 
@@ -190,21 +231,24 @@ function pass(i, ignoreCat) {
   return true;
 }
 const tag = lv => lv ? `<span class="lv lv-${lv}" title="${LV_NAME[lv]}" aria-label="${LV_NAME[lv]}">${lv}</span>` : "";
+const wantsSum = i => i.cat === "규제" || i.lv === "H";
+const sumBtn = i => wantsSum(i) ? `<button type="button" class="sumb" data-s="${items.indexOf(i)}" aria-expanded="${open === i}" aria-label="${esc(i.title)} 요약 보기">
+  <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M2 4h12M2 8h12M2 12h7"/></svg>요약</button>` : "";
 function row(i) {
-  return `<a class="row" href="${esc(i.link)}" target="_blank" rel="noopener">
+  return `<div class="row">
     <div class="hm">${hm(i.d)}</div><div>${tag(i.lv)}</div>
-    <div><div class="t">${esc(i.title)}</div>
+    <div><a class="t go" href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a>
       <div class="meta"><span class="cat k-${esc(i.cat)}">${esc(i.cat)}</span>
         ${PLAIN_WHY.includes(i.why || "") ? "" : `<span class="why">${esc(i.why)}</span>`}
         <span>${esc(i.region)} · ${esc(i.source)}</span>
-        ${i.latest ? '<span class="fresh">새 글</span>' : ""}</div></div></a>`;
+        ${i.latest ? '<span class="fresh">새 글</span>' : ""}</div></div>${sumBtn(i)}</div>`;
 }
 function card(i) {
-  return `<a class="card f-${esc(i.cat)}" href="${esc(i.link)}" target="_blank" rel="noopener">
-    <div class="top2">${tag(i.lv)}<span>${esc(i.why || i.cat)}</span></div>
-    <div class="ct">${esc(i.title)}</div>
+  return `<div class="card f-${esc(i.cat)}">
+    <div class="top2">${tag(i.lv)}<span>${esc(i.why || i.cat)}</span>${sumBtn(i)}</div>
+    <a class="ct go" href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a>
     <div class="foot2"><span>${esc(i.cat)} · ${esc(i.region)} · ${esc(i.source)}</span><span>${ago(i.d)}</span>
-      ${i.latest ? '<span class="fresh">새 글</span>' : ""}</div></a>`;
+      ${i.latest ? '<span class="fresh">새 글</span>' : ""}</div></div>`;
 }
 const ARROW = d => `<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
 function wireTrack() {
@@ -262,8 +306,82 @@ function render() {
 document.getElementById("tiles").onclick = e => { const b = e.target.closest("[data-c]"); if (b) { cat = cat === b.dataset.c ? "전체" : b.dataset.c; render(); } };
 document.getElementById("seg").onclick = e => { const b = e.target.closest("[data-r]"); if (b) { reg = b.dataset.r; render(); } };
 document.getElementById("q").oninput = e => { q = e.target.value.trim(); render(); };
+
+// ---- 요약 팝업 ----
+const pop = document.getElementById("pop"), popPath = pop.querySelector("path"), popBody = pop.querySelector(".body");
+let raf = 0;
+const host = window.chrome && chrome.webview && window.SUMMARY_WINDOW;   // 바탕화면 위젯: 창 바깥 왼쪽에 따로 띄움
+function sumData(i) {
+  const s = i.sum || {lines:[], facts:[], lang:"ko"};
+  return {title:i.title, link:i.link, lv:i.lv || "", head:[i.cat, i.source, `${dayLabel(i.d)} ${hm(i.d)}`].join(" · "),
+    facts:s.facts, lines:s.lines.length ? s.lines : [s.facts.length ? "본문 요약은 아직 없습니다. 원문에서 확인해 주세요."
+      : "원문을 자동으로 읽지 못해 요약이 없습니다. 원문 열기로 확인해 주세요."],
+    note: !s.lines.length ? "" : s.lang === "en" ? "영어 원문에서 뽑은 문장" : "원문에서 뽑은 문장"};
+}
+const clamp = x => Math.max(0, Math.min(1, x)), mix = (a, b, t) => a + (b - a) * t;
+const outExpo = t => t >= 1 ? 1 : 1 - Math.pow(2, -10 * t);
+// 볼록한 네모: 네 변이 b 만큼 바깥으로 부푼 둥근 모양 (cx,cy 중심, w×h)
+function blob(cx, cy, w, h, r, b) {
+  const x = cx - w/2, y = cy - h/2, X = x + w, Y = y + h; r = Math.min(r, w/2, h/2); const c = r * .55;
+  const u = c * Math.min(.5, b / Math.max(1, w/2 - r)), v = c * Math.min(.5, b / Math.max(1, h/2 - r));   // 변의 기울기를 모서리가 이어받음
+  return `M${x+r} ${y}Q${cx} ${y-b} ${X-r} ${y}C${X-r+c} ${y+u} ${X-v} ${y+r-c} ${X} ${y+r}Q${X+b} ${cy} ${X} ${Y-r}C${X-v} ${Y-r+c} ${X-r+c} ${Y-u} ${X-r} ${Y}`
+       + `Q${cx} ${Y+b} ${x+r} ${Y}C${x+r-c} ${Y-u} ${x+v} ${Y-r+c} ${x} ${Y-r}Q${x-b} ${cy} ${x} ${y+r}C${x+v} ${y+r-c} ${x+r-c} ${y+u} ${x+r} ${y}Z`;
+}
+// t초의 물방울 모양. wall=솟는 벽 x, dir=나아가는 방향(+1 오른쪽), ay=버튼 높이, box=마지막 카드 자리
+function drop(t, wall, dir, ay, box) {
+  const cx = box.x + box.w/2, cy = box.y + box.h/2, R = 34;
+  const out = outExpo(clamp(t / .42)), x = wall + dir * mix(-R, 96, out);                 // 솟아 나감
+  const g = outExpo(clamp((t - .30) / .55));                                             // 부풂
+  const w1 = Math.max(0, t - .62), wob = t > .62 ? Math.sin(w1 / .75 * 6 * Math.PI) * .035 * Math.pow(1 - clamp(w1 / .75), 2) : 0;  // 3번 출렁
+  const st = 1 + .35 * Math.sin(Math.PI * clamp(t / .36));
+  let p = blob(mix(x, cx, g), mix(ay, cy, g), mix(2*R*st, box.w, g) * (1 + wob), mix(2*R/st, box.h, g) * (1 - wob), mix(R, 38, g), mix(0, 9, g));
+  const cut = clamp(t / .40), neck = 26 * (1 - cut) * (1 - cut);                         // 줄기: 가늘어지다 끊김
+  const base = 46 * (1 - outExpo(clamp((t - .34) / .4)));                                // 벽에 남은 볼록한 자국
+  if (cut < 1) { if (dir * (x - wall) < 20) return p; const m = (wall + x) / 2;
+    p += `M${wall} ${ay-base}Q${wall + dir*14} ${ay-neck} ${m} ${ay-neck}Q${x - dir*18} ${ay-neck} ${x} ${ay-R*.8}L${x} ${ay+R*.8}Q${x - dir*18} ${ay+neck} ${m} ${ay+neck}Q${wall + dir*14} ${ay+neck} ${wall} ${ay+base}Z`;
+  } else if (base > 1) p += `M${wall} ${ay-base}Q${wall + dir*base*.7} ${ay} ${wall} ${ay+base}Z`;
+  return p;
+}
+function openPop(i, btn) {
+  const same = open === i; closePop(); if (same) return;
+  open = i; mark();
+  const d = sumData(i), r = btn.getBoundingClientRect(), ay = r.top + r.height/2;
+  if (host) { chrome.webview.postMessage("summary:" + JSON.stringify({...d, y: ay})); return; }
+  popBody.innerHTML = `<div class="ph">${tag(d.lv)}<span>${esc(d.head)}</span><button type="button" class="x" aria-label="요약 닫기">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M2 2l10 10M12 2L2 12"/></svg></button></div>
+    <h3>${esc(d.title)}</h3>${d.facts.length ? `<dl>${d.facts.map(f => `<dt>${esc(f[0])}</dt><dd>${esc(f[1])}</dd>`).join("")}</dl>` : ""}
+    <ul>${d.lines.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
+    <div class="end"><span>${esc(d.note)}</span><a href="${esc(d.link)}" target="_blank" rel="noopener">원문 열기</a></div>`;
+  pop.hidden = false;
+  const W = innerWidth, H = innerHeight, w = Math.min(400, W - 40);
+  popBody.style.cssText = `width:${w}px;left:20px;top:0;max-height:${H - 48}px;transition:none`;
+  const h = Math.min(popBody.offsetHeight, H - 48), y = Math.max(24, Math.min(H - h - 24, ay - h/2));
+  popBody.style.top = y + "px"; popBody.scrollTop = 0;
+  const box = {x:20, y, w, h}, t0 = performance.now(), calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const step = now => { const t = calm ? 9 : (now - t0) / 1000;
+    popPath.setAttribute("d", drop(t, 0, 1, ay, box));
+    const o = outExpo(clamp((t - .52) / .35)); popBody.style.opacity = o; popBody.style.transform = `translateY(${(1-o)*14}px)`;
+    if (t < 1.45) raf = requestAnimationFrame(step); };
+  raf = requestAnimationFrame(step);
+  setTimeout(() => { if (open === i) { cancelAnimationFrame(raf); step(t0 + 9000); } }, 1500);   // 화면 그리기가 밀려도 마지막 모양은 꼭 보이게
+  popBody.focus({preventScroll:true});
+}
+function closePop(fromHost) {
+  if (!open) return; cancelAnimationFrame(raf);
+  const at = items.indexOf(open); open = null; mark(); pop.hidden = true; popBody.style.opacity = 0;
+  if (host) { if (!fromHost) chrome.webview.postMessage("summary-close"); }
+  else document.querySelector(`[data-s="${at}"]`)?.focus({preventScroll:true});
+}
+const mark = () => document.querySelectorAll(".sumb").forEach(b => b.setAttribute("aria-expanded", items[b.dataset.s] === open));
+if (host) chrome.webview.addEventListener("message", e => { if (e.data === "summary-closed") closePop(true); });
+document.addEventListener("click", e => {
+  const b = e.target.closest(".sumb");
+  if (b) openPop(items[b.dataset.s], b);
+  else if (e.target.closest("#pop .x") || !e.target.closest("#pop")) closePop();   // 닫기 단추나 바깥을 누르면 닫힘
+});
+document.addEventListener("keydown", e => { if (e.key === "Escape") closePop(); });
 render();
-setInterval(() => location.reload(), 10 * 60 * 1000);   // 10분마다 새로 고침
+setInterval(() => { if (!open) location.reload(); }, 10 * 60 * 1000);   // 10분마다 새로 고침 (요약을 읽는 중이면 다음에)
 </script>
 </body>
 </html>
