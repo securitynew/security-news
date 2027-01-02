@@ -1,6 +1,434 @@
 {
- "updated": "2027-01-01 18:29",
+ "updated": "2027-01-02 09:10",
  "runs": [
+  {
+   "run_at": "2027-01-02 09:10",
+   "items": [
+    {
+     "title": "오늘부터 중소·중견 알뜰폰 전파사용료 90% 감면…2029년까지 3년 연장 - 한국미디어창업뉴스",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TcUx4UGlyN1dJNThhYjI2SUx4bks3bWxYVE56YVZ6QTNEdnp3X1B5UkR0RDZTOElVQkkyRWNZM01UTTh4OE14LTFLYmhHZ1g0MnYzS0pXRWs4SzQ3MmRmQy1TM2g5dTlWSTZSadIBcEFVX3lxTE1VUlo3aWxnYU5iQUQ5OHlPSXlBUXhSOVFORENoemlId3BkYlVrS0lMVWhmRURfUV9kLXBySHFOdXpxWDkxMk1xYVBSZU94YUduT3puOGhTWnJUZEhYRHZ3bXl6SEl5Zm54b25wVjJlUHU?oc=5",
+     "source": "구글뉴스(통신)",
+     "region": "국내",
+     "cat": "일반",
+     "score": 1,
+     "lv": "H",
+     "why": "통신 관련",
+     "date": "01-01 16:56",
+     "summary": "오늘부터 중소·중견 알뜰폰 전파사용료 90% 감면…2029년까지 3년 연장 한국미디어창업뉴스",
+     "sum": {
+      "lines": [
+       "중소·중견 알뜰폰 사업자가 내는 전파사용료의 90%를 1일부터 정부가 깎아준다.",
+       "과기정통부 보도자료에 따르면 중소·중견 알뜰폰 업체의 감면 비율은 2024년 100%였다."
+      ],
+      "facts": [],
+      "lang": "ko"
+     }
+    },
+    {
+     "title": "[치명적 10.0] CVE-2026-163802 A vulnerability has been found in D-Link DCS-932L 1.14.04. This impacts the function websK",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-163802",
+     "source": "NVD 치명적 CVE",
+     "region": "해외",
+     "cat": "취약점",
+     "score": 1,
+     "lv": "H",
+     "why": "CVSS 10",
+     "date": "01-01 22:19",
+     "summary": "A vulnerability has been found in D-Link DCS-932L 1.14.04. This impacts the function websKernalParameter of the file /bin/alphapd. Such manipulation of the argument Currenttime leads to os command inj",
+     "sum": {
+      "lines": [
+       "A vulnerability has been found in D-Link DCS-932L 1.14.04. This impacts the function websKernalParameter of the file /bin/alphapd. Such manipulation of the argument Currenttime leads to os…"
+      ],
+      "facts": [
+       [
+        "취약점 번호",
+        "CVE-2026-163802"
+       ],
+       [
+        "CVSS 점수",
+        "10 / 10"
+       ],
+       [
+        "공격 조건",
+        "인터넷으로 공격 가능, 로그인 없이 가능, 사용자가 누르지 않아도 됨"
+       ]
+      ],
+      "lang": "en"
+     }
+    },
+    {
+     "title": "[치명적 9.9] CVE-2026-163799 A security vulnerability has been detected in D-Link DAP-1360 6.08b01/6.15E.UB01. The affe",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-163799",
+     "source": "NVD 치명적 CVE",
+     "region": "해외",
+     "cat": "취약점",
+     "score": 1,
+     "lv": "H",
+     "why": "CVSS 9.9",
+     "date": "01-01 21:18",
+     "summary": "A security vulnerability has been detected in D-Link DAP-1360 6.08b01/6.15E.UB01. The affected element is the function UPGCGI_WebShell of the file /cgi-bin/webupg. The manipulation of the argument cmd",
+     "sum": {
+      "lines": [
+       "A security vulnerability has been detected in D-Link DAP-1360 6.08b01/6.15E.UB01. The affected element is the function UPGCGI_WebShell of the file /cgi-bin/webupg. The manipulation of the…"
+      ],
+      "facts": [
+       [
+        "취약점 번호",
+        "CVE-2026-163799"
+       ],
+       [
+        "CVSS 점수",
+        "9.9 / 10"
+       ],
+       [
+        "공격 조건",
+        "인터넷으로 공격 가능, 사용자가 누르지 않아도 됨"
+       ]
+      ],
+      "lang": "en"
+     }
+    },
+    {
+     "title": "연세대 420.86GB 탈취 주장한 옵소프트, 다크웹 게시물 ‘공개’ 상태로 변경",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210655",
+     "source": "데일리시큐",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "01-01 20:00",
+     "summary": "연세대학교 내부 데이터를 탈취했다고 주장한 랜섬웨어 조직 옵소프트(OBSOFT)의 다크웹 게시물이 지난 12월 30일 공개 예고 상태에서 공개(Published) 상태로 변경된 것으로 파악됐다. 다만 공격 조직이 탈취했다고 주장한 420.86GB 규모의 데이터 전체가 실제 공개됐는지는 확인되지 않았다.■ 다크웹 게시물 상태 변경…파일 수 7,000개 이상 "
+    },
+    {
+     "title": "메디씨앤씨, 메디칼데포 회원정보 유출···휴면회원 비번·생년월일·근무처 포함 - 내외경제TV",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04Z0hqT09pMldGaE9NZ2VObEZwSnhTUGVobXJLUFRORkw4UjZua2ZHN19LaXY4OEtDV1M5OVA5SXA1R0c5NVM4RVl0LWpUQUh6dFhBc0NucXQtYUNaWGYtN2k0aXAxVzh6TWx3?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "01-01 23:39",
+     "summary": "메디씨앤씨, 메디칼데포 회원정보 유출···휴면회원 비번·생년월일·근무처 포함 내외경제TV"
+    },
+    {
+     "title": "볼보자동차코리아, 딜러관리시스템 해킹…고객 개인정보 유출 우려 - 데일리환경",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GdC1EYlB0QXc1VGpZdVVJU2lQSThTbGgteGtoSEUxOU9VSnJXeXhLNmFYZjFpVkRyQWFFQmRGWkExbjAtY3FiY2JJeDJIWUhoNzAxbDhNMEVCQWZXMlZyNDJjUQ?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 2,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "01-01 20:58",
+     "summary": "볼보자동차코리아, 딜러관리시스템 해킹…고객 개인정보 유출 우려 데일리환경"
+    },
+    {
+     "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+     "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+     "source": "The Hacker News",
+     "region": "해외",
+     "cat": "취약점",
+     "score": 2,
+     "lv": "M",
+     "why": "취약점",
+     "date": "01-01 20:30",
+     "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical p"
+    },
+    {
+     "title": "[금융이 멈추면 ㊤] 4대 은행 모두 해킹 피해…금융권 AI 해킹 대응의 한계는? - 디지털데일리",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zUEVIWFVRaUZxOEdtN3FFZVVFMzZELWJmb3g4eGJQcldlSVR6V3JITGRyMVpJV2hrdW1ZOWFQaUh0Z25EMXV0MHI3NjZfNGtDc0x0b0RxWW9jQm9WU3BZamhB?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 1,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "01-02 06:59",
+     "summary": "[금융이 멈추면 ㊤] 4대 은행 모두 해킹 피해…금융권 AI 해킹 대응의 한계는? 디지털데일리"
+    },
+    {
+     "title": "“AI로 취약점 발견 쉬워져…보안시장 승부처는 '조치·복구'” - 전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA0OTY5QnZlb2lxWGswZ1N6V2h2Zk5qUW9ZcmJkQUJTMWJ0dWlMS0VqYlNsbUF0TXNYTUV6TkllY3JpMS1qODlVbEd1dHNKUQ?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "취약점",
+     "score": 0,
+     "lv": "M",
+     "why": "취약점",
+     "date": "01-02 08:50",
+     "summary": "“AI로 취약점 발견 쉬워져…보안시장 승부처는 '조치·복구'” 전자신문"
+    },
+    {
+     "title": "'1인 군단' AI 해킹 시대…'자율형 공격' 공포 덮친다[사이버 보안 비상①] - 뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6MzNsa29fNTZtdlNpa21MN0tDcUdHMmE0V1VpRlJUSFhrMktBM21BTnJ4OUMtMGxGcGEtcE9HNFZlRWl3MjdrYWhDaTNKM3FHcjIzLWpSZUlkZzZubXFDT9IBeEFVX3lxTE9SLXpicnRGa2VJM05ncEIyS1BqaHByN2hyeWlPOGhSemlWSk1OdW9tMW1YcktXbjMtMjE5c3NtYU9IY0h1RG5pa1RlY1d1d29NQ09kWDZzaVV6U1pTMmFRTFJUZVVHeFpYMWhFMTFiU3lMSjZ1cnBkNA?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "01-02 06:00",
+     "summary": "'1인 군단' AI 해킹 시대…'자율형 공격' 공포 덮친다[사이버 보안 비상①] 뉴시스"
+    },
+    {
+     "title": "AI 해킹엔 AI 방패…정부 보안 AI 1월 조기 투입 - 코인리더스",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0tVjZfcjQybEp0UlplZTlMN1V2Z0hQX3JtblNMZGFLMDVxVldZVGRfVXNlNWVmVGZKQ1haUTJfMi1ZaWp5N1VIaEFB?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "01-02 08:31",
+     "summary": "AI 해킹엔 AI 방패…정부 보안 AI 1월 조기 투입 코인리더스"
+    },
+    {
+     "title": "아이폰마저 해킹 위험…바로 업데이트하세요 - 매일경제",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE15OTU1R3BPUnU5R2VPemRCX3EwTDd0SXdFWE5qOFE1cU5SN1hUZDBrNDVEUWNGRWxSWFJjWHBmUHRPMFh2Nnc?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "01-01 16:40",
+     "summary": "아이폰마저 해킹 위험…바로 업데이트하세요 매일경제"
+    },
+    {
+     "title": "캐나다 | 연방정부 경고 하루 만에 앨버타주정부 해킹 당해 - 밴쿠버 중앙일보",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9sY3RrS1BNUmktcjNxZXVKTlhMMWloUWl5MjlXd1gzSmtGM2V2Mi1hVHZFQTM1SFg1bUN0cGs4VmMwdUY1em5GWDFLbGRTeTZnTzI4cUFKYjZYWmNOWF9nUVl0X0Q0MDZaVE43RDlfdTdqRXFndkRN?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "01-01 18:35",
+     "summary": "캐나다 | 연방정부 경고 하루 만에 앨버타주정부 해킹 당해 밴쿠버 중앙일보"
+    },
+    {
+     "title": "점점 커지는 AI해킹 위협…미국 5개주서 비상사태 선포 - 연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnVnhZeXM1el9LbnZkdEFsdjIyZGV2d2xWZDVBREJ1Y3N3VEFXNlQ2TmIwTlFMNzFUV0R4U183NTQ5ZGdTZlJlRi1TcEdDcHZWZXNteWZvcHEzSlpITDQxetIBYEFVX3lxTFBnVnhZeXM1el9LbnZkdEFsdjIyZGV2d2xWZDVBREJ1Y3N3VEFXNlQ2TmIwTlFMNzFUV0R4U183NTQ5ZGdTZlJlRi1TcEdDcHZWZXNteWZvcHEzSlpITDQxeg?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "01-02 03:28",
+     "summary": "점점 커지는 AI해킹 위협…미국 5개주서 비상사태 선포 연합뉴스"
+    },
+    {
+     "title": "AI 에이전트가 해킹하는 시대, 기업은 무엇을 준비해야 하는가 [린 AI 리포트] - 매일경제",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwbXRUOXYwdXpSanpGT2Njb3hPaEo0LXlMZ0dTQ05oWG1vSmdENHdDVzNNZ0pzaFNVY3VocE5Cb2dTWTZNekxuM2d2bE52WWV3cVVncA?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "01-02 07:00",
+     "summary": "AI 에이전트가 해킹하는 시대, 기업은 무엇을 준비해야 하는가 [린 AI 리포트] 매일경제"
+    },
+    {
+     "title": "AI 활용 해킹 확산에 미국 5개 주 ‘사이버 비상사태’ 선포 - 매일경제",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xb1RrZUpzUW5WN3RyUDJfM3VFZDBQQmpXU3VEdlZUaldCUmlORERicVpVQUF1RkQtaVRhTGMzU0Z1c0d4TVlDYU5oNlV5eDF1Rnc?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "01-02 06:50",
+     "summary": "AI 활용 해킹 확산에 미국 5개 주 ‘사이버 비상사태’ 선포 매일경제"
+    },
+    {
+     "title": "AI 해킹에 대비한 나의 비상계획 [PADO] - 머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaR2ZwUGN6M3dueHBqbmVOcFpqNDFzTVVVcTFMWUMzWVAxSmdMM0ZUNEViVFgxUXoxQTM2b2Z6cWZJRGhwMzRtM0pMeTRpWU9ZQTdUS3lKOEtMcWNJY2hpQnhvVnV4TThM0gFuQVVfeXFMTWhMR1FoYmhJYklSalNJemFjRHBhMGp1ZUZzazhhOW1PZ183ZXY1dEtRcEl1djIxQWtJVHJiTllsZVBZS1BFckQ1Z2JySFF6bm9FNnVaaDhaYkJmVnA0OWk1eEIxeWV3UG04bkhVLWc?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "01-02 06:00",
+     "summary": "AI 해킹에 대비한 나의 비상계획 [PADO] 머니투데이"
+    },
+    {
+     "title": "릴레이 해킹, 단일 출금 키 노출로 인한 $10.9M 손실… 원인 보니 (ETH, Relay, Vadim, 7월) - 민심뉴스",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9OMXhmaGc5Tk4tZ19iNVZySHNNUDVZZnNjbFJpalcxRzhLWmtJX2NaV3hhRU5MWnMxc2R5UXVhVTQtVHF3c3FuRS16Mjd6UHYwSm55RWNOWHhnTHVOOFVmclc3VmE0eFViVjkwT2hB?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "사고",
+     "score": 0,
+     "lv": "M",
+     "why": "해킹 사례",
+     "date": "01-02 00:18",
+     "summary": "릴레이 해킹, 단일 출금 키 노출로 인한 $10.9M 손실… 원인 보니 (ETH, Relay, Vadim, 7월) 민심뉴스"
+    },
+    {
+     "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+     "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+     "source": "BleepingComputer",
+     "region": "해외",
+     "cat": "취약점",
+     "score": 0,
+     "lv": "M",
+     "why": "취약점",
+     "date": "01-01 22:31",
+     "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]"
+    },
+    {
+     "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+     "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+     "source": "The Hacker News",
+     "region": "해외",
+     "cat": "취약점",
+     "score": 0,
+     "lv": "M",
+     "why": "취약점",
+     "date": "01-01 20:20",
+     "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo a"
+    },
+    {
+     "title": "[2027 보안리더] 이원태 \"보안 부채 민낯...대한민국 사이버보안 리셋해야\" - 지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81S1RQNVZrMTA1OUN0aFJDeEIxRUEyR0hVTXFTa0ZsS1ZxaVMwRjJMeFowR3QwLS1ydW1kRS1PaTdFcEZUNkFsQUJvWEZYTjBXM1ZIRzBB?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "01-01 21:50",
+     "summary": "[2027 보안리더] 이원태 \"보안 부채 민낯...대한민국 사이버보안 리셋해야\" 지디넷코리아"
+    },
+    {
+     "title": "[AI와 휴먼 공존시대-증권㊤] 풀린 규제만큼 무거워진 책임…AI·보안·지배구조의 '통제권'을 둘러싼 전쟁 - 포인트데일리",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uMnp5dUhTT0o3bFRHYjRXOHc5RWhESk1Ic3RyZGxOdmh1V2pTMGhKVVFQM0lOdnhHQkF2SHdhSmNhM0p4aTlWZm10allNdnlHOF9yLW5YbzdiaUpUVTlBVWhtVW9YMlBYc1Z2aWZwNmrSAXRBVV95cUxQMjhXQUJtSnpzUFZQa0dkNk5DeE1pay0ycDAxUGJJMXE2UjA0NUpwRG45S3c1WXRTeGhDTl9OYnRJSHFiZFhqS3FJR0xFVi1KZ3lLVG40dzBiV01LNWVSTlhDQ0ZCLWpBYUJNSkxKam80em1yNg?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "01-02 06:00",
+     "summary": "[AI와 휴먼 공존시대-증권㊤] 풀린 규제만큼 무거워진 책임…AI·보안·지배구조의 '통제권'을 둘러싼 전쟁 포인트데일리"
+    },
+    {
+     "title": "다른 분야를 공부하는 남학생이 마이크로소프트로부터 6억 VND가 넘는 포상금을 받았습니다. - Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbktUQU1HajdaUW1mSEFxaC1MeEIyOTZlVUR0R2psYm56Zm5wOFBfM21MQ3BJLWdIWFktaGRpYXVTS1F3bUo1VlBESjNpby1HdENteXhXUXlKZkVxLWFOeUhSTGUtbDQ0bGN6a1lvNDRWVWFoWmxoNGkzVTRiUWl4cEJmQThLVjhnN3FYZjBPLWVtTm9IdF8tZw?oc=5",
+     "source": "구글뉴스",
+     "region": "국내",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "01-02 08:49",
+     "summary": "다른 분야를 공부하는 남학생이 마이크로소프트로부터 6억 VND가 넘는 포상금을 받았습니다. Vietnam.vn"
+    },
+    {
+     "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+     "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+     "source": "The Hacker News",
+     "region": "해외",
+     "cat": "일반",
+     "score": 0,
+     "lv": "",
+     "why": "",
+     "date": "01-01 19:32",
+     "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module fro"
+    }
+   ],
+   "status": [
+    {
+     "name": "보안뉴스",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "데일리시큐",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "KISA 보도자료",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "KISA 공지",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "구글뉴스",
+     "ok": true,
+     "count": 32
+    },
+    {
+     "name": "보호나라 보안공지",
+     "ok": true,
+     "count": 15
+    },
+    {
+     "name": "과기정통부",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "개인정보위",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "방미통위",
+     "ok": true,
+     "count": 20
+    },
+    {
+     "name": "LG유플러스 보도자료",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "구글뉴스(통신)",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "name": "CISA KEV",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "name": "NVD 치명적 CVE",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "name": "CISA 권고(메일)",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "name": "BleepingComputer",
+     "ok": true,
+     "count": 15
+    },
+    {
+     "name": "The Hacker News",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "name": "SecurityWeek",
+     "ok": true,
+     "count": 10
+    }
+   ]
+  },
   {
    "run_at": "2027-01-01 18:29",
    "items": [
@@ -47,7 +475,7 @@
      "why": "통신 관련",
      "date": "01-01 16:10",
      "summary": "통신비 줄이는 법: 알뜰폰·선택약정·결합 할인 비교 데일리바이트",
-     "sum_try": 1
+     "sum_try": 2
     },
     {
      "title": "서울대 구글 메일도 뚫렸다... 유지보수 업체 침해로 전체 사용자 목록 유출",
@@ -15142,510 +15570,6 @@
      "name": "구글뉴스(통신)",
      "ok": true,
      "count": 3
-    },
-    {
-     "name": "CISA KEV",
-     "ok": true,
-     "count": 0
-    },
-    {
-     "name": "NVD 치명적 CVE",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "CISA 권고(메일)",
-     "ok": true,
-     "count": 0
-    },
-    {
-     "name": "BleepingComputer",
-     "ok": true,
-     "count": 15
-    },
-    {
-     "name": "The Hacker News",
-     "ok": true,
-     "count": 50
-    },
-    {
-     "name": "SecurityWeek",
-     "ok": true,
-     "count": 10
-    }
-   ]
-  },
-  {
-   "run_at": "2026-12-26 09:09",
-   "items": [
-    {
-     "title": "알뜰폰 사용자도 인터넷 결합할인 받을 수 있을까… 기가요, SK·KT·LG 인터넷가입 조건과 통신비 절약 방법 분석 - 유스연합",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRTk5aRXBIajlUYlBCY044eGdPclJVamg3VjJQeGV2ZHF6THNDbzhlQXNoRjdlUU5oODNEYUxWRkJuZFJDakJIT0VIVFhuNk1sbGpz?oc=5",
-     "source": "구글뉴스(통신)",
-     "region": "국내",
-     "cat": "일반",
-     "score": 1,
-     "lv": "H",
-     "why": "통신 관련",
-     "date": "12-25 09:10",
-     "summary": "알뜰폰 사용자도 인터넷 결합할인 받을 수 있을까… 기가요, SK·KT·LG 인터넷가입 조건과 통신비 절약 방법 분석 유스연합",
-     "sum": {
-      "lines": [
-       "알뜰폰을 이용하면서 가정용 초고속인터넷과 IPTV 가입을 알아보는 소비자라면 기존 휴대폰을 유지하면서 인터넷 결합할인을 받을 수 있는지 확인할 필요가 있다.",
-       "이번 기사에서는 기가요 알뜰폰 인터넷 결합할인 및 통신사별 가입 안내자료를 바탕으로 SK브로드밴드, KT, LG유플러스의 알뜰폰 결합상품과 소비자의 장기적인 통신비 절약 방법을 살펴봤다."
-      ],
-      "facts": [],
-      "lang": "ko"
-     }
-    },
-    {
-     "title": "LG유플러스가 8206억 들인 LG헬로비전, 지분 시가 611억…김지훈號 ‘AX’로 살릴까 - 뉴스필드",
-     "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQRFk0WTdpX2RXR1JCT3hWOGNBcjZiNmtWYUxtTk1PaFV1czVtejNFd3FwVndPMFdLb0V1RUt5VEx3NnpQT0FJa3c4MUJmaGtwZk84YlJJN1BQdHdlRzMxaEx6ZGF1WGZOMVdvVGs3VlFTRE9nTmxjXzZoMFM4VUtteGI0SU5FNUZoQmlnaEhhQ3U2aXBHbnVWZldYSVdvdTAtcVYyalRvLWZ0dkNyTlpkYkNnRV9VdjlHV1dvUDVsNG96MDdkWWo2ZXJqVm9ERExiMzEyR1ZFQW9oRW1uVWdWR0JxU19HaFl2UFUwVXRuOTkxMXI1am5yTGptb1F5U2Q1SjcyaFdCSWRTczh6eHVzY0FpNk9LcTJMQVBMbEs0Nm5NanM0bjhaeGR1TUxZWms4cHhINHZ3?oc=5",
-     "source": "구글뉴스(통신)",
-     "region": "국내",
-     "cat": "일반",
-     "score": 1,
-     "lv": "H",
-     "why": "통신 관련",
-     "date": "12-25 22:59",
-     "summary": "LG유플러스가 8206억 들인 LG헬로비전, 지분 시가 611억…김지훈號 ‘AX’로 살릴까 뉴스필드",
-     "sum": {
-      "lines": [
-       "LG유플러스가 8206억원을 들여 확보한 LG헬로비전 지분의 시장가치가 611억원 수준으로 떨어졌다.",
-       "25일 금융감독원 전자공시시스템에 따르면 LG유플러스가 보유한 LG헬로비전 지분 58.61%의 취득원가는 8206억원이다."
-      ],
-      "facts": [],
-      "lang": "ko"
-     }
-    },
-    {
-     "title": "[치명적 9.1] CVE-2026-159629 The ccsds CFDP module 0.4.0 through 1.0.8 contains a path traversal vulnerability in Files",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159629",
-     "source": "NVD 치명적 CVE",
-     "region": "해외",
-     "cat": "취약점",
-     "score": 1,
-     "lv": "H",
-     "why": "CVSS 9.1",
-     "date": "12-25 03:18",
-     "summary": "The ccsds CFDP module 0.4.0 through 1.0.8 contains a path traversal vulnerability in FilesystemBasedFilestore.constructTarget() that allows unauthenticated remote CFDP entities to escape the filestore",
-     "sum": {
-      "lines": [
-       "The ccsds CFDP module 0.4.0 through 1.0.8 contains a path traversal vulnerability in FilesystemBasedFilestore.constructTarget() that allows unauthenticated remote CFDP entities to escape…"
-      ],
-      "facts": [
-       [
-        "취약점 번호",
-        "CVE-2026-159629"
-       ],
-       [
-        "CVSS 점수",
-        "9.1 / 10"
-       ]
-      ],
-      "lang": "en"
-     }
-    },
-    {
-     "title": "[위험 높음 8.8] CVE-2026-159635 PGYER CodeFever before commit 2c86ec4 contains an OS command injection vulnerability in Gi",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159635",
-     "source": "NVD 치명적 CVE",
-     "region": "해외",
-     "cat": "취약점",
-     "score": 1,
-     "lv": "H",
-     "why": "CVSS 8.8",
-     "date": "12-25 03:18",
-     "summary": "PGYER CodeFever before commit 2c86ec4 contains an OS command injection vulnerability in GitCommand::showTagCommit() that allows authenticated users with push permission to execute commands via unquote",
-     "sum": {
-      "lines": [
-       "PGYER CodeFever before commit 2c86ec4 contains an OS command injection vulnerability in GitCommand::showTagCommit() that allows authenticated users with push permission to execute commands…"
-      ],
-      "facts": [
-       [
-        "취약점 번호",
-        "CVE-2026-159635"
-       ],
-       [
-        "CVSS 점수",
-        "8.8 / 10"
-       ]
-      ],
-      "lang": "en"
-     }
-    },
-    {
-     "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-     "source": "The Hacker News",
-     "region": "해외",
-     "cat": "취약점",
-     "score": 0,
-     "lv": "H",
-     "why": "실제 악용",
-     "date": "12-26 02:19",
-     "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the ",
-     "sum": {
-      "lines": [
-       "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.",
-       "It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected."
-      ],
-      "facts": [],
-      "lang": "en"
-     }
-    },
-    {
-     "title": "네이버클라우드 공공기관용 서비스 해킹... 일부 고객사 관리자 정보 유출",
-     "link": "https://www.boannews.com/news/articleView.html?idxno=148245",
-     "source": "보안뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 3,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-25 22:41",
-     "summary": "국내 대표 클라우드 서비스 제공사(CSP)인 네이버클라우드의 공공기관용 클라우드 서비스에서 외부 침해사고가 발생해 일부 고객사의 관리자 정보가 유출된 것으로 확인됐다.최근 NHN클라우드에서도 침해사고가 발생한 데 이어 주요 클라우드 사업자가 잇따라 해킹 공격의 표적이 되면서 공공·민간 전반의 클라우드 공급망 보안에 대한 우려가 커지고 있다.네이버클라우드 측"
-    },
-    {
-     "title": "네이버클라우드 해킹, 관리자 정보 유출…NHN클라우드 이어 보안 비상 - 톱스타뉴스",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJbkJXYkZJQ3BEN1lHbzFkc3FvTWFQRUtIZzNwVENIVkRoTktuM2hkVzRhUXdkOTJJdkRwT2t2aE5XZjllemxVTjB2MTFwMDBtQVRqdDdBb3U5cW93bTVzRWUwRjV3UHZjaG1oNExtWVFVUQ?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 3,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-25 23:31",
-     "summary": "네이버클라우드 해킹, 관리자 정보 유출…NHN클라우드 이어 보안 비상 톱스타뉴스"
-    },
-    {
-     "title": "[기자수첩] 우리은행 전산망 뚫려…직원 1만 3437명 정보 유출 - 센머니",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42Zk01NjRaNWlWUlBLWk5Ub1B5RDRRLTRkbFhFYkpVamRERElnbTg4eFhRMHJ4Xzh4UC1kd3FITkNraWxjVG1Xb0hRdi1uamxrTmhtQk0xV2NkUlM4SmtmaE9zQ0NrcHQ0WkFGRQ?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 3,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-25 22:45",
-     "summary": "[기자수첩] 우리은행 전산망 뚫려…직원 1만 3437명 정보 유출 센머니"
-    },
-    {
-     "title": "하이로컬, 개인정보 유출···백업 파일 내려받고 일부 회원 정보 조회 - 글로벌E",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5eDVWUjNrOE9UaDVoeWhfQWxIUnJqc0pNd2lEYlBBYTNldHppWUxCUTRibk91eDJjY1pNVVMzTXdkaDl2WXNPUFdfYW9UdE1uazJuX2lXWjg3cmVjQWdNcjVDQm9CVllLRHo40gFvQVVfeXFMTTExSXBIWXRFRFdpa0tqcVl6VHRPY1NCVXdkdk9sLXkzaFFlTzZtcUFRcWFINW9Ua3hrbTB0eFVLTWZhbE9iSHVqajlGXzVUMDZRVXpsZEZqOW1EUU9pdzRxQXRkQmg2ZWVaQ0FjSGRB?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 2,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-26 08:49",
-     "summary": "하이로컬, 개인정보 유출···백업 파일 내려받고 일부 회원 정보 조회 글로벌E"
-    },
-    {
-     "title": "코인베이스, 8,460만 달러 유출 사건 이후 크리스마스 당일 해킹 사실 확인 - Bitcoin News",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdWZkTTFsTWpXZk5FYjBBT0ZNVjhQN0pBRnRtTjNfeTBTTXBKYUhsdnpXeEc1YjNrSEUxRHczc2VZdDdnN2p6YVlEMHhsY3ZpenJmd1FNTEREelk0VlI2SHdrYkVCYUVWdmdiV1NuTGlaVGdnRzJWRVpCZjlCOEVGNklTOEw2TkNXOTlNdFhXMGFlUFpfSTdZNzN2Y3dySVZUdlU5dDExVjl4N3YzNEItbUpjdjZRc01Takg4X05tSUtHQQ?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 2,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-26 06:53",
-     "summary": "코인베이스, 8,460만 달러 유출 사건 이후 크리스마스 당일 해킹 사실 확인 Bitcoin News"
-    },
-    {
-     "title": "코인베이스, 약 8천만 달러 자산 유출 사고 발생...고객 자산은 안전 (BTC, 코인베이스, 해킹, 유출) - 민심뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DRFluQTl1OV9XTWMwemtZLXR2QlBnU2xwejhQaUFOZUU4dDhqU3VkLXc4cVpnR25ZU2VpdzBoSkc3Vy1CcGVVSjRTcGlDQ3VvUno4RTA5UHFsX0p2bHE0V1JjcW9Ud0pEd0M2bTJB?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 2,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-25 21:52",
-     "summary": "코인베이스, 약 8천만 달러 자산 유출 사고 발생...고객 자산은 안전 (BTC, 코인베이스, 해킹, 유출) 민심뉴스"
-    },
-    {
-     "title": "시피(Sifi) 해킹, 23만 달러 유출… 무제한 승인 지갑 노려졌다 - 민심뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JVHRoZ1ZPZ0VkY1FPX0pkR05uMXI4QTR0UjVFWmE1ZkROQ0tRdjgzeGloeVNsMWNUUkNKN25MRHdodnRXRW5DTGdwWC0zeWl0aTg3WDRVYjI3eDRBczhFZU1BWldITTlkTnFKeXhB?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 2,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-25 23:58",
-     "summary": "시피(Sifi) 해킹, 23만 달러 유출… 무제한 승인 지갑 노려졌다 민심뉴스"
-    },
-    {
-     "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-     "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-     "source": "The Hacker News",
-     "region": "해외",
-     "cat": "취약점",
-     "score": 2,
-     "lv": "M",
-     "why": "취약점",
-     "date": "12-26 00:53",
-     "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management "
-    },
-    {
-     "title": "캐나다 전역 현금 인출 급증… 캄보디아 은행들 사이버 공격에 몸살 (BTC, AI, 해킹, 현금 부족) - 민심뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtakdvXy1QOTVFaHR0eGdKNjJHZmd0R2IzZU4tOXA0UHp2Zm1YXzhGOVgxU1BEUHI2Tkxjbk5mWEdQR1dzc1RtR01hTEFlTVVkTkRqd21ZMEpOMXhqcG1GZ25VanFOeVYxZWRXeVNB?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 1,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-25 14:39",
-     "summary": "캐나다 전역 현금 인출 급증… 캄보디아 은행들 사이버 공격에 몸살 (BTC, AI, 해킹, 현금 부족) 민심뉴스"
-    },
-    {
-     "title": "관세청도 뚫렸다…정부기관 개인정보 보호망 비상 - 법치뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0WmQ0UVM3V2R5YWR6RVZsV0NqelhFa0VYVzk4VjhJTTUzX2pYOFNNMllHY1FPQkNFQjE0NjFvbFNyaUc5M0FuTm1VNGdBd01VNU5sVGh0c0Z1M3NFcXV5NndlMTPSAWhBVV95cUxQMFg2S1ZfcjlLTnJCTVE5OWtuZ3lMZHJ4ejVnUTF2OGdfRmNXeFB0QXVNMFhGd3VNbDlKNjVJUGUxS3h0ZVBBM1F6T2xjVjBxR3k0RzhYMmFtN1h4c2U4QW5YY096dndXcw?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 0,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-25 18:25",
-     "summary": "관세청도 뚫렸다…정부기관 개인정보 보호망 비상 법치뉴스"
-    },
-    {
-     "title": "캐나다 | BC페리 앱 예약 전격 중단... 보안 취약점 발견 - 밴쿠버 중앙일보",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HWVQzaVRPcU5oRi1NdEt2OXFSN280c21BbEx4emZHS2daemFfbXhtb1FaaHRqelZIaEZHbzFLeW1BMzJtdmhVS3FHZUZsUzJ1YVoySW9yb1lFVzZhQTJtazczSmF4bC02VXp3VEtjT2NYVTJXeno4?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "취약점",
-     "score": 0,
-     "lv": "M",
-     "why": "취약점",
-     "date": "12-26 00:00",
-     "summary": "캐나다 | BC페리 앱 예약 전격 중단... 보안 취약점 발견 밴쿠버 중앙일보"
-    },
-    {
-     "title": "국가안보실, 연말연시 해킹 감시 상향…KISA 대응태세 점검 - 재경일보",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3dXNGM2JEWnJNeHh2TzZxdmlUNE1DdjJGQmZhZXEtZjFVdF9WNERPQ3BMVnBPUDctRHJhMUEtZ0kwZF9YazktdU5BRQ?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 0,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-25 19:47",
-     "summary": "국가안보실, 연말연시 해킹 감시 상향…KISA 대응태세 점검 재경일보"
-    },
-    {
-     "title": "연쇄 해킹에 성장 기회 맞은 K보안...내수 한계 넘을까 - MTN 머니투데이방송",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TaDY3a3ZEN3B1UGFsT0VjeTUxa1NuMURady1KaEd1QW5wNnVjNmMzWjQ4a2l2dmFMRXlzVUJ2Z0ZGVjR4Sm4xMlFma1BEc2VoTklNZ09Jd3dJTmhyMTM4?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 0,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-26 09:00",
-     "summary": "연쇄 해킹에 성장 기회 맞은 K보안...내수 한계 넘을까 MTN 머니투데이방송"
-    },
-    {
-     "title": "바이낸스 월렛, 100만달러 규모 이용자 보호 프로그램 출시…브리지 해킹 피해 보전 - 블루밍비트",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xQXd3UmFNSmVBbWs4UXRRQXFORG90S194N01VWXkyNkJPOW8zQjFzZ1BrSGFCNmR4MWJ3S01lRUNISFZiRVZrOWp5V1RLSnlC?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 0,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-26 05:21",
-     "summary": "바이낸스 월렛, 100만달러 규모 이용자 보호 프로그램 출시…브리지 해킹 피해 보전 블루밍비트"
-    },
-    {
-     "title": "NemesIIS 취약점의 위협과 인공지능 시대의 사이버 보안 경쟁. - Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZm1XZTRGcWJ0OTk4Nk1qRHVrZXVfMm1RU25qZ3JOblZoUk4ySzYtVlJXNWRtT0d4UldnV2M0dVR0SzVFUkljRnhUd05Senl3VjdfUXY0bkpkYXFRNlV6RkdPdXhlT1FCbGNEbjh3OTN0QmowOEF1NTNsbXBMQ0puUEJFSi0wR01wSlZiX3RjVHY?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "취약점",
-     "score": 0,
-     "lv": "M",
-     "why": "취약점",
-     "date": "12-25 20:39",
-     "summary": "NemesIIS 취약점의 위협과 인공지능 시대의 사이버 보안 경쟁. Vietnam.vn"
-    },
-    {
-     "title": "프랑스 정부 포털에 대한 사이버 공격 이후, 온라인 벌금 납부 서비스가 중단되었습니다. - Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ0lEb2tnS3p5RkRneTF2WlpUVzB1LVd1dFFYSGhrZTNOVzI1ZFR6aFVVc0pqaFhHbUx5SUUwY3MxX3RpUnhxd0hfdTM4ZDQzVlVGMnJqc1RvdlpwMG0xdndXRTBsdzFnTmk4c0FCcTJXSFM4bmdWRXBUVFA4T2FST3ZySnZ5UmExTVJ5SG10Sm9YRnpRODFzQnRHZ2NCUzVGWlJhSzBKYmlPR281TjJFS0dIQUZvQ2NiZGh2LUI1c1lMTjlt?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 0,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-25 20:19",
-     "summary": "프랑스 정부 포털에 대한 사이버 공격 이후, 온라인 벌금 납부 서비스가 중단되었습니다. Vietnam.vn"
-    },
-    {
-     "title": "플래이온, 해킹 사건 후 메인넷 복구 및 업그레이드 완료 (LAT, 해킹, 보안, 업그레이드) - 민심뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NT1lnX0VGVVdsRGMtSEpKYmEtbGxUN1lyUy1YUk9aWEt6T3JQMFoyQ29NNlN4THlVNS0wRDFxcTdKSFhUNmRXbWtuRGtfUU84a05QNkhmUDZrRzhkRTE0YXRUTFlSY3d4b2xKSkJR?oc=5",
-     "source": "구글뉴스",
-     "region": "국내",
-     "cat": "사고",
-     "score": 0,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-25 23:45",
-     "summary": "플래이온, 해킹 사건 후 메인넷 복구 및 업그레이드 완료 (LAT, 해킹, 보안, 업그레이드) 민심뉴스"
-    },
-    {
-     "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-     "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-     "source": "The Hacker News",
-     "region": "해외",
-     "cat": "사고",
-     "score": 0,
-     "lv": "M",
-     "why": "해킹 사례",
-     "date": "12-26 03:28",
-     "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target Wo"
-    },
-    {
-     "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-     "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-     "source": "The Hacker News",
-     "region": "해외",
-     "cat": "취약점",
-     "score": 0,
-     "lv": "M",
-     "why": "취약점",
-     "date": "12-25 18:15",
-     "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result,"
-    },
-    {
-     "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-     "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-     "source": "SecurityWeek",
-     "region": "해외",
-     "cat": "취약점",
-     "score": 0,
-     "lv": "M",
-     "why": "취약점",
-     "date": "12-25 21:33",
-     "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Qua"
-    },
-    {
-     "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-     "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-     "source": "The Hacker News",
-     "region": "해외",
-     "cat": "규제",
-     "score": 0,
-     "lv": "L",
-     "why": "해외 규제",
-     "date": "12-26 07:10",
-     "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. T",
-     "sum": {
-      "lines": [
-       "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.",
-       "Operation HAECHI-V, which was announced in December 2024, led to the arrest of more than 5,500 suspects involved in financial crimes and the seizure of more than $400 million in virtual assets and…"
-      ],
-      "facts": [],
-      "lang": "en"
-     }
-    },
-    {
-     "title": "결제 버튼 누르면 카드 정보 빼돌려... 디지서트 장바구니에 탈취 코드 심겨",
-     "link": "https://www.boannews.com/news/articleView.html?idxno=148213",
-     "source": "보안뉴스",
-     "region": "국내",
-     "cat": "일반",
-     "score": 1,
-     "lv": "",
-     "why": "",
-     "date": "12-25 22:40",
-     "summary": "카드 탈취 조직 ‘퀵페치(QuickFetch)’가 인증서 발급 업체 디지서트(DigiCert)의 온라인 장바구니에 카드 정보를 빼돌리는 코드를 심었다. 전자상거래 보안 기업 샌섹(Sansec)은 22일(현지시각) 이 코드를 발견했다고 밝혔다.코드는 디지서트가 쓰는 번역 서비스를 거쳐 들어왔다. 트랜스퍼펙트(TransPerfect)의 원링크(OneLink)는"
-    },
-    {
-     "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-     "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-     "source": "The Hacker News",
-     "region": "해외",
-     "cat": "일반",
-     "score": 1,
-     "lv": "",
-     "why": "",
-     "date": "12-25 19:01",
-     "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in "
-    },
-    {
-     "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-     "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-     "source": "BleepingComputer",
-     "region": "해외",
-     "cat": "일반",
-     "score": 0,
-     "lv": "",
-     "why": "",
-     "date": "12-26 00:21",
-     "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. ["
-    }
-   ],
-   "status": [
-    {
-     "name": "보안뉴스",
-     "ok": true,
-     "count": 50
-    },
-    {
-     "name": "데일리시큐",
-     "ok": true,
-     "count": 50
-    },
-    {
-     "name": "KISA 보도자료",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "KISA 공지",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "구글뉴스",
-     "ok": true,
-     "count": 29
-    },
-    {
-     "name": "보호나라 보안공지",
-     "ok": true,
-     "count": 15
-    },
-    {
-     "name": "과기정통부",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "개인정보위",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "방미통위",
-     "ok": true,
-     "count": 20
-    },
-    {
-     "name": "LG유플러스 보도자료",
-     "ok": true,
-     "count": 10
-    },
-    {
-     "name": "구글뉴스(통신)",
-     "ok": true,
-     "count": 2
     },
     {
      "name": "CISA KEV",
